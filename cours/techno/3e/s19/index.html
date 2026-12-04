@@ -47,7 +47,7 @@
     
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-activites.css?v=20261125-calcul">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-layout.css?v=20261029-mission-1">
-    
+    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-paper-version.css?v=20261204-tableau">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-sauvegarde.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/collaboration.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/student-evaluation.css">
@@ -101,7 +101,7 @@
     <div class="course-save-panel course-toolbar">
         <p id="course-identity" hidden></p>
         <p id="course-save-status" role="status" aria-live="polite">Préparation de la séance…</p>
-        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
+        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-paper-toggle">Version papier</button><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
     </div>
     <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="true">
         <div class="course-group-heading"><h2 id="course-group-heading" tabindex="-1">Travailler ensemble</h2><button type="button" id="course-group-close">Revenir au cours</button></div>
@@ -202,6 +202,115 @@
     <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">J’ai compris l’objectif : commencer la première mission <span aria-hidden="true">→</span></a></nav>
 </header>
 
+<section id="course-paper-version" class="course-paper-version" hidden aria-labelledby="course-paper-title">
+    <article class="course-paper-sheet">
+        <header><p class="course-paper-class">Technologie — 3e</p><p class="course-paper-kicker">Cours et exercices — version papier</p><h2 id="course-paper-title"><span class="course-paper-number">Séance 19</span> — Calc n° 1 : quelle cuve a le plus petit bilan carbone ?</h2><p>Tu réponds directement sur cette feuille. Les questions « Pour t’entraîner » sont à faire si tu as fini.</p></header>
+        
+        <section class="course-paper-section">
+            <h3>Pourquoi cette séance ?</h3>
+            
+<p>Problématique : Comment comparer l’impact carbone de deux cuves avec un tableur ?</p>
+    
+
+<p>En séance 18, tu as comparé trois cuves.</p>
+    
+
+<p>Aujourd’hui, tu compares l’impact carbone des cuves A et B dans Calc.</p>
+    
+
+
+            
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 1 — Les totaux</h3>
+            
+<p>Ta mission : Tu vas calculer dans Calc le bilan carbone total des cuves A et B, à partir des émissions de chaque étape de leur cycle de vie (tableau ci-dessous). On attend les deux totaux.</p>
+    
+
+<div class="cours-table-wrapper"><table class="cours-table"><caption>Ce que tu dois obtenir dans Calc (valeurs inventées pour l’exercice)</caption><thead><tr><th scope="col"></th><th scope="col">A</th><th scope="col">B</th><th scope="col">C</th></tr></thead><tbody><tr><td>1</td><td>Étape</td><td>Cuve A (kg CO₂e)</td><td>Cuve B (kg CO₂e)</td></tr><tr><td>2</td><td>Fabrication</td><td>120</td><td>600</td></tr><tr><td>3</td><td>Transport</td><td>20</td><td>150</td></tr><tr><td>4</td><td>Utilisation (20 ans)</td><td>10</td><td>10</td></tr><tr><td>5</td><td>Fin de vie</td><td>15</td><td>40</td></tr><tr><td>6</td><td>Total</td><td></td><td></td></tr></tbody></table></div>
+    
+
+<ol><li>Ouvre Calc et enregistre sous 3e_S19_groupe.ods.</li><li>Recopie le tableau ci-dessous (lignes 1 à 6, colonnes A à C).</li><li>En B6, écris =SOMME(B2:B5), puis recopie la formule en C6.</li></ol>
+    
+
+<p>Pourquoi SOMME ? Si une valeur change, le total se recalcule tout seul.</p>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-tableau"><span>Recopie les totaux calculés par Calc pour le bilan carbone des cuves A et B.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Cuve</th><th scope="col">Total (kg CO₂e)</th></tr></thead><tbody><tr><td>A</td><td></td></tr><tr><td>B</td><td></td></tr></tbody></table></div></li><li class="course-paper-calcul"><span>Pour t’entraîner — Dans le fichier, écris =SOMME(D2:D5) en D6. Quel est le bilan carbone total de la cuve C ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> kg CO₂e</span></li><li class="course-paper-calcul"><span>En B10, écris =MIN(B6:D6). Quel nombre obtiens-tu ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span></span></li><li class="course-paper-calcul"><span>En B11, écris =NB.SI(B2:D5;&quot;&gt;100&quot;). Combien d’étapes émettent plus de 100 kg CO₂e ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 2 — La fonction SI</h3>
+            
+<p>Pourquoi on change d’exercice ? Les totaux sont calculés. Fais désigner la meilleure cuve par Calc.</p>
+    
+
+<p>Ta mission : Tu vas utiliser la fonction SI de Calc pour que la feuille désigne seule la cuve qui a le plus petit bilan carbone. On attend la formule et son résultat.</p>
+    
+
+<ol><li>En A8, écris « La meilleure cuve : ».</li><li>En B8, écris =SI(B6&lt;C6;&quot;Cuve A&quot;;&quot;Cuve B&quot;).</li><li>Change une valeur de la cuve B pour la rendre meilleure, observe B8, puis remets la valeur.</li></ol>
+    
+
+<p>Pourquoi SI ? La feuille décide toute seule : si les données changent, la conclusion change aussi.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Écris la formule de la cellule B8 de ta feuille de bilan carbone et ce qu’elle affiche.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Pour t’entraîner — Quelle formule affiche « Cuve A » si la cuve A a un plus petit total que la cuve B, et « Cuve B » sinon ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 3 — Graphique et analyse</h3>
+            
+<p>Pourquoi on change d’exercice ? Calc a choisi. Un graphique aide à comprendre pourquoi.</p>
+    
+
+<p>Ta mission : Tu vas tracer le graphique du bilan carbone par étape et l’analyser, puis tenir compte de la durée de vie des cuves. On attend l’étape la plus lourde, expliquée, et un calcul par année.</p>
+    
+
+<ol><li>Sélectionne A1:C5, puis Insertion &gt; Diagramme &gt; Colonnes.</li><li>Titre « Bilan carbone par étape » ; axe Y « kg CO₂e ».</li><li>Repère l’étape la plus haute pour chaque cuve.</li></ol>
+    
+
+<p>Pourquoi un graphique ? Il montre d’un coup d’œil quelle étape pèse le plus : c’est là qu’il faut agir.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>D’après ton graphique, quelle étape du cycle de vie pèse le plus pour chaque cuve ? Pourquoi ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>La cuve B dure 50 ans au lieu de 20. Faut-il en tenir compte ? Calcule le bilan carbone par année pour chaque cuve.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-calcul"><span>Pour t’entraîner — Avec la ligne « Durée de vie » du fichier, calcule le bilan carbone par année de la cuve C.</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> kg CO₂e/an</span></li><li class="course-paper-tableau"><span>Range les cuves selon leur bilan carbone par année (1 = la plus faible).</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th></tr></thead><tbody><tr><td>Cuve B (800 kg sur 50 ans)</td><td></td></tr><tr><td>Cuve C (145 kg sur 10 ans)</td><td></td></tr><tr><td>Cuve A (165 kg sur 20 ans)</td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Défi (facultatif) — Pour aller plus loin</h3>
+            
+<p>NB.SI compte les cellules qui respectent une condition.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Écris une formule qui compte combien d’étapes de la cuve B dépassent 100 kg.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Conclusion de ton travail</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu as comparé avec le tableur. Il reste à répondre au problème de départ.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Réponds au problème du jour : comment comparer l’impact carbone de deux cuves avec un tableur ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>À retenir</h3>
+            
+<ul><li>Bilan carbone : somme des étapes du cycle de vie (kg CO₂e).</li><li>Calc : SOMME, SI, NB.SI, graphique comparatif.</li></ul>
+    
+
+
+            
+        </section>
+        
+    </article>
+</section>
 
     <fieldset id="course-answers" class="course-answer-fields" disabled>
         <legend>Réponses aux activités</legend>
@@ -533,7 +642,7 @@
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-steps.js?v=20261029-steps-1"></script>
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-progress.js"></script>
-
+<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-paper-version.js?v=20261022-paper-tab-1"></script>
 
 
 <script type="module" src="/tifsec-test-eleves/assets/js/eleve/student-theme.js"></script>

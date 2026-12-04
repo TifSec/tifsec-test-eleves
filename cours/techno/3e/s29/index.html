@@ -47,7 +47,7 @@
     
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-activites.css?v=20261125-calcul">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-layout.css?v=20261029-mission-1">
-    
+    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-paper-version.css?v=20261204-tableau">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-sauvegarde.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/collaboration.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/student-evaluation.css">
@@ -101,7 +101,7 @@
     <div class="course-save-panel course-toolbar">
         <p id="course-identity" hidden></p>
         <p id="course-save-status" role="status" aria-live="polite">Préparation de la séance…</p>
-        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
+        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-paper-toggle">Version papier</button><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
     </div>
     <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="true">
         <div class="course-group-heading"><h2 id="course-group-heading" tabindex="-1">Travailler ensemble</h2><button type="button" id="course-group-close">Revenir au cours</button></div>
@@ -200,6 +200,137 @@
     <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">J’ai compris l’objectif : commencer la première mission <span aria-hidden="true">→</span></a></nav>
 </header>
 
+<section id="course-paper-version" class="course-paper-version" hidden aria-labelledby="course-paper-title">
+    <article class="course-paper-sheet">
+        <header><p class="course-paper-class">Technologie — 3e</p><p class="course-paper-kicker">Cours et exercices — version papier</p><h2 id="course-paper-title"><span class="course-paper-number">Séance 29</span> — Ranger son code dans des fonctions</h2><p>Tu réponds directement sur cette feuille. Les questions « Pour t’entraîner » sont à faire si tu as fini.</p></header>
+        
+        <section class="course-paper-section">
+            <h3>Pourquoi cette séance ?</h3>
+            
+<p>Problématique : À quoi sert une fonction (sous-programme), et comment en créer une ?</p>
+    
+
+<p>En 5e et en 4e, tu as lu le programme du tracker. En 4e, tu as programmé avec des boucles et des listes.</p>
+    
+
+<p>En 3e, tu ranges ton code dans des fonctions, comme les programmeurs.</p>
+    
+
+
+            
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 1 — La fonction chercherSoleil du tracker</h3>
+            
+<p>Ta mission : Tu vas découvrir ce qu’est une fonction à partir d’un extrait du vrai programme du tracker (ci-dessous). On attend le nombre d’appels de la fonction chercherSoleil et l’intérêt d’en avoir fait une fonction.</p>
+    
+
+<pre class="cours-code"><code>au démarrage
+    angle = 90
+    appeler chercherSoleil
+
+toujours
+    …
+    si luminosité &lt; 0,7 × meilleure luminosité alors
+        appeler chercherSoleil
+    …
+
+fonction chercherSoleil
+    balayer de 20° à 160° par pas de 5°
+    retenir l’angle le plus éclairé
+    tourner vers cet angle</code></pre>
+    
+
+<ol><li>Lis l’extrait du vrai programme du tracker ci-dessous.</li><li>Repère la définition de la fonction (« fonction chercherSoleil »).</li><li>Repère chaque ligne « appeler chercherSoleil ».</li></ol>
+    
+
+<p>Pourquoi une fonction ? Le balayage est écrit une seule fois mais utilisé à deux endroits : si on le corrige, la correction vaut partout.</p>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-calcul"><span>Dans l’extrait du programme du tracker, combien de fois la fonction chercherSoleil est-elle appelée ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> appels</span></li><li><span>Pourquoi le programmeur du tracker a-t-il écrit une fonction plutôt que de recopier le balayage deux fois ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-calcul"><span>Pour t’entraîner — Dans le programme complet, la fonction chercherSoleil teste les angles de 20° à 160° de 5° en 5°. Combien d’angles teste-t-elle à chaque appel ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span></span></li><li class="course-paper-calcul"><span>Chaque angle testé est suivi d’une pause de 200 ms. Combien de secondes dure environ un balayage complet ? (arrondi au dixième)</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> s</span></li><li><span>Dans la boucle « toujours », quand le programme appelle-t-il chercherSoleil ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 2 — Créer une fonction dans un jeu</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu as vu une vraie fonction. Crée la tienne.</p>
+    
+
+<p>Ta mission : Tu vas créer ta propre fonction « nouvelleVague » dans un jeu MakeCode Arcade, puis l’appeler à deux endroits. On attend le contenu de la fonction et ses appels, décrits en français.</p>
+    
+
+<ol><li>Ouvre MakeCode Arcade, nouveau projet 3e_S29_tonprenom, avec un joueur qui se déplace.</li><li>Avancé &gt; Fonctions &gt; Créer une fonction « nouvelleVague ».</li><li>Dans la fonction : créer 3 ennemis à des positions au hasard.</li><li>Appelle « nouvelleVague » au démarrage et quand le score atteint un multiple de 10.</li></ol>
+    
+
+<p>Pourquoi appeler à deux endroits ? C’est tout l’intérêt : un seul bloc de code, utilisé chaque fois qu’on en a besoin.</p>
+    
+
+<p>Ressource : MakeCode Arcade (gratuit, dans le navigateur) (https://arcade.makecode.com/)</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Écris en langage naturel le contenu de ta fonction « nouvelleVague » et les endroits où tu l’appelles.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-calcul"><span>Pour t’entraîner — Ta fonction nouvelleVague crée 3 ennemis. Elle est appelée au démarrage, puis quand le score vaut 10, 20 et 30. Combien d’ennemis ont été créés en tout quand le score atteint 30 ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span></span></li><li><span>Dans MakeCode Arcade, où trouves-tu le bouton « Créer une fonction » ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 3 — Appel et retour</h3>
+            
+<p>Pourquoi on change d’exercice ? Ta fonction marche. Que se passe-t-il exactement lors d’un appel ?</p>
+    
+
+<p>Ta mission : Tu vas observer, dans ton jeu, ce qui se passe quand le programme appelle une fonction. On attend l’explication de l’appel et du retour.</p>
+    
+
+<ol><li>Ajoute « score + 1 » juste après l’appel de « nouvelleVague » au démarrage.</li><li>Lance le jeu et observe dans quel ordre les choses se passent.</li><li>Déduis ce que fait le programme après avoir exécuté la fonction.</li></ol>
+    
+
+<p>Pourquoi observer l’ordre ? Il montre que le programme « part » dans la fonction, puis revient exactement là où il était.</p>
+    
+
+<p>Ressource : MakeCode Arcade (gratuit, dans le navigateur) (https://arcade.makecode.com/)</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>D’après ton test, que se passe-t-il quand le programme appelle une fonction ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Dans ton jeu, le score vaut-il 1 avant ou après l’apparition des ennemis ? Explique avec l’ordre d’exécution.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Pour t’entraîner — Remets dans l’ordre ce qu’exécute le programme : « au démarrage : appeler nouvelleVague ; score + 1 ». Numérote les étapes dans le bon ordre : Il exécute les instructions de nouvelleVague (3 ennemis) ; Il revient juste après l’appel ; Il ajoute 1 au score ; Le programme arrive à l’appel.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Défi (facultatif) — Pour aller plus loin</h3>
+            
+<p>Une fonction peut recevoir un paramètre.</p>
+    
+
+<p>Ressource : MakeCode Arcade (gratuit, dans le navigateur) (https://arcade.makecode.com/)</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Modifie « nouvelleVague » pour qu’elle reçoive le nombre d’ennemis. Quel intérêt ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Conclusion de ton travail</h3>
+            
+<p>Pourquoi on change d’exercice ? Il reste à répondre au problème de départ.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Réponds au problème du jour : à quoi sert une fonction, et comment en créer une ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>À retenir</h3>
+            
+<ul><li>Fonction : instructions regroupées sous un nom, appelées quand on en a besoin.</li><li>Exemple : chercherSoleil du tracker.</li></ul>
+    
+
+
+            
+        </section>
+        
+    </article>
+</section>
 
     <fieldset id="course-answers" class="course-answer-fields" disabled>
         <legend>Réponses aux activités</legend>
@@ -532,7 +663,7 @@ fonction chercherSoleil
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-steps.js?v=20261029-steps-1"></script>
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-progress.js"></script>
-
+<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-paper-version.js?v=20261022-paper-tab-1"></script>
 
 
 <script type="module" src="/tifsec-test-eleves/assets/js/eleve/student-theme.js"></script>

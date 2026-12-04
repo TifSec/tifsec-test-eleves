@@ -47,7 +47,7 @@
     
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-activites.css?v=20261125-calcul">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-layout.css?v=20261029-mission-1">
-    
+    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-paper-version.css?v=20261204-tableau">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-sauvegarde.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/collaboration.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/student-evaluation.css">
@@ -101,7 +101,7 @@
     <div class="course-save-panel course-toolbar">
         <p id="course-identity" hidden></p>
         <p id="course-save-status" role="status" aria-live="polite">Préparation de la séance…</p>
-        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
+        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-paper-toggle">Version papier</button><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
     </div>
     <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="true">
         <div class="course-group-heading"><h2 id="course-group-heading" tabindex="-1">Travailler ensemble</h2><button type="button" id="course-group-close">Revenir au cours</button></div>
@@ -196,6 +196,121 @@
     <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">J’ai compris l’objectif : commencer la première mission <span aria-hidden="true">→</span></a></nav>
 </header>
 
+<section id="course-paper-version" class="course-paper-version" hidden aria-labelledby="course-paper-title">
+    <article class="course-paper-sheet">
+        <header><p class="course-paper-class">Technologie — 4e</p><p class="course-paper-kicker">Cours et exercices — version papier</p><h2 id="course-paper-title"><span class="course-paper-number">Séance 18</span> — Bilan et entraînement au brevet n° 2 : le réseau d’une médiathèque</h2><p>Tu réponds directement sur cette feuille. Les questions « Pour t’entraîner » sont à faire si tu as fini.</p></header>
+        
+        <section class="course-paper-section">
+            <h3>Pourquoi cette séance ?</h3>
+            
+<p>Problématique : Suis-je capable d’analyser un réseau et de calculer un temps de transfert sur un dossier de type brevet ?</p>
+    
+
+<p>Depuis la séance 13, tu as étudié le réseau.</p>
+    
+
+<p>Aujourd’hui, un dossier sur le réseau d’une médiathèque (situation inventée), mission par mission.</p>
+    
+
+
+            
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 1 — Les équipements de la médiathèque</h3>
+            
+<p>Ta mission : Tu vas t’entraîner au brevet sur le réseau d’une médiathèque (document 1). On attend le rôle de chaque équipement et la topologie du réseau filaire.</p>
+    
+
+<h4>Document 1 — Le réseau de la médiathèque</h4>
+    
+
+<blockquote>Six ordinateurs et une imprimante sont reliés par câble à un commutateur. Un point d’accès Wi-Fi permet aux visiteurs de se connecter. Une box relie la médiathèque à Internet avec un débit de 100 Mbit/s.</blockquote>
+    
+
+<ol><li>Lis tout le document 1 une première fois.</li><li>Repère chaque équipement.</li><li>Écris son rôle avec les mots de la séance 13.</li></ol>
+    
+
+<p>Pourquoi les mots exacts ? Au brevet, « commutateur » et « routeur » ne sont pas interchangeables : le vocabulaire juste rapporte des points.</p>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-tableau"><span>D’après le document 1, donne le rôle de chaque équipement.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Équipement</th><th scope="col">Rôle</th></tr></thead><tbody><tr><td>Commutateur</td><td></td></tr><tr><td>Point d’accès Wi-Fi</td><td></td></tr><tr><td>Box</td><td></td></tr></tbody></table></div></li><li><span>Quelle est la topologie du réseau filaire ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-calcul"><span>Pour t’entraîner — D’après le document 1, combien d’appareils sont reliés par câble au commutateur ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span></span></li><li class="course-paper-tableau"><span>Ces échanges passent-ils par la box de la médiathèque ? Réponds par « Oui » ou « Non » et justifie.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th><th scope="col">Pourquoi ?</th></tr></thead><tbody><tr><td>Un visiteur regarde une vidéo en ligne</td><td></td><td></td></tr><tr><td>Le poste d’accueil envoie un courriel</td><td></td><td></td></tr><tr><td>Un poste imprime sur l’imprimante</td><td></td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 2 — Une panne d’impression</h3>
+            
+<p>Pourquoi on change d’exercice ? Les équipements sont connus. Un problème empêche d’imprimer.</p>
+    
+
+<p>Ta mission : Tu vas chercher pourquoi un poste de la médiathèque ne peut pas imprimer, à partir des adresses du document 2. On attend la cause de la panne et une correction.</p>
+    
+
+<div class="cours-table-wrapper"><table class="cours-table"><caption>Document 2</caption><thead><tr><th scope="col">Appareil</th><th scope="col">Adresse IP</th></tr></thead><tbody><tr><td>Poste accueil</td><td>192.168.10.2</td></tr><tr><td>Poste 1</td><td>192.168.10.3</td></tr><tr><td>Imprimante</td><td>192.168.10.3</td></tr><tr><td>Tablette visiteur</td><td>192.168.10.40</td></tr></tbody></table></div>
+    
+
+<ol><li>Lis le document 2.</li><li>Compare les adresses deux à deux.</li><li>Trouve le problème et propose une correction.</li></ol>
+    
+
+<p>Pourquoi comparer les adresses ? Une adresse en double est la panne la plus fréquente dans un petit réseau (séance 16).</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>D’après le document 2, pourquoi le Poste 1 ne peut-il pas imprimer ? Propose une correction.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-tableau"><span>Pour t’entraîner — Ces adresses peuvent-elles corriger la panne du document 2 ? Réponds par « Oui » ou « Non » et justifie.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th><th scope="col">Pourquoi ?</th></tr></thead><tbody><tr><td>Poste 1 : 192.168.10.4</td><td></td><td></td></tr><tr><td>Imprimante : 192.168.10.5</td><td></td><td></td></tr><tr><td>Poste 1 : 192.168.11.3</td><td></td><td></td></tr><tr><td>Poste 1 : 192.168.10.2</td><td></td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 3 — Calculer et argumenter</h3>
+            
+<p>Pourquoi on change d’exercice ? Le problème est trouvé. Termine par le calcul et l’argument.</p>
+    
+
+<p>Ta mission : Tu vas calculer un temps de téléchargement et argumenter sur la sécurité du Wi-Fi des visiteurs de la médiathèque. On attend un résultat avec son unité et une justification avec « car ».</p>
+    
+
+<ol><li>Calcule la durée avec la méthode de la séance 17 (× 8, ÷ débit).</li><li>Écris l’unité (réflexe n° 5).</li><li>Pour la dernière question, justifie avec « car », puis relis tout (R16).</li></ol>
+    
+
+<p>Pourquoi relire à la fin ? C’est le moment de vérifier unités et justifications sur tout le dossier.</p>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-calcul"><span>Un visiteur télécharge un fichier de 500 Mo à 100 Mbit/s. Combien de secondes ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> s</span></li><li><span>Pourquoi le Wi-Fi des visiteurs doit-il être séparé du réseau du personnel ? Justifie avec « car ».</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-calcul"><span>Pour t’entraîner — Les 10 visiteurs connectés se partagent le débit de 100 Mbit/s à parts égales. Quel débit a chacun ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> Mbit/s</span></li><li class="course-paper-calcul"><span>Avec ce débit partagé, combien de secondes faut-il à un visiteur pour télécharger le fichier de 500 Mo ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> s</span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Défi (facultatif) — Pour aller plus loin</h3>
+            
+<p>Le débit est partagé entre les visiteurs.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Si 4 visiteurs téléchargent en même temps, combien de temps pour le fichier de 500 Mo ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Conclusion de ton travail</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu as traité un dossier complet. Fais le point.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Quel point du réseau dois-tu encore revoir, et comment vas-tu le travailler ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>À retenir</h3>
+            
+<ul><li>Réseau local : terminaux, commutateur, point d’accès, box ; adresses uniques.</li><li>Durée = taille × 8 ÷ débit.</li></ul>
+    
+
+
+            
+        </section>
+        
+    </article>
+</section>
 
     <fieldset id="course-answers" class="course-answer-fields" disabled>
         <legend>Réponses aux activités</legend>
@@ -571,7 +686,7 @@
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-steps.js?v=20261029-steps-1"></script>
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-progress.js"></script>
-
+<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-paper-version.js?v=20261022-paper-tab-1"></script>
 
 
 <script type="module" src="/tifsec-test-eleves/assets/js/eleve/student-theme.js"></script>

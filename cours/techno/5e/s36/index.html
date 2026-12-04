@@ -47,7 +47,7 @@
     
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-activites.css?v=20261125-calcul">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-layout.css?v=20261029-mission-1">
-    
+    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-paper-version.css?v=20261204-tableau">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-sauvegarde.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/collaboration.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/student-evaluation.css">
@@ -101,7 +101,7 @@
     <div class="course-save-panel course-toolbar">
         <p id="course-identity" hidden></p>
         <p id="course-save-status" role="status" aria-live="polite">Préparation de la séance…</p>
-        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
+        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-paper-toggle">Version papier</button><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
     </div>
     <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="true">
         <div class="course-group-heading"><h2 id="course-group-heading" tabindex="-1">Travailler ensemble</h2><button type="button" id="course-group-close">Revenir au cours</button></div>
@@ -200,6 +200,131 @@
     <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">J’ai compris l’objectif : commencer la première mission <span aria-hidden="true">→</span></a></nav>
 </header>
 
+<section id="course-paper-version" class="course-paper-version" hidden aria-labelledby="course-paper-title">
+    <article class="course-paper-sheet">
+        <header><p class="course-paper-class">Technologie — 5e</p><p class="course-paper-kicker">Cours et exercices — version papier</p><h2 id="course-paper-title"><span class="course-paper-number">Séance 36</span> — Que se passe-t-il si je change un nombre du programme ?</h2><p>Tu réponds directement sur cette feuille. Les questions « Pour t’entraîner » sont à faire si tu as fini.</p></header>
+        
+        <section class="course-paper-section">
+            <h3>Pourquoi cette séance ?</h3>
+            
+<p>Problématique : Comment changer la vitesse du moteur dans le programme, et comment vérifier l’effet de ce changement ?</p>
+    
+
+<p>En séance 30, tu as changé la vitesse de ton personnage dans Arcade. En séance 35, tu as lu le programme du monte-charge.</p>
+    
+
+<p>Aujourd’hui, tu modifies un paramètre du vrai programme. Chaque groupe prépare sa modification ; le professeur l’envoie sur la maquette, un groupe à la fois.</p>
+    
+
+
+            
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 1 — Repérer les paramètres</h3>
+            
+<p>Ta mission : Tu vas repérer le paramètre de vitesse du moteur dans le programme du monte-charge et prévoir l’effet d’un changement. On attend une prévision pour la vitesse 0 et pour la vitesse de ton groupe.</p>
+    
+
+<pre class="cours-code"><code>faire tourner le moteur vers l’avant à la vitesse 137
+écran : écrire « Appel Etage »</code></pre>
+    
+
+<p>Dans le programme d’origine, le moteur tourne à la vitesse 137. La carte accepte des valeurs de 0 (arrêt) à 255 (vitesse maximale).</p>
+    
+
+<p>Rappel de la séance 6 et du réflexe n° 8 : je change une seule chose à la fois.</p>
+    
+
+<ol><li>Lis le bloc du moteur : vitesse 137, entre 0 et 255.</li><li>Choisis une vitesse entre 80 et 200.</li><li>Écris ta prévision avant le test.</li></ol>
+    
+
+<p>Pourquoi un seul paramètre ? Réflexe n° 8 : si on change deux choses, on ne sait pas laquelle a eu un effet.</p>
+    
+
+<p>Ressource : MakeCode micro:bit (gratuit, dans le navigateur) (https://makecode.microbit.org/)</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Que se passe-t-il probablement si on met la vitesse à 0 ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Ton groupe choisit une nouvelle vitesse (entre 80 et 200). Écris ta valeur et ta prévision : la cabine montera-t-elle plus vite ou moins vite, et pourquoi ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-calcul"><span>Pour t’entraîner — Preuve de travail : dans le programme importé, combien de blocs « moteur » contiennent le nombre 137 ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span></span></li><li class="course-paper-tableau"><span>Ces vitesses sont-elles acceptées par la carte (0 à 255) ? Réponds par « Acceptée » ou « Refusée » et justifie.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th><th scope="col">Pourquoi ?</th></tr></thead><tbody><tr><td>255</td><td></td><td></td></tr><tr><td>0</td><td></td><td></td></tr><tr><td>80</td><td></td><td></td></tr><tr><td>300</td><td></td><td></td></tr></tbody></table></div></li><li class="course-paper-tableau"><span>Prévois : la cabine montera-t-elle plus vite ou moins vite qu’avec 137 ?</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th></tr></thead><tbody><tr><td>Vitesse 180</td><td></td></tr><tr><td>Vitesse 0</td><td></td></tr><tr><td>Vitesse 90</td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 2 — Tester (poste maquette)</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu as prévu. Le test sur la vraie maquette va dire si tu avais raison.</p>
+    
+
+<p>Ta mission : Tu vas mesurer au poste maquette la durée de montée de la cabine avec deux vitesses, puis exploiter le document 1. On attend tes mesures avec leur unité, un calcul et la comparaison avec ta prévision.</p>
+    
+
+<div class="cours-table-wrapper"><table class="cours-table"><caption>Protocole de test</caption><thead><tr><th scope="col">Étape</th><th scope="col">Ce qu’on fait</th></tr></thead><tbody><tr><td>1</td><td>Mesurer avec un chronomètre la durée de la montée avec le programme d’origine (vitesse 137).</td></tr><tr><td>2</td><td>Le professeur envoie le programme modifié du groupe.</td></tr><tr><td>3</td><td>Mesurer la durée de la montée avec la nouvelle vitesse, dans les mêmes conditions (cabine vide).</td></tr><tr><td>4</td><td>Le professeur remet le programme d’origine.</td></tr></tbody></table></div>
+    
+
+<div class="cours-table-wrapper"><table class="cours-table"><caption>Document 1 — Exemple de résultats d’une autre classe (valeurs inventées)</caption><thead><tr><th scope="col">Vitesse</th><th scope="col">Durée de la montée</th></tr></thead><tbody><tr><td>137</td><td>6 s</td></tr><tr><td>100</td><td>9 s</td></tr><tr><td>200</td><td>4 s</td></tr></tbody></table></div>
+    
+
+<ol><li>Suis le protocole de test : chronomètre la montée à 137, puis à ta vitesse.</li><li>Note les durées en secondes.</li><li>Compare avec ta prévision. Le professeur remet ensuite le programme d’origine.</li></ol>
+    
+
+<p>Pourquoi chronométrer ? La durée est une preuve chiffrée : « plus vite » ne suffit pas.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Écris les durées mesurées par ton groupe (vitesse 137 et ta vitesse), avec leur unité.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-calcul"><span>D’après le document 1, combien de secondes gagne-t-on en passant de la vitesse 137 à la vitesse 200 ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> s</span></li><li><span>Ta prévision était-elle juste ? Compare avec tes mesures.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-calcul"><span>Pour t’entraîner — D’après le document 1, combien de secondes perd-on en passant de la vitesse 137 à la vitesse 100 ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> s</span></li><li class="course-paper-calcul"><span>La cage mesure 30 cm. À la vitesse 137, la montée dure 6 s. Quelle est la vitesse moyenne de la cabine ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> cm/s</span></li><li class="course-paper-calcul"><span>À la vitesse 200, la montée dure 4 s. Quelle est alors la vitesse moyenne de la cabine ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> cm/s</span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 3 — Plus vite, est-ce mieux ?</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu as mesuré l’effet de la vitesse. Mais la vitesse la plus grande est-elle la meilleure ?</p>
+    
+
+<p>Ta mission : Tu vas réfléchir aux avantages et aux inconvénients d’une grande vitesse, puis proposer un autre changement. On attend un avantage, un inconvénient et une proposition expliquée.</p>
+    
+
+<ol><li>Pense à l’utilisateur et aux objets transportés.</li><li>Cherche ce qu’une grande vitesse apporte et ce qu’elle risque.</li><li>Propose un autre paramètre ou message à changer.</li></ol>
+    
+
+<p>Pourquoi pas toujours plus vite ? Un monte-charge trop rapide peut renverser sa charge ou s’arrêter brutalement.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Donne un avantage et un inconvénient d’une vitesse très élevée pour un monte-charge.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Propose un autre paramètre ou un message de l’écran que tu aimerais changer, et explique ce que cela apporterait à l’utilisateur.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-tableau"><span>Pour t’entraîner — Avantage ou inconvénient d’une vitesse très élevée ? Réponds par « Avantage » ou « Inconvénient » et justifie.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th><th scope="col">Pourquoi ?</th></tr></thead><tbody><tr><td>L’arrêt en haut est brutal</td><td></td><td></td></tr><tr><td>Le trajet est plus court</td><td></td><td></td></tr><tr><td>La charge risque de tomber</td><td></td><td></td></tr><tr><td>Le moteur s’use plus vite</td><td></td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Défi (facultatif) — Défi</h3>
+            
+<p>Le capteur à ultrasons mesure la distance pendant le trajet.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Imagine comment on pourrait utiliser cette distance pour ralentir la cabine juste avant l’arrivée. Écris ton idée en « si … alors … ».</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Conclusion de ton travail</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu as modifié un paramètre et vérifié son effet. Il reste à répondre au problème de départ.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Réponds au problème du jour : comment changer la vitesse du moteur, et comment vérifier l’effet de ce changement ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>À retenir</h3>
+            
+<ul><li>Un paramètre est un nombre qui règle un comportement (vitesse 0 à 255).</li><li>On vérifie un changement par un test : prévoir, ne changer qu’une chose, mesurer, comparer.</li></ul>
+    
+
+
+            
+        </section>
+        
+    </article>
+</section>
 
     <fieldset id="course-answers" class="course-answer-fields" disabled>
         <legend>Réponses aux activités</legend>
@@ -554,7 +679,7 @@
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-steps.js?v=20261029-steps-1"></script>
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-progress.js"></script>
-
+<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-paper-version.js?v=20261022-paper-tab-1"></script>
 
 
 <script type="module" src="/tifsec-test-eleves/assets/js/eleve/student-theme.js"></script>

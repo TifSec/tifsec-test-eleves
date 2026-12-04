@@ -47,7 +47,7 @@
     
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-activites.css?v=20261125-calcul">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-layout.css?v=20261029-mission-1">
-    
+    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-paper-version.css?v=20261204-tableau">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-sauvegarde.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/collaboration.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/student-evaluation.css">
@@ -101,7 +101,7 @@
     <div class="course-save-panel course-toolbar">
         <p id="course-identity" hidden></p>
         <p id="course-save-status" role="status" aria-live="polite">Préparation de la séance…</p>
-        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
+        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-paper-toggle">Version papier</button><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
     </div>
     <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="true">
         <div class="course-group-heading"><h2 id="course-group-heading" tabindex="-1">Travailler ensemble</h2><button type="button" id="course-group-close">Revenir au cours</button></div>
@@ -200,6 +200,121 @@
     <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">J’ai compris l’objectif : commencer la première mission <span aria-hidden="true">→</span></a></nav>
 </header>
 
+<section id="course-paper-version" class="course-paper-version" hidden aria-labelledby="course-paper-title">
+    <article class="course-paper-sheet">
+        <header><p class="course-paper-class">Technologie — 3e</p><p class="course-paper-kicker">Cours et exercices — version papier</p><h2 id="course-paper-title"><span class="course-paper-number">Séance 27</span> — Quel matériau et quel procédé pour le couvercle-filtre ?</h2><p>Tu réponds directement sur cette feuille. Les questions « Pour t’entraîner » sont à faire si tu as fini.</p></header>
+        
+        <section class="course-paper-section">
+            <h3>Pourquoi cette séance ?</h3>
+            
+<p>Problématique : Comment choisir le matériau et le procédé du couvercle-filtre, puis le modéliser ?</p>
+    
+
+<p>En 4e, tu as choisi un matériau de pale et pris en main Tinkercad.</p>
+    
+
+<p>Aujourd’hui : le couvercle-filtre de la cuve.</p>
+    
+
+
+            
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 1 — Choisir</h3>
+            
+<p>Ta mission : Tu vas choisir le matériau et le procédé du couvercle-filtre de la cuve, qui retient les feuilles et porte le capteur, à partir du document 1. On attend un choix justifié par une contrainte technique et une contrainte environnementale.</p>
+    
+
+<div class="cours-table-wrapper"><table class="cours-table"><caption>Document 1 — Trois solutions (indicatif)</caption><thead><tr><th scope="col">Critère</th><th scope="col">Contreplaqué découpé au laser</th><th scope="col">PETG imprimé en 3D</th><th scope="col">Grille inox du commerce</th></tr></thead><tbody><tr><td>Résiste à l’eau</td><td>Mal (gonfle)</td><td>Bien</td><td>Très bien</td></tr><tr><td>Résiste au soleil (UV)</td><td>Moyen</td><td>Bien</td><td>Très bien</td></tr><tr><td>Fabrication au collège</td><td>Oui</td><td>Oui</td><td>Non (achat)</td></tr><tr><td>Recyclable</td><td>Valorisable</td><td>Oui</td><td>Oui</td></tr></tbody></table></div>
+    
+
+<ol><li>Lis le rôle du couvercle-filtre.</li><li>Lis le document 1 critère par critère.</li><li>Élimine ce qui ne résiste pas à l’eau ou ne se fabrique pas au collège.</li><li>Justifie avec une contrainte technique et une contrainte environnementale.</li></ol>
+    
+
+<p>Pourquoi deux types de contraintes ? La pièce doit tenir dehors pendant des années ET avoir le moins d’impact possible.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>D’après le document 1, quel matériau et quel procédé choisis-tu pour le couvercle-filtre de la cuve ? Justifie avec une contrainte technique et une contrainte environnementale.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-tableau"><span>Pour t’entraîner — D’après le document 1, chaque matériau convient-il au couvercle-filtre ? Réponds par « Convient » ou « Ne convient pas » et justifie.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th><th scope="col">Pourquoi ?</th></tr></thead><tbody><tr><td>PETG imprimé en 3D</td><td></td><td></td></tr><tr><td>Contreplaqué découpé au laser (gonfle dans l’eau)</td><td></td><td></td></tr><tr><td>Grille inox du commerce (pas fabriquée au collège)</td><td></td><td></td></tr></tbody></table></div></li><li class="course-paper-tableau"><span>Ces arguments sont-ils techniques ou environnementaux ? Réponds par « Technique » ou « Environnemental » et justifie.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th><th scope="col">Pourquoi ?</th></tr></thead><tbody><tr><td>Le PETG est recyclable</td><td></td><td></td></tr><tr><td>Fabriqué au collège, il n’est pas transporté</td><td></td><td></td></tr><tr><td>Le PETG résiste à l’eau et aux UV</td><td></td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 2 — Modéliser</h3>
+            
+<p>Pourquoi on change d’exercice ? Le matériau est choisi. Modélise la pièce.</p>
+    
+
+<p>Ta mission : Tu vas modéliser le couvercle-filtre de la cuve dans Tinkercad, avec ses trous de filtrage et l’emplacement du capteur à ultrasons. On attend une description précise de ta pièce.</p>
+    
+
+<ol><li>Dans Tinkercad, crée un disque de 300 mm de diamètre et 4 mm d’épaisseur (ou un modèle réduit).</li><li>Ajoute des perçages de 5 mm pour filtrer l’eau.</li><li>Ajoute deux perçages de 17 mm à 26 mm d’entraxe pour le capteur à ultrasons (comme en 4e).</li><li>Regroupe.</li></ol>
+    
+
+<p>Pourquoi 17 mm ? Les « yeux » du capteur font 16 mm : 1 mm de jeu permet de l’emboîter.</p>
+    
+
+<p>Ressource : Tinkercad — conception 3D (connexion avec le code de classe du professeur) (https://www.tinkercad.com/)</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Décris le couvercle-filtre que tu as modélisé dans Tinkercad : dimensions, nombre de trous de filtrage, emplacement du capteur.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-calcul"><span>Pour t’entraîner — Les « yeux » du capteur mesurent 16 mm. Avec 1 mm de jeu, quel diamètre pour les perçages ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> mm</span></li><li class="course-paper-calcul"><span>Le disque mesure 300 mm de diamètre et 4 mm d’épaisseur. Quel est son volume ? (π × 150 × 150 × 4, arrondi au millier)</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> mm³</span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 3 — Vérifier la fabrication</h3>
+            
+<p>Pourquoi on change d’exercice ? La pièce est dessinée. Peut-on la fabriquer ?</p>
+    
+
+<p>Ta mission : Tu vas vérifier que ton couvercle-filtre peut être fabriqué avec l’imprimante 3D du collège. On attend une solution si la pièce est trop grande.</p>
+    
+
+<p>Contrainte : le plateau de l’imprimante 3D du collège mesure 20 cm × 20 cm.</p>
+    
+
+<ol><li>Lis la contrainte de l’imprimante 3D du collège (ci-dessous).</li><li>Compare avec les dimensions de ton couvercle.</li><li>Propose une solution si la pièce est trop grande.</li></ol>
+    
+
+<p>Pourquoi vérifier ? Une pièce parfaite en CAO ne sert à rien si la machine ne peut pas la fabriquer.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>L’imprimante 3D du collège imprime des pièces de 20 cm au maximum. Comment fabriquer ton couvercle-filtre de 30 cm ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Pour t’entraîner — Le couvercle de 30 cm est imprimé en 4 quarts de disque de 15 cm de rayon. Un quart tient-il sur le plateau de 20 cm × 20 cm ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-calcul"><span>À quelle échelle réduire le couvercle de 30 cm pour qu’il fasse 15 cm ? (écris le coefficient)</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Défi (facultatif) — Pour aller plus loin</h3>
+            
+<p>Le PETG est recyclable, mais seulement s’il est trié.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Que faudrait-il écrire sur la pièce pour faciliter son recyclage ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Conclusion de ton travail</h3>
+            
+<p>Pourquoi on change d’exercice ? Il reste à répondre au problème de départ.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Réponds au problème du jour : comment as-tu choisi et modélisé le couvercle-filtre de la cuve ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>À retenir</h3>
+            
+<ul><li>Choisir matériau et procédé : contraintes techniques et environnementales.</li><li>Modéliser en CAO : cotes, perçages.</li></ul>
+    
+
+
+            
+        </section>
+        
+    </article>
+</section>
 
     <fieldset id="course-answers" class="course-answer-fields" disabled>
         <legend>Réponses aux activités</legend>
@@ -475,7 +590,7 @@
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-steps.js?v=20261029-steps-1"></script>
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-progress.js"></script>
-
+<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-paper-version.js?v=20261022-paper-tab-1"></script>
 
 
 <script type="module" src="/tifsec-test-eleves/assets/js/eleve/student-theme.js"></script>

@@ -47,7 +47,7 @@
     
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-activites.css?v=20261125-calcul">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-layout.css?v=20261029-mission-1">
-    
+    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-paper-version.css?v=20261204-tableau">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-sauvegarde.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/collaboration.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/student-evaluation.css">
@@ -101,7 +101,7 @@
     <div class="course-save-panel course-toolbar">
         <p id="course-identity" hidden></p>
         <p id="course-save-status" role="status" aria-live="polite">Préparation de la séance…</p>
-        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
+        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-paper-toggle">Version papier</button><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
     </div>
     <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="true">
         <div class="course-group-heading"><h2 id="course-group-heading" tabindex="-1">Travailler ensemble</h2><button type="button" id="course-group-close">Revenir au cours</button></div>
@@ -196,6 +196,131 @@
     <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">J’ai compris l’objectif : commencer la première mission <span aria-hidden="true">→</span></a></nav>
 </header>
 
+<section id="course-paper-version" class="course-paper-version" hidden aria-labelledby="course-paper-title">
+    <article class="course-paper-sheet">
+        <header><p class="course-paper-class">Technologie — 3e</p><p class="course-paper-kicker">Cours et exercices — version papier</p><h2 id="course-paper-title"><span class="course-paper-number">Séance 40</span> — Bilan et entraînement au brevet n° 4 : algorithme et programme</h2><p>Tu réponds directement sur cette feuille. Les questions « Pour t’entraîner » sont à faire si tu as fini.</p></header>
+        
+        <section class="course-paper-section">
+            <h3>Pourquoi cette séance ?</h3>
+            
+<p>Problématique : Suis-je capable de concevoir un algorithme et de compléter un programme ?</p>
+    
+
+<p>Depuis la séance 35, tu as programmé la cuve.</p>
+    
+
+<p>Aujourd’hui : un dossier de type brevet sur l’éclairage automatique d’un couloir (inventé).</p>
+    
+
+
+            
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 1 — Compléter le programme</h3>
+            
+<p>Ta mission : Tu vas t’entraîner au brevet sur un dossier : l’éclairage automatique d’un couloir (documents 1 et 2, situation inventée). Partie 1 : on attend les deux trous du programme complétés.</p>
+    
+
+<h4>Document 1 — L’éclairage automatique d’un couloir (situation inventée)</h4>
+    
+
+<blockquote>Un détecteur de présence et un capteur de lumière. Si quelqu’un passe ET qu’il fait sombre (lumière &lt; 50), la lampe s’allume pendant 2 minutes. Une fonction « allumer » gère l’allumage et la minuterie.</blockquote>
+    
+
+<h4>Document 2 — Programme incomplet</h4>
+    
+
+<pre class="cours-code"><code>toujours
+    si presence ET ……… alors
+        appeler allumer
+
+fonction allumer
+    lampe ON
+    pause ………
+    lampe OFF</code></pre>
+    
+
+<ol><li>Lis le document 1 en entier.</li><li>Compare le programme (document 2) avec ce qu’il doit faire (R13).</li><li>Pour la pause, convertis 2 minutes en millisecondes (1 s = 1 000 ms).</li></ol>
+    
+
+<p>Pourquoi convertir ? Les cartes programmables comptent le temps en millisecondes : 2 « minutes » écrit tel quel serait faux.</p>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-tableau"><span>Complète les deux trous du programme de l’éclairage du couloir (document 2).</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Trou</th><th scope="col">À écrire</th></tr></thead><tbody><tr><td>Condition</td><td></td></tr><tr><td>Durée de la pause (en ms)</td><td></td></tr></tbody></table></div></li><li class="course-paper-calcul"><span>Pour t’entraîner — Combien de millisecondes dans 2 minutes ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> ms</span></li><li class="course-paper-calcul"><span>Et dans 45 secondes ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> ms</span></li><li class="course-paper-tableau"><span>La lampe s’allume-t-elle ? Réponds par « Oui » ou « Non » et justifie.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th><th scope="col">Pourquoi ?</th></tr></thead><tbody><tr><td>Présence, lumière = 49</td><td></td><td></td></tr><tr><td>Présence, lumière = 50</td><td></td><td></td></tr><tr><td>Présence, lumière = 30</td><td></td><td></td></tr><tr><td>Pas de présence, lumière = 10</td><td></td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 2 — Algorithme et fonction</h3>
+            
+<p>Pourquoi on change d’exercice ? Le programme est complet. Écris l’algorithme.</p>
+    
+
+<p>Ta mission : Partie 2 du dossier : tu vas écrire l’algorithme de l’éclairage et expliquer l’intérêt de la fonction « allumer ». On attend un algorithme complet et une explication.</p>
+    
+
+<ol><li>Écris l’algorithme complet en langage naturel (R12).</li><li>Explique pourquoi « allumer » est une fonction.</li><li>Pense à ce que tu as fait en séance 29.</li></ol>
+    
+
+<p>Pourquoi une fonction ici ? L’allumage avec minuterie pourra servir pour d’autres détecteurs sans être réécrit.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Écris l’algorithme complet de l’éclairage du couloir en langage naturel.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>D’après le document 1, pourquoi le programmeur a-t-il utilisé une fonction « allumer » ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Pour t’entraîner — On ajoute un deuxième détecteur dans l’escalier. Quel est l’intérêt de la fonction « allumer » ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 3 — Tester et relire</h3>
+            
+<p>Pourquoi on change d’exercice ? Termine le dossier, puis relis-toi.</p>
+    
+
+<p>Ta mission : Partie 3 du dossier : tu vas proposer un test à la valeur limite, puis relire ton travail. On attend un test avec son résultat attendu et une correction précise.</p>
+    
+
+<ol><li>Propose un test à la valeur limite (R15).</li><li>Relis toutes tes réponses (R16).</li><li>Note une correction.</li></ol>
+    
+
+<p>Pourquoi la valeur limite ? Au brevet, on demande souvent « que se passe-t-il si la lumière vaut exactement 50 ? ».</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Propose un test à la valeur limite pour le programme de l’éclairage du couloir, avec le résultat attendu.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>En relisant ton dossier sur l’éclairage du couloir, quelle correction as-tu faite ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Défi (facultatif) — Pour aller plus loin</h3>
+            
+<p>Quelqu’un repasse pendant les 2 minutes.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Que fait le programme ? Est-ce gênant ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Conclusion de ton travail</h3>
+            
+<p>Pourquoi on change d’exercice ? Fais le point.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Quel réflexe (R12, R13, R15, R16) t’a le plus aidé dans ce dossier ? Donne un exemple de ta copie.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>À retenir</h3>
+            
+<ul><li>R12 algorithme, R13 bloc manquant, fonction pour regrouper.</li></ul>
+    
+
+
+            
+        </section>
+        
+    </article>
+</section>
 
     <fieldset id="course-answers" class="course-answer-fields" disabled>
         <legend>Réponses aux activités</legend>
@@ -559,7 +684,7 @@ fonction allumer
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-steps.js?v=20261029-steps-1"></script>
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-progress.js"></script>
-
+<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-paper-version.js?v=20261022-paper-tab-1"></script>
 
 
 <script type="module" src="/tifsec-test-eleves/assets/js/eleve/student-theme.js"></script>

@@ -47,7 +47,7 @@
     
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-activites.css?v=20261125-calcul">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-layout.css?v=20261029-mission-1">
-    
+    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-paper-version.css?v=20261204-tableau">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-sauvegarde.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/collaboration.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/student-evaluation.css">
@@ -101,7 +101,7 @@
     <div class="course-save-panel course-toolbar">
         <p id="course-identity" hidden></p>
         <p id="course-save-status" role="status" aria-live="polite">Préparation de la séance…</p>
-        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
+        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-paper-toggle">Version papier</button><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
     </div>
     <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="true">
         <div class="course-group-heading"><h2 id="course-group-heading" tabindex="-1">Travailler ensemble</h2><button type="button" id="course-group-close">Revenir au cours</button></div>
@@ -200,6 +200,121 @@
     <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">J’ai compris l’objectif : commencer la première mission <span aria-hidden="true">→</span></a></nav>
 </header>
 
+<section id="course-paper-version" class="course-paper-version" hidden aria-labelledby="course-paper-title">
+    <article class="course-paper-sheet">
+        <header><p class="course-paper-class">Technologie — 4e</p><p class="course-paper-kicker">Cours et exercices — version papier</p><h2 id="course-paper-title"><span class="course-paper-number">Séance 32</span> — Traduire l’algorithme en blocs</h2><p>Tu réponds directement sur cette feuille. Les questions « Pour t’entraîner » sont à faire si tu as fini.</p></header>
+        
+        <section class="course-paper-section">
+            <h3>Pourquoi cette séance ?</h3>
+            
+<p>Problématique : Comment traduire un algorithme en programme qui fonctionne ?</p>
+    
+
+<p>En séance 31, tu as écrit l’algorithme du jeu « Récolte ».</p>
+    
+
+<p>Aujourd’hui, tu le traduis en blocs dans MakeCode Arcade.</p>
+    
+
+
+            
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 1 — Le panier</h3>
+            
+<p>Ta mission : Tu vas commencer à programmer le jeu « Récolte » dans MakeCode Arcade : le panier qui se déplace avec les flèches. On attend un panier qui fonctionne et le bloc qui traduit la règle.</p>
+    
+
+<ol><li>Ouvre MakeCode Arcade, nouveau projet 4e_S32_tonprenom.</li><li>Crée un sprite « panier » (type Player) en bas de l’écran.</li><li>Ajoute « déplacer panier avec les boutons » et mets la vitesse verticale à 0.</li><li>Teste avec les flèches.</li></ol>
+    
+
+<p>Pourquoi vitesse verticale 0 ? Le panier ne doit bouger que de gauche à droite, comme dans les règles.</p>
+    
+
+<p>Ressource : MakeCode Arcade (gratuit, dans le navigateur) (https://arcade.makecode.com/)</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Quel bloc traduit « QUAND on appuie sur une flèche : déplacer le panier » ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Que fait la vitesse verticale 0 ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-tableau"><span>Pour t’entraîner — Dans MakeCode Arcade, dans quelle catégorie as-tu trouvé chaque bloc ?</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th></tr></thead><tbody><tr><td>« choisir au hasard de … à … »</td><td></td></tr><tr><td>« quand … de type Player chevauche … de type Food »</td><td></td></tr><tr><td>« à chaque 2000 ms »</td><td></td></tr><tr><td>« déplacer … avec les boutons »</td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 2 — Les fruits</h3>
+            
+<p>Pourquoi on change d’exercice ? Le panier bouge. Fais tomber les fruits.</p>
+    
+
+<p>Ta mission : Tu vas programmer les fruits qui tombent et le score du jeu « Récolte », en traduisant ton algorithme de la séance 31. On attend l’association entre chaque ligne de l’algorithme et son bloc.</p>
+    
+
+<ol><li>Dans « à chaque 2000 ms », crée un sprite « fruit » (type Food) en haut, x au hasard entre 10 et 150.</li><li>Donne-lui vy = 50.</li><li>Ajoute « quand Player chevauche Food » : score +1, détruire le fruit.</li><li>Teste.</li></ol>
+    
+
+<p>Pourquoi tester après chaque partie ? Si un bug apparaît, on sait qu’il vient de la dernière partie ajoutée.</p>
+    
+
+<p>Ressource : MakeCode Arcade (gratuit, dans le navigateur) (https://arcade.makecode.com/)</p>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-tableau"><span>Associe chaque ligne de l’algorithme à son bloc.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Algorithme</th><th scope="col">Bloc Arcade</th></tr></thead><tbody><tr><td>Toutes les 2 secondes</td><td></td></tr><tr><td>Position au hasard</td><td></td></tr><tr><td>QUAND le panier touche un fruit</td><td></td></tr></tbody></table></div></li><li class="course-paper-calcul"><span>Pour t’entraîner — L’écran d’Arcade mesure 160 pixels de large. Le fruit apparaît à un x choisi au hasard entre 10 et 150. Combien de pixels séparent la position la plus à gauche de la plus à droite ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span></span></li><li class="course-paper-calcul"><span>Avec vy = 50, un fruit descend de 50 pixels par seconde. L’écran mesure 120 pixels de haut. En combien de secondes un fruit traverse-t-il l’écran de haut en bas ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> s</span></li><li><span>Tu veux que les fruits tombent deux fois plus vite. Que changes-tu ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 3 — Les vies</h3>
+            
+<p>Pourquoi on change d’exercice ? Les fruits tombent. Il manque les vies.</p>
+    
+
+<p>Ta mission : Tu vas programmer les vies du jeu « Récolte » : un fruit qui touche le sol fait perdre une vie. On attend la description des blocs utilisés.</p>
+    
+
+<ol><li>Au démarrage, mets les vies à 3.</li><li>Quand un fruit sort par le bas (y &gt; 120), retire une vie et détruis le fruit.</li><li>Teste : à 0 vie, la partie s’arrête.</li></ol>
+    
+
+<p>Pourquoi les vies ? Elles donnent un enjeu au joueur : c’est la condition de fin de partie.</p>
+    
+
+<p>Ressource : MakeCode Arcade (gratuit, dans le navigateur) (https://arcade.makecode.com/)</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Décris les blocs utilisés pour retirer une vie quand un fruit touche le sol.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Pour t’entraîner — Pourquoi utilise-t-on la condition « y &gt; 120 » pour savoir qu’un fruit touche le sol ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Défi (facultatif) — Pour aller plus loin</h3>
+            
+<p>Le jeu peut afficher un message de fin.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Ajoute « Bravo ! » quand le score atteint 20. Quel bloc ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Conclusion de ton travail</h3>
+            
+<p>Pourquoi on change d’exercice ? Ton jeu prend forme. Il reste à répondre au problème de départ.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Réponds au problème du jour : comment as-tu traduit ton algorithme en programme ? Donne deux exemples.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>À retenir</h3>
+            
+<ul><li>QUAND → événement ; SI → « si … alors » ; RÉPÉTER → « toujours » / « à chaque … ms ».</li><li>Tester après chaque partie.</li></ul>
+    
+
+
+            
+        </section>
+        
+    </article>
+</section>
 
     <fieldset id="course-answers" class="course-answer-fields" disabled>
         <legend>Réponses aux activités</legend>
@@ -560,7 +675,7 @@
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-steps.js?v=20261029-steps-1"></script>
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-progress.js"></script>
-
+<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-paper-version.js?v=20261022-paper-tab-1"></script>
 
 
 <script type="module" src="/tifsec-test-eleves/assets/js/eleve/student-theme.js"></script>

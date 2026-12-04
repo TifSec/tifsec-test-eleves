@@ -47,7 +47,7 @@
     
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-activites.css?v=20261125-calcul">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-layout.css?v=20261029-mission-1">
-    
+    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-paper-version.css?v=20261204-tableau">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-sauvegarde.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/collaboration.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/student-evaluation.css">
@@ -101,7 +101,7 @@
     <div class="course-save-panel course-toolbar">
         <p id="course-identity" hidden></p>
         <p id="course-save-status" role="status" aria-live="polite">Préparation de la séance…</p>
-        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
+        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-paper-toggle">Version papier</button><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
     </div>
     <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="true">
         <div class="course-group-heading"><h2 id="course-group-heading" tabindex="-1">Travailler ensemble</h2><button type="button" id="course-group-close">Revenir au cours</button></div>
@@ -206,6 +206,137 @@
     <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">J’ai compris l’objectif : commencer la première mission <span aria-hidden="true">→</span></a></nav>
 </header>
 
+<section id="course-paper-version" class="course-paper-version" hidden aria-labelledby="course-paper-title">
+    <article class="course-paper-sheet">
+        <header><p class="course-paper-class">Technologie — 5e</p><p class="course-paper-kicker">Cours et exercices — version papier</p><h2 id="course-paper-title"><span class="course-paper-number">Séance 16</span> — Calc n° 1 : dix jours de pluie dans la cuve</h2><p>Tu réponds directement sur cette feuille. Les questions « Pour t’entraîner » sont à faire si tu as fini.</p></header>
+        
+        <section class="course-paper-section">
+            <h3>Pourquoi cette séance ?</h3>
+            
+<p>Problématique : Comment un tableur aide-t-il à analyser les relevés de pluie de la cuve ?</p>
+    
+
+<p>En séance 15, tu as décrit la cuve avec des données.</p>
+    
+
+<p>Avec des relevés sur plusieurs jours, il devient difficile de tout calculer à la main. Le tableur le fait pour toi. Ton fichier reste sur l’ordinateur ; sur le site, tu écris tes formules et tes résultats.</p>
+    
+
+
+            
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 1 — Saisir les données</h3>
+            
+<p>Ta mission : Tu vas saisir dans Calc les relevés de pluie de dix jours (document 1) pour la cuve. On attend une valeur lue dans le document et l’adresse d’une cellule.</p>
+    
+
+<p>Voici les relevés de pluie de dix jours (données inventées pour l’exercice). Un toit de 20 m² envoie 20 litres d’eau dans la cuve pour chaque millimètre de pluie.</p>
+    
+
+<div class="cours-table-wrapper"><table class="cours-table"><caption>Document 1 — Relevés de pluie</caption><thead><tr><th scope="col">Jour</th><th scope="col">Pluie (mm)</th></tr></thead><tbody><tr><td>1</td><td>0</td></tr><tr><td>2</td><td>5</td></tr><tr><td>3</td><td>12</td></tr><tr><td>4</td><td>0</td></tr><tr><td>5</td><td>0</td></tr><tr><td>6</td><td>8</td></tr><tr><td>7</td><td>3</td></tr><tr><td>8</td><td>0</td></tr><tr><td>9</td><td>15</td></tr><tr><td>10</td><td>2</td></tr></tbody></table></div>
+    
+
+<ol><li>Ouvre LibreOffice Calc (ou Excel) et enregistre le fichier sous 5e_S16_tonprenom.ods.</li><li>En A1, écris Jour ; en B1, écris Pluie (mm) ; en C1, écris Eau récupérée (L).</li><li>Recopie les jours dans la colonne A (A2 à A11) et la pluie dans la colonne B (B2 à B11).</li></ol>
+    
+
+<blockquote>Réflexe brevet n° 6 : pour lire un tableau, je croise une ligne et une colonne. Exemple : dans le document 1, la ligne du jour 3 croise la colonne Pluie : 12 mm.</blockquote>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-calcul"><span>D’après le document 1, combien de millimètres de pluie sont tombés le jour 6 ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> mm</span></li><li><span>Dans ton tableur, dans quelle cellule se trouve la pluie du jour 1 ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-tableau"><span>Pour t’entraîner — D’après le document 1, combien de millimètres de pluie ?</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th></tr></thead><tbody><tr><td>Jour 7</td><td></td></tr><tr><td>Jour 3</td><td></td></tr><tr><td>Jour 9</td><td></td></tr></tbody></table></div></li><li class="course-paper-tableau"><span>Dans ton tableur (jours en A2 à A11, pluie en B2 à B11), quelle cellule contient…</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th></tr></thead><tbody><tr><td>le numéro du jour 10 ?</td><td></td></tr><tr><td>la pluie du jour 3 ?</td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 2 — Calculer avec des formules</h3>
+            
+<p>Pourquoi on change d’exercice ? Tes données sont saisies. Le tableur peut maintenant calculer à ta place, à condition d’écrire la bonne formule.</p>
+    
+
+<p>Ta mission : Tu vas faire calculer par Calc l’eau récupérée chaque jour et le total de pluie, avec des formules. On attend la formule de B12 et le total affiché.</p>
+    
+
+<p>Exemple expliqué : pour l’eau récupérée le jour 1, on multiplie la pluie par 20. En C2, on écrit =B2*20. Le tableur affiche le résultat.</p>
+    
+
+<ol><li>En C2, écris =B2*20 puis appuie sur Entrée.</li><li>Sélectionne C2, attrape le petit carré en bas à droite et tire jusqu’à C11 : la formule se recopie pour chaque jour.</li><li>En A12, écris Total. En B12, écris =SOMME(B2:B11). En C12, écris =SOMME(C2:C11).</li></ol>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Écris exactement la formule que tu as mise en B12.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-calcul"><span>Quel total de pluie (en mm) le tableur affiche-t-il en B12 ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> mm</span></li><li><span>Pour t’entraîner — Tu recopies la formule =B2*20 de C2 jusqu’en C5. Quelle formule contient C5 ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 3 — Lire les résultats du tableur</h3>
+            
+<p>Pourquoi on change d’exercice ? Les formules sont écrites. Lis maintenant ce que le tableur a calculé.</p>
+    
+
+<p>Ta mission : Tu vas lire, dans ta feuille Calc, l’eau récupérée par la cuve en 10 jours et le résultat d’une formule recopiée. On attend deux valeurs lues dans ton tableur.</p>
+    
+
+<ol><li>Regarde la cellule C12 : le total d’eau récupérée.</li><li>Clique sur la cellule C4 et lis la formule dans la barre en haut.</li><li>Note la valeur affichée dans la cellule.</li></ol>
+    
+
+<p>Pourquoi cliquer sur la cellule ? La cellule montre le résultat ; la barre de formule montre le calcul qui le produit.</p>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-calcul"><span>Combien de litres d’eau la cuve a-t-elle récupérés en 10 jours (C12) ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> L</span></li><li class="course-paper-calcul"><span>Le jour 3, quelle formule est en C4 et quelle valeur affiche-t-elle ? Écris seulement la valeur.</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> L</span></li><li class="course-paper-calcul"><span>Pour t’entraîner — Le jour 9, combien de litres la cuve a-t-elle récupérés ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> L</span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 4 — Trier et filtrer</h3>
+            
+<p>Pourquoi on change d’exercice ? Les totaux sont calculés. Pour répondre à d’autres questions (le jour le plus pluvieux, les jours secs), on trie et on filtre.</p>
+    
+
+<p>Ta mission : Tu vas trier et filtrer les relevés de pluie dans Calc. On attend le premier jour après le tri, le nombre de jours sans pluie et la différence entre trier et filtrer.</p>
+    
+
+<ol><li>Sélectionne les cellules A1 à C11.</li><li>Menu Données &gt; Trier : trie selon la colonne Pluie (mm), ordre décroissant.</li><li>Annule le tri (Ctrl + Z), puis Données &gt; AutoFiltre.</li><li>Clique sur la flèche de la colonne Pluie et coche seulement 0 : tu vois les jours sans pluie.</li></ol>
+    
+
+<p>Trier change l’ordre des lignes ; filtrer cache les lignes qui ne t’intéressent pas, sans les effacer.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Après le tri décroissant, quel jour apparaît en premier ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-calcul"><span>Avec le filtre, combien de jours sans pluie vois-tu ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> jours</span></li><li><span>Quelle est la différence entre trier et filtrer ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-calcul"><span>Pour t’entraîner — Fichier du mois : quel total de pluie la formule =SOMME(B2:B31) affiche-t-elle ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> mm</span></li><li class="course-paper-calcul"><span>Fichier du mois : combien de litres d’eau la cuve a-t-elle récupérés en tout ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> L</span></li><li class="course-paper-calcul"><span>Fichier du mois : après un tri décroissant sur la pluie, quel jour apparaît en premier ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span></span></li><li class="course-paper-calcul"><span>Fichier du mois : avec l’AutoFiltre sur 0, combien de jours sans pluie vois-tu ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Défi (facultatif) — Défi : la moyenne</h3>
+            
+<p>La fonction MOYENNE calcule la moyenne d’une plage.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Écris la formule qui calcule la pluie moyenne par jour, et donne le résultat.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Conclusion de ton travail</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu as saisi, calculé, trié et filtré. Il reste à répondre au problème de départ.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Réponds au problème du jour : comment un tableur aide-t-il à analyser les relevés de pluie de la cuve ? Donne deux exemples de ce que tu as fait.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>À retenir</h3>
+            
+<ul><li>Une cellule se repère par sa colonne et sa ligne (B2). Une formule commence par =.</li><li>=SOMME(B2:B11) additionne la plage ; une formule se recopie en tirant la poignée.</li><li>Trier change l’ordre ; filtrer cache des lignes sans les effacer.</li><li>Réflexe brevet n° 6 : je lis un tableau en croisant une ligne et une colonne.</li></ul>
+    
+
+
+            
+        </section>
+        
+    </article>
+</section>
 
     <fieldset id="course-answers" class="course-answer-fields" disabled>
         <legend>Réponses aux activités</legend>
@@ -623,7 +754,7 @@
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-steps.js?v=20261029-steps-1"></script>
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-progress.js"></script>
-
+<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-paper-version.js?v=20261022-paper-tab-1"></script>
 
 
 <script type="module" src="/tifsec-test-eleves/assets/js/eleve/student-theme.js"></script>

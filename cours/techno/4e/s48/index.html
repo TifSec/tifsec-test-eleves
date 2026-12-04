@@ -47,7 +47,7 @@
     
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-activites.css?v=20261125-calcul">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-layout.css?v=20261029-mission-1">
-    
+    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-paper-version.css?v=20261204-tableau">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-sauvegarde.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/collaboration.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/student-evaluation.css">
@@ -101,7 +101,7 @@
     <div class="course-save-panel course-toolbar">
         <p id="course-identity" hidden></p>
         <p id="course-save-status" role="status" aria-live="polite">Préparation de la séance…</p>
-        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
+        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-paper-toggle">Version papier</button><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
     </div>
     <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="true">
         <div class="course-group-heading"><h2 id="course-group-heading" tabindex="-1">Travailler ensemble</h2><button type="button" id="course-group-close">Revenir au cours</button></div>
@@ -198,6 +198,115 @@
     <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">J’ai compris l’objectif : commencer la première mission <span aria-hidden="true">→</span></a></nav>
 </header>
 
+<section id="course-paper-version" class="course-paper-version" hidden aria-labelledby="course-paper-title">
+    <article class="course-paper-sheet">
+        <header><p class="course-paper-class">Technologie — 4e</p><p class="course-paper-kicker">Cours et exercices — version papier</p><h2 id="course-paper-title"><span class="course-paper-number">Séance 48</span> — Revue de projet : le tracker communique</h2><p>Tu réponds directement sur cette feuille. Les questions « Pour t’entraîner » sont à faire si tu as fini.</p></header>
+        
+        <section class="course-paper-section">
+            <h3>Pourquoi cette séance ?</h3>
+            
+<p>Problématique : Notre tracker communicant répond-il au cahier des charges, et savons-nous le prouver ?</p>
+    
+
+<p>C’est la fin du projet commencé en séance 41.</p>
+    
+
+<p>Chaque groupe présente en 4 minutes, avec démonstration si possible.</p>
+    
+
+
+            
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 1 — Préparer notre bilan</h3>
+            
+<p>Ta mission : Tu vas faire le bilan de ton groupe avant la revue de projet : comparer le tracker communicant au cahier des charges écrit en séance 41, avec les preuves des tests. On attend un critère réussi et un critère moins réussi, chacun avec une preuve.</p>
+    
+
+<div class="cours-table-wrapper"><table class="cours-table"><caption>Grille de la revue de projet</caption><thead><tr><th scope="col">Critère</th><th scope="col">Question</th></tr></thead><tbody><tr><td>Besoin</td><td>Est-il clair ?</td></tr><tr><td>Cahier des charges</td><td>Les critères sont-ils vérifiés ?</td></tr><tr><td>Preuves</td><td>Y a-t-il des tests chiffrés ?</td></tr><tr><td>Oral</td><td>Parlent-ils sans lire ?</td></tr></tbody></table></div>
+    
+
+<ol><li>Relis le cahier des charges de ton groupe (séance 41).</li><li>Pour chaque critère, cherche la preuve : un test, une mesure (séances 45 et 46).</li><li>Repère le critère le mieux respecté et le moins bien respecté.</li></ol>
+    
+
+<p>Pourquoi des preuves ? Dire « ça marche » ne suffit pas : une revue de projet s’appuie sur des mesures.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Quel critère du cahier des charges votre tracker communicant respecte-t-il le mieux ? Lequel moins bien ? Donne une preuve pour chacun.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-tableau"><span>Pour t’entraîner — Ces affirmations sont-elles des preuves ? Réponds par « Preuve » ou « Pas une preuve » et justifie.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th><th scope="col">Pourquoi ?</th></tr></thead><tbody><tr><td>« 9 messages sur 10 reçus à 10 m »</td><td></td><td></td></tr><tr><td>« Notre tracker marche super bien »</td><td></td><td></td></tr><tr><td>« On a beaucoup travaillé »</td><td></td><td></td></tr><tr><td>« La lumière maximale est de 470, à 13 h »</td><td></td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 2 — Évaluer un autre groupe</h3>
+            
+<p>Pourquoi on change d’exercice ? Ton bilan est prêt. Écoute maintenant les autres groupes.</p>
+    
+
+<p>Ta mission : Tu vas évaluer la présentation d’un autre groupe avec la grille de la revue de projet. On attend une évaluation des quatre critères et un conseil précis.</p>
+    
+
+<ol><li>Écoute la présentation d’un autre groupe.</li><li>Pour chaque critère de la grille, note oui / en partie / non et un mot d’explication.</li><li>Écris un conseil précis et bienveillant.</li></ol>
+    
+
+<p>Pourquoi évaluer les autres ? Tu apprends à repérer ce qui rend une présentation convaincante, et tu l’appliques ensuite à la tienne.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Évalue un autre groupe sur les quatre critères de la grille (oui / en partie / non + un mot) et donne-lui un conseil.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Pour t’entraîner — Quel conseil donné à un autre groupe est le plus utile ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 3 — Une version 2</h3>
+            
+<p>Pourquoi on change d’exercice ? Les revues sont faites. Pense à la suite.</p>
+    
+
+<p>Ta mission : Tu vas proposer une amélioration du tracker communicant pour une version 2, à partir des conseils reçus à la revue. On attend une amélioration, le critère qu’elle améliore et un test.</p>
+    
+
+<ol><li>Relis les conseils reçus par ton groupe.</li><li>Choisis une amélioration réaliste du tracker communicant.</li><li>Dis quel critère elle améliore et comment la tester.</li></ol>
+    
+
+<p>Pourquoi une version 2 ? Un projet ne s’arrête pas à la revue : les défauts trouvés deviennent les améliorations suivantes.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Propose une amélioration pour une version 2 du tracker communicant : quel critère améliore-t-elle, et comment la testerais-tu ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-tableau"><span>Pour t’entraîner — Quel critère chaque amélioration de version 2 améliore-t-elle ?</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th></tr></thead><tbody><tr><td>Placer le récepteur près de la fenêtre</td><td></td></tr><tr><td>Envoyer les mesures toutes les secondes</td><td></td></tr><tr><td>Mettre le récepteur en veille entre deux messages</td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Défi (facultatif) — Pour aller plus loin</h3>
+            
+<p>Les grandes entreprises font des revues de projet à chaque étape.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Pourquoi ne pas attendre la fin du projet pour faire le point ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Conclusion de ton travail</h3>
+            
+<p>Pourquoi on change d’exercice ? Les revues sont terminées. Fais le bilan.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Réponds au problème du jour : votre tracker répond-il au cahier des charges ? Qu’as-tu appris dans ce projet ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>À retenir</h3>
+            
+<ul><li>Revue de projet : comparer au cahier des charges avec des preuves ; proposer des améliorations.</li></ul>
+    
+
+
+            
+        </section>
+        
+    </article>
+</section>
 
     <fieldset id="course-answers" class="course-answer-fields" disabled>
         <legend>Réponses aux activités</legend>
@@ -465,7 +574,7 @@
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-steps.js?v=20261029-steps-1"></script>
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-progress.js"></script>
-
+<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-paper-version.js?v=20261022-paper-tab-1"></script>
 
 
 <script type="module" src="/tifsec-test-eleves/assets/js/eleve/student-theme.js"></script>

@@ -47,7 +47,7 @@
     
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-activites.css?v=20261125-calcul">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-layout.css?v=20261029-mission-1">
-    
+    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-paper-version.css?v=20261204-tableau">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-sauvegarde.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/collaboration.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/student-evaluation.css">
@@ -101,7 +101,7 @@
     <div class="course-save-panel course-toolbar">
         <p id="course-identity" hidden></p>
         <p id="course-save-status" role="status" aria-live="polite">Préparation de la séance…</p>
-        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
+        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-paper-toggle">Version papier</button><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
     </div>
     <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="true">
         <div class="course-group-heading"><h2 id="course-group-heading" tabindex="-1">Travailler ensemble</h2><button type="button" id="course-group-close">Revenir au cours</button></div>
@@ -196,6 +196,124 @@
     <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">J’ai compris l’objectif : commencer la première mission <span aria-hidden="true">→</span></a></nav>
 </header>
 
+<section id="course-paper-version" class="course-paper-version" hidden aria-labelledby="course-paper-title">
+    <article class="course-paper-sheet">
+        <header><p class="course-paper-class">Technologie — 4e</p><p class="course-paper-kicker">Cours et exercices — version papier</p><h2 id="course-paper-title"><span class="course-paper-number">Séance 49</span> — Entraînement au brevet n° 5 : un dossier complet</h2><p>Tu réponds directement sur cette feuille. Les questions « Pour t’entraîner » sont à faire si tu as fini.</p></header>
+        
+        <section class="course-paper-section">
+            <h3>Pourquoi cette séance ?</h3>
+            
+<p>Problématique : Suis-je capable de traiter un dossier complet de type brevet en 30 minutes ?</p>
+    
+
+<p>Toute l’année, tu as enrichi tes réflexes.</p>
+    
+
+<p>Aujourd’hui, un dossier complet en 30 minutes sur l’arrosage automatique connecté du potager (situation inventée), puis correction.</p>
+    
+
+
+            
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 1 — Analyser le système (10 minutes)</h3>
+            
+<p>Ta mission : Tu vas t’entraîner au brevet sur un dossier complet : l’arrosage automatique connecté du potager du collège (documents 1 et 2, situation inventée). Partie 1 : on attend la fonction de trois constituants et l’algorithme de l’arrosage. Garde 10 minutes pour cette partie.</p>
+    
+
+<h4>Document 1 — L’arrosage connecté du potager du collège (situation inventée)</h4>
+    
+
+<blockquote>Un capteur d’humidité planté dans la terre mesure l’humidité (0 = sec, 100 = très humide). Si l’humidité est inférieure à 30 et qu’il ne pleut pas (capteur de pluie), la carte ouvre l’électrovanne pendant 10 minutes. Un panneau solaire charge une batterie qui alimente le système. Toutes les heures, la carte envoie l’humidité par radio à une carte placée dans la salle de technologie.</blockquote>
+    
+
+<h4>Document 2 — Mesures d’une semaine</h4>
+    
+
+<div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Jour</th><th scope="col">Lundi</th><th scope="col">Mardi</th><th scope="col">Mercredi</th><th scope="col">Jeudi</th><th scope="col">Vendredi</th></tr></thead><tbody><tr><td>Humidité à 8 h</td><td>45</td><td>32</td><td>25</td><td>60</td><td>28</td></tr><tr><td>Pluie ?</td><td>Non</td><td>Non</td><td>Non</td><td>Oui</td><td>Oui</td></tr></tbody></table></div>
+    
+
+<ol><li>Lis tout le document 1 une première fois, sans répondre.</li><li>Repère les constituants : capteurs, carte, électrovanne, panneau, batterie.</li><li>Classe-les (chaîne d’information ou d’énergie) et écris l’algorithme.</li></ol>
+    
+
+<p>Pourquoi un temps par partie ? Au brevet, on gère son temps (R10) : 10 minutes par partie évitent de bloquer sur une question.</p>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-tableau"><span>D’après le document 1, écris la chaîne et la fonction de chaque constituant de l’arrosage connecté.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Constituant</th><th scope="col">Chaîne et fonction</th></tr></thead><tbody><tr><td>Capteur d’humidité</td><td></td></tr><tr><td>Électrovanne</td><td></td></tr><tr><td>Panneau solaire</td><td></td></tr></tbody></table></div></li><li><span>D’après le document 1, écris l’algorithme de l’arrosage en langage naturel (R12).</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-tableau"><span>Pour t’entraîner — D’après le document 1, à quelle chaîne appartient chaque constituant, et quelle est sa fonction ?</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th></tr></thead><tbody><tr><td>Capteur d’humidité</td><td></td></tr><tr><td>Carte</td><td></td></tr><tr><td>Batterie</td><td></td></tr><tr><td>Capteur de pluie</td><td></td></tr><tr><td>Électrovanne</td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 2 — Exploiter les mesures (10 minutes)</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu as compris le système. Utilise maintenant les mesures.</p>
+    
+
+<p>Ta mission : Partie 2 du dossier : tu vas utiliser les mesures d’une semaine (document 2) et l’algorithme de la partie 1 pour savoir quand l’arrosage se déclenche. On attend des réponses qui citent les valeurs. Garde 10 minutes.</p>
+    
+
+<ol><li>Lis le document 2, jour par jour.</li><li>Pour chaque jour, vérifie les deux conditions : humidité &lt; 30 ? pas de pluie ?</li><li>Écris ta réponse en citant les valeurs.</li></ol>
+    
+
+<p>Pourquoi vérifier les deux conditions ? Avec un ET, il faut que les deux soient vraies : une seule ne suffit pas.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>D’après les documents 1 et 2, quel jour l’arrosage du potager se déclenche-t-il ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-calcul"><span>La carte du potager envoie l’humidité toutes les heures. Combien de messages envoie-t-elle en une journée ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> messages</span></li><li class="course-paper-tableau"><span>Pour t’entraîner — Pour chaque jour du document 2, l’arrosage se déclenche-t-il ?</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th></tr></thead><tbody><tr><td>Mercredi (25, pas de pluie)</td><td></td></tr><tr><td>Lundi (45, pas de pluie)</td><td></td></tr><tr><td>Vendredi (28, pluie)</td><td></td></tr><tr><td>Mardi (32, pas de pluie)</td><td></td></tr></tbody></table></div></li><li class="course-paper-calcul"><span>Pendant cette semaine, combien de minutes l’électrovanne est-elle ouverte en tout ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> min</span></li><li class="course-paper-calcul"><span>L’électrovanne laisse passer 6 litres par minute. Combien de litres sont arrosés cette semaine ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> L</span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 3 — Protocole et environnement (10 minutes)</h3>
+            
+<p>Pourquoi on change d’exercice ? Il reste la dernière partie du dossier.</p>
+    
+
+<p>Ta mission : Partie 3 du dossier : tu vas proposer un protocole pour vérifier le capteur d’humidité, puis comparer l’arrosage connecté à un arrosage à heure fixe. On attend un protocole en trois points et un avantage justifié. Garde du temps pour relire.</p>
+    
+
+<ol><li>Écris un protocole pour vérifier le capteur d’humidité (R15) : je change, je mesure, je garde identique.</li><li>Compare avec un arrosage à heure fixe et justifie avec « car » (R4).</li><li>Relis toutes tes réponses (R16).</li></ol>
+    
+
+<p>Pourquoi relire ? Les dernières minutes servent à vérifier les unités et les justifications : ce sont des points faciles à gagner.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Propose un protocole pour vérifier que le capteur d’humidité du potager donne des mesures fiables (R15).</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Donne un avantage pour l’environnement de l’arrosage connecté par rapport à un arrosage à heure fixe. Justifie avec « car » (R4).</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-calcul"><span>Pour t’entraîner — Un arrosage à heure fixe arrose 10 minutes chaque jour, du lundi au vendredi, à 6 L/min. Combien de litres utilise-t-il ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> L</span></li><li class="course-paper-calcul"><span>Combien de litres l’arrosage connecté a-t-il économisés cette semaine par rapport à l’arrosage à heure fixe ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> L</span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Défi (facultatif) — Pour aller plus loin</h3>
+            
+<p>Le potager reçoit aussi un capteur de température.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Ajoute une condition à l’algorithme pour ne pas arroser s’il gèle.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Conclusion de ton travail</h3>
+            
+<p>Pourquoi on change d’exercice ? Le temps est écoulé. Fais le point.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Quel réflexe de 4e (R11 à R16) t’a été le plus utile dans le dossier de l’arrosage ? Donne un exemple de ta copie, puis dis comment tu as réparti tes 30 minutes.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>À retenir</h3>
+            
+<ul><li>Gérer son temps (R10) et utiliser tous les réflexes R1 à R16.</li></ul>
+    
+
+
+            
+        </section>
+        
+    </article>
+</section>
 
     <fieldset id="course-answers" class="course-answer-fields" disabled>
         <legend>Réponses aux activités</legend>
@@ -590,7 +708,7 @@
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-steps.js?v=20261029-steps-1"></script>
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-progress.js"></script>
-
+<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-paper-version.js?v=20261022-paper-tab-1"></script>
 
 
 <script type="module" src="/tifsec-test-eleves/assets/js/eleve/student-theme.js"></script>

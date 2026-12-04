@@ -47,7 +47,7 @@
     
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-activites.css?v=20261125-calcul">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-layout.css?v=20261029-mission-1">
-    
+    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-paper-version.css?v=20261204-tableau">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-sauvegarde.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/collaboration.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/student-evaluation.css">
@@ -101,7 +101,7 @@
     <div class="course-save-panel course-toolbar">
         <p id="course-identity" hidden></p>
         <p id="course-save-status" role="status" aria-live="polite">Préparation de la séance…</p>
-        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
+        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-paper-toggle">Version papier</button><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
     </div>
     <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="true">
         <div class="course-group-heading"><h2 id="course-group-heading" tabindex="-1">Travailler ensemble</h2><button type="button" id="course-group-close">Revenir au cours</button></div>
@@ -200,6 +200,129 @@
     <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">J’ai compris l’objectif : commencer la première mission <span aria-hidden="true">→</span></a></nav>
 </header>
 
+<section id="course-paper-version" class="course-paper-version" hidden aria-labelledby="course-paper-title">
+    <article class="course-paper-sheet">
+        <header><p class="course-paper-class">Technologie — 4e</p><p class="course-paper-kicker">Cours et exercices — version papier</p><h2 id="course-paper-title"><span class="course-paper-number">Séance 38</span> — Afficher l’étage sur l’écran</h2><p>Tu réponds directement sur cette feuille. Les questions « Pour t’entraîner » sont à faire si tu as fini.</p></header>
+        
+        <section class="course-paper-section">
+            <h3>Pourquoi cette séance ?</h3>
+            
+<p>Problématique : Comment compléter le programme du monte-charge pour qu’il affiche en permanence l’étage de la cabine ?</p>
+    
+
+<p>En séance 37, tu as associé des distances mesurées par le capteur à ultrasons aux positions de la cabine.</p>
+    
+
+<p>Aujourd’hui, tu complètes le programme pour afficher l’étage sur l’écran, puis un groupe à la fois le teste sur la maquette.</p>
+    
+
+
+            
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 1 — Trouver ce qui manque</h3>
+            
+<p>Ta mission : Tu vas compléter un programme incomplet (affiché ci-dessous) qui doit afficher sur l’écran du monte-charge la position de la cabine, à partir de la distance mesurée par le capteur à ultrasons. Tu t’appuies sur les plages de distances de la séance 37. On attend les deux trous complétés.</p>
+    
+
+<blockquote>Réflexe brevet n° 13 : je cherche le bloc ou la ligne qui manque en comparant ce que fait le programme et ce qu’il devrait faire.</blockquote>
+    
+
+<pre class="cours-code"><code>toujours
+    distance = distance mesurée sur P2 (cm)
+    si distance &lt; 8 alors
+        écrire « ETAGE »
+    sinon si ………… alors
+        écrire « RDC »
+    sinon
+        écrire « ……… »
+    pause 200 ms</code></pre>
+    
+
+<ol><li>Lis le réflexe R13.</li><li>Lis le programme incomplet ligne par ligne.</li><li>Compare avec ce qu’il doit faire : ETAGE si moins de 8 cm, RDC si plus de 24 cm, MILIEU sinon.</li><li>Écris ce qui manque dans chaque trou.</li></ol>
+    
+
+<p>Pourquoi comparer ? On trouve ce qui manque en mettant côte à côte ce que fait le programme et ce qu’il devrait faire.</p>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-tableau"><span>Complète les deux trous du programme d’affichage de l’étage du monte-charge.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Trou</th><th scope="col">Ce qu’il faut écrire</th></tr></thead><tbody><tr><td>Condition du « sinon si »</td><td></td></tr><tr><td>Texte du dernier « sinon »</td><td></td></tr></tbody></table></div></li><li class="course-paper-tableau"><span>Pour t’entraîner — Avec le programme complété, qu’affiche l’écran ?</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th></tr></thead><tbody><tr><td>distance = 3 cm</td><td></td></tr><tr><td>distance = 30 cm</td><td></td></tr><tr><td>distance = 12 cm</td><td></td></tr><tr><td>distance = 24 cm</td><td></td></tr></tbody></table></div></li><li><span>Que manque-t-il dans le premier trou ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 2 — Programmer dans le simulateur</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu sais ce qui manque. Programme-le dans le simulateur.</p>
+    
+
+<p>Ta mission : Tu vas ajouter les blocs de la mission 1 dans une copie du programme du monte-charge, puis les tester dans le simulateur MakeCode en réglant la distance du capteur. On attend un tableau « attendu / observé » pour trois distances.</p>
+    
+
+<ol><li>Ouvre la copie du programme du monte-charge fournie par le professeur.</li><li>Ajoute les blocs de la mission 1 dans la boucle « toujours ».</li><li>Dans le simulateur, règle la distance (curseur de P2) à 5, puis 16, puis 26 cm.</li><li>Note à chaque fois ce que tu attends et ce qui s’affiche.</li></ol>
+    
+
+<p>Pourquoi noter « attendu » et « observé » ? Si les deux sont identiques, le programme est juste ; sinon, tu sais où chercher.</p>
+    
+
+<p>Ressource : MakeCode micro:bit (gratuit, dans le navigateur) (https://makecode.microbit.org/)</p>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-tableau"><span>Dans le simulateur, règle la distance du capteur et note ce que tu attends et ce qui s’affiche sur l’écran.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Distance réglée</th><th scope="col">Affichage attendu</th><th scope="col">Affichage observé</th></tr></thead><tbody><tr><td>5 cm</td><td></td><td></td></tr><tr><td>16 cm</td><td></td><td></td></tr><tr><td>26 cm</td><td></td><td></td></tr></tbody></table></div></li><li><span>Dans le programme du monte-charge, où faut-il placer ces nouveaux blocs ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-calcul"><span>Pour t’entraîner — Preuve de travail : dans le programme importé, quel nombre lis-tu pour la vitesse du moteur pendant la montée ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span></span></li><li><span>Preuve de travail : dans le programme importé, comment s’appellent les deux fonctions (blocs violets « fonction ») ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Preuve de travail : dans le programme importé, quel texte s’affiche juste au démarrage, avant tout appel ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Dans le simulateur, sur quelle broche règles-tu la distance du capteur à ultrasons ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 3 — Tester sur la maquette</h3>
+            
+<p>Pourquoi on change d’exercice ? Le simulateur fonctionne. Vérifie sur l’objet réel.</p>
+    
+
+<p>Ta mission : Tu vas observer ton programme d’affichage de l’étage sur le vrai monte-charge (le professeur le téléverse) et comparer avec le simulateur. On attend une observation précise de l’écran pendant un trajet et une explication.</p>
+    
+
+<ol><li>Quand c’est le tour de ton groupe, le professeur téléverse ton programme sur le monte-charge.</li><li>Observe l’écran pendant une montée, puis une descente.</li><li>Compare avec le simulateur.</li><li>Le professeur remet ensuite le programme d’origine.</li></ol>
+    
+
+<p>Pourquoi tester sur la maquette ? Le simulateur ne bouge pas vraiment : sur l’objet réel, la carte est occupée par la boucle de trajet, et des surprises apparaissent.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Sur la maquette, l’écran du monte-charge affiche-t-il l’étage pendant la montée, ou seulement à l’arrêt ? Propose une explication.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Pour t’entraîner — Sur la maquette, l’écran n’affiche pas l’étage pendant la montée. Que faudrait-il pour qu’il le fasse ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Défi (facultatif) — Pour aller plus loin</h3>
+            
+<p>Pendant le trajet, la boucle « tant que » occupe la carte.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Que faudrait-il changer dans le programme pour que l’étage s’affiche aussi pendant la montée ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Conclusion de ton travail</h3>
+            
+<p>Pourquoi on change d’exercice ? Ton programme affiche l’étage. Il reste à répondre au problème de départ.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Réponds au problème du jour : comment as-tu complété le programme du monte-charge, et comment l’as-tu testé ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>À retenir</h3>
+            
+<ul><li>Compléter un programme : comparer ce qu’il fait à ce qu’il doit faire (R13), ajouter, tester.</li><li>L’affichage permanent se place dans une boucle « toujours ».</li></ul>
+    
+
+
+            
+        </section>
+        
+    </article>
+</section>
 
     <fieldset id="course-answers" class="course-answer-fields" disabled>
         <legend>Réponses aux activités</legend>
@@ -632,7 +755,7 @@
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-steps.js?v=20261029-steps-1"></script>
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-progress.js"></script>
-
+<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-paper-version.js?v=20261022-paper-tab-1"></script>
 
 
 <script type="module" src="/tifsec-test-eleves/assets/js/eleve/student-theme.js"></script>

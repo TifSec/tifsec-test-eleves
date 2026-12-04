@@ -47,7 +47,7 @@
     
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-activites.css?v=20261125-calcul">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-layout.css?v=20261029-mission-1">
-    
+    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-paper-version.css?v=20261204-tableau">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-sauvegarde.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/collaboration.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/student-evaluation.css">
@@ -101,7 +101,7 @@
     <div class="course-save-panel course-toolbar">
         <p id="course-identity" hidden></p>
         <p id="course-save-status" role="status" aria-live="polite">Préparation de la séance…</p>
-        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
+        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-paper-toggle">Version papier</button><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
     </div>
     <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="true">
         <div class="course-group-heading"><h2 id="course-group-heading" tabindex="-1">Travailler ensemble</h2><button type="button" id="course-group-close">Revenir au cours</button></div>
@@ -204,6 +204,132 @@
     <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">J’ai compris l’objectif : commencer la première mission <span aria-hidden="true">→</span></a></nav>
 </header>
 
+<section id="course-paper-version" class="course-paper-version" hidden aria-labelledby="course-paper-title">
+    <article class="course-paper-sheet">
+        <header><p class="course-paper-class">Technologie — 5e</p><p class="course-paper-kicker">Cours et exercices — version papier</p><h2 id="course-paper-title"><span class="course-paper-number">Séance 30</span> — Arcade : comment faire bouger un personnage avec les boutons ?</h2><p>Tu réponds directement sur cette feuille. Les questions « Pour t’entraîner » sont à faire si tu as fini.</p></header>
+        
+        <section class="course-paper-section">
+            <h3>Pourquoi cette séance ?</h3>
+            
+<p>Problématique : Comment un programme fait-il réagir un personnage quand le joueur appuie sur les boutons ?</p>
+    
+
+<p>Les maquettes du collège (monte-charge, tracker) sont commandées par des programmes écrits avec des blocs, dans MakeCode.</p>
+    
+
+<p>Avant de les étudier, tu apprends à programmer en créant un jeu avec MakeCode Arcade, qui utilise les mêmes blocs. Ton jeu reste dans MakeCode ; sur le site, tu expliques ce que tu as fait.</p>
+    
+
+
+            
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 1 — Créer le personnage</h3>
+            
+<p>Ta mission : Tu vas créer un personnage dans MakeCode Arcade et le faire bouger avec les boutons, puis lire ton programme bloc par bloc (réflexe n° 9). On attend les entrées, la sortie et le rôle d’un bloc.</p>
+    
+
+<ol><li>Ouvre arcade.makecode.com et clique sur « Nouveau projet ». Nomme-le : 5e_S30_tonprenom.</li><li>Dans la catégorie « Sprites », fais glisser le bloc « définir mySprite à sprite … de type Player » dans « au démarrage ».</li><li>Clique sur le carré gris du bloc et dessine (ou choisis dans la galerie) ton personnage. Ne passe pas plus de 3 minutes sur le dessin !</li><li>Dans « Contrôleur », ajoute « déplacer mySprite avec les boutons » sous le bloc précédent.</li><li>Teste dans le simulateur à gauche avec les flèches du clavier.</li></ol>
+    
+
+<blockquote>Réflexe brevet n° 9 : je lis un programme bloc par bloc, de haut en bas, comme une recette : je dis ce que fait chaque bloc.</blockquote>
+    
+
+<pre class="cours-code"><code>au démarrage
+    définir mySprite à sprite [ton dessin] de type Player
+    déplacer mySprite avec les boutons</code></pre>
+    
+
+<p>Exemple expliqué : bloc 1, au démarrage du jeu, on crée un personnage (un sprite) rangé dans la variable mySprite. Bloc 2, on indique que ce personnage se déplace quand le joueur appuie sur les flèches.</p>
+    
+
+<p>Ressource : MakeCode Arcade (gratuit, dans le navigateur) (https://arcade.makecode.com/)</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Dans le programme de ton personnage Arcade, quelles sont les entrées ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Et quelle est la sortie de ce programme ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Explique avec tes mots ce que fait le bloc « déplacer mySprite avec les boutons ».</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-tableau"><span>Pour t’entraîner — Dans MakeCode Arcade, dans quelle catégorie as-tu trouvé chaque bloc ?</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th></tr></thead><tbody><tr><td>« définir mySprite rester à l’écran à vrai »</td><td></td></tr><tr><td>« déplacer mySprite avec les boutons »</td><td></td></tr><tr><td>« définir mySprite à sprite … de type Player »</td><td></td></tr></tbody></table></div></li><li class="course-paper-tableau"><span>Entrée ou sortie du jeu ? Réponds par « Entrée » ou « Sortie » et justifie.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th><th scope="col">Pourquoi ?</th></tr></thead><tbody><tr><td>L’écran</td><td></td><td></td></tr><tr><td>Le son</td><td></td><td></td></tr><tr><td>La flèche droite</td><td></td><td></td></tr><tr><td>Le bouton A</td><td></td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 2 — Changer un nombre</h3>
+            
+<p>Pourquoi on change d’exercice ? Ton personnage bouge. Un programme se règle avec des nombres : change-les et observe l’effet.</p>
+    
+
+<p>Ta mission : Tu vas changer la vitesse de ton personnage Arcade (vx, vy) en prévoyant, testant et comparant, comme en séance 6. On attend une prévision, une observation et l’effet de vy = 0.</p>
+    
+
+<p>Clique sur le petit « + » du bloc « déplacer mySprite avec les boutons » : deux nombres apparaissent, vx et vy (vitesse horizontale et verticale), réglés sur 100.</p>
+    
+
+<p>Rappel de la séance 6 : je prévois, je change un seul réglage, j’observe, je compare.</p>
+    
+
+<ol><li>Clique sur le « + » du bloc « déplacer » : vx et vy apparaissent.</li><li>Écris ta prévision avant de tester.</li><li>Teste avec 30, puis 200, puis vx = 100 et vy = 0.</li></ol>
+    
+
+<p>Pourquoi prévoir ? C’est la méthode de la séance 6 : si la prévision est juste, c’est que tu as compris le bloc.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Avant de tester, prévois : que va-t-il se passer si on remplace 100 par 30 pour vx et vy ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Teste avec 30, puis avec 200. Décris ce que tu observes et dis si ta prévision était juste.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Tu mets vx à 100 et vy à 0. Que se passe-t-il ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-tableau"><span>Pour t’entraîner — Comment se déplace le personnage ?</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th></tr></thead><tbody><tr><td>vx = 0, vy = 0</td><td></td></tr><tr><td>vx = 100, vy = 100</td><td></td></tr><tr><td>vx = 100, vy = 0</td><td></td></tr><tr><td>vx = 0, vy = 100</td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 3 — Rester dans l’écran</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu sais régler la vitesse. Il reste un problème à corriger : le personnage peut sortir de l’écran.</p>
+    
+
+<p>Ta mission : Tu vas empêcher ton personnage de sortir de l’écran et enregistrer ton jeu. On attend les trois blocs de ton programme dans l’ordre.</p>
+    
+
+<p>Ton personnage peut sortir de l’écran. Dans « Sprites », le bloc « définir mySprite rester à l’écran à vrai » l’en empêche.</p>
+    
+
+<ol><li>Dans « Sprites », ajoute « définir mySprite rester à l’écran à vrai ».</li><li>Teste : le personnage doit s’arrêter au bord.</li><li>Recopie tes trois blocs « au démarrage » dans l’ordre.</li></ol>
+    
+
+<p>Pourquoi ce bloc ? Sans lui, le joueur perd son personnage de vue : le jeu devient injouable.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Ajoute ce bloc et teste. Écris dans l’ordre les trois blocs de ton programme « au démarrage », comme dans l’exemple.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Copie le lien de partage de ton jeu (bouton « Partager ») si ton professeur le demande. Sinon, écris « enregistré dans MakeCode ».</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Pour t’entraîner — Remets les trois blocs « au démarrage » dans l’ordre. Numérote les étapes dans le bon ordre : définir mySprite rester à l’écran à vrai ; définir mySprite à sprite de type Player ; déplacer mySprite avec les boutons.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Défi (facultatif) — Défi</h3>
+            
+<p>Tu peux ajouter un décor : « Scène » &gt; « définir l’image d’arrière-plan ».</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Ajoute un arrière-plan, puis explique dans quel bloc tu l’as mis et pourquoi.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Conclusion de ton travail</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu as créé un personnage, réglé sa vitesse et corrigé un problème. Il reste à répondre au problème de départ.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Réponds au problème du jour : comment un programme fait-il réagir un personnage quand le joueur appuie sur les boutons ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>À retenir</h3>
+            
+<ul><li>Un programme est une suite d’instructions ; ici, des blocs.</li><li>Entrées : les boutons. Sorties : l’écran, le son.</li><li>Réflexe brevet n° 9 : je lis un programme bloc par bloc, comme une recette.</li></ul>
+    
+
+
+            
+        </section>
+        
+    </article>
+</section>
 
     <fieldset id="course-answers" class="course-answer-fields" disabled>
         <legend>Réponses aux activités</legend>
@@ -573,7 +699,7 @@
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-steps.js?v=20261029-steps-1"></script>
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-progress.js"></script>
-
+<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-paper-version.js?v=20261022-paper-tab-1"></script>
 
 
 <script type="module" src="/tifsec-test-eleves/assets/js/eleve/student-theme.js"></script>

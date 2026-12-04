@@ -47,7 +47,7 @@
     
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-activites.css?v=20261125-calcul">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-layout.css?v=20261029-mission-1">
-    
+    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-paper-version.css?v=20261204-tableau">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-sauvegarde.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/collaboration.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/student-evaluation.css">
@@ -101,7 +101,7 @@
     <div class="course-save-panel course-toolbar">
         <p id="course-identity" hidden></p>
         <p id="course-save-status" role="status" aria-live="polite">Préparation de la séance…</p>
-        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
+        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-paper-toggle">Version papier</button><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
     </div>
     <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="true">
         <div class="course-group-heading"><h2 id="course-group-heading" tabindex="-1">Travailler ensemble</h2><button type="button" id="course-group-close">Revenir au cours</button></div>
@@ -200,6 +200,121 @@
     <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">J’ai compris l’objectif : commencer la première mission <span aria-hidden="true">→</span></a></nav>
 </header>
 
+<section id="course-paper-version" class="course-paper-version" hidden aria-labelledby="course-paper-title">
+    <article class="course-paper-sheet">
+        <header><p class="course-paper-class">Technologie — 4e</p><p class="course-paper-kicker">Cours et exercices — version papier</p><h2 id="course-paper-title"><span class="course-paper-number">Séance 44</span> — Programmer l’émetteur et le récepteur</h2><p>Tu réponds directement sur cette feuille. Les questions « Pour t’entraîner » sont à faire si tu as fini.</p></header>
+        
+        <section class="course-paper-section">
+            <h3>Pourquoi cette séance ?</h3>
+            
+<p>Problématique : Comment ajouter l’envoi des mesures au programme du tracker sans casser ce qui fonctionne ?</p>
+    
+
+<p>En séances 42 et 43, tu as découvert la radio et préparé le prototype.</p>
+    
+
+<p>Aujourd’hui, tu programmes, dans le simulateur, l’émetteur (programme du tracker complété) et le récepteur.</p>
+    
+
+
+            
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 1 — L’émetteur</h3>
+            
+<p>Ta mission : Tu vas ajouter l’envoi radio de la luminosité et de l’angle dans une copie du vrai programme du tracker, sans toucher au suivi du soleil. On attend les ajouts au bon endroit et l’explication de la règle « ne rien casser ».</p>
+    
+
+<ol><li>Ouvre une copie du programme du tracker (lien du professeur).</li><li>Au démarrage, ajoute « radio définir groupe » avec ton numéro.</li><li>Dans la boucle « toujours », après le réglage de l’angle, ajoute « radio envoyer valeur « lum » = gauche + droite » et « radio envoyer valeur « angle » = angle ».</li><li>Ne modifie rien d’autre.</li></ol>
+    
+
+<p>Pourquoi « ne modifie rien d’autre » ? Le suivi du soleil fonctionne déjà : on ajoute la nouvelle fonction sans risquer de le casser.</p>
+    
+
+<p>Ressource : MakeCode micro:bit (gratuit, dans le navigateur) (https://makecode.microbit.org/)</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Pourquoi ne faut-il rien modifier d’autre dans le programme du tracker quand on ajoute l’envoi radio ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-tableau"><span>Dans le programme du tracker, où places-tu chaque ajout ?</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Ajout</th><th scope="col">Emplacement</th></tr></thead><tbody><tr><td>radio définir groupe</td><td></td></tr><tr><td>radio envoyer valeur « lum »</td><td></td></tr></tbody></table></div></li><li class="course-paper-calcul"><span>Pour t’entraîner — Preuve de travail : dans le programme du tracker, sur quelle broche est branché le servomoteur ? (écris seulement le chiffre après P)</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span></span></li><li class="course-paper-calcul"><span>Preuve de travail : de combien la lumière d’un capteur doit-elle dépasser celle de l’autre pour que le tracker tourne ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span></span></li><li class="course-paper-calcul"><span>La fonction chercherSoleil teste les angles de 20° à 160°, de 5° en 5°. Combien d’angles teste-t-elle ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span></span></li><li class="course-paper-tableau"><span>Où places-tu chaque ajout dans le programme du tracker ?</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th></tr></thead><tbody><tr><td>radio envoyer valeur « angle »</td><td></td></tr><tr><td>radio définir groupe</td><td></td></tr><tr><td>radio envoyer valeur « lum »</td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 2 — Le récepteur</h3>
+            
+<p>Pourquoi on change d’exercice ? L’émetteur envoie. Programme maintenant le récepteur.</p>
+    
+
+<p>Ta mission : Tu vas programmer la deuxième carte, celle qui recevra et affichera dans la salle les mesures envoyées par le tracker. On attend son algorithme en langage naturel.</p>
+    
+
+<ol><li>Crée un nouveau projet 4e_S44_recepteur.</li><li>Au démarrage : le même groupe radio que l’émetteur.</li><li>Ajoute « quand une donnée est reçue par radio name, value ».</li><li>Dedans : si name = « lum » alors montrer value ; si name = « angle » alors montrer value (ou une flèche).</li></ol>
+    
+
+<p>Pourquoi deux conditions sur le nom ? Le tracker envoie deux mesures : le récepteur doit les distinguer, comme en séance 42.</p>
+    
+
+<p>Ressource : MakeCode micro:bit (gratuit, dans le navigateur) (https://makecode.microbit.org/)</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Écris en langage naturel l’algorithme de la carte réceptrice du tracker.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-tableau"><span>Pour t’entraîner — Que fait le récepteur pour chaque message reçu ?</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th></tr></thead><tbody><tr><td>name = « temp »</td><td></td></tr><tr><td>name = « angle »</td><td></td></tr><tr><td>name = « lum »</td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 3 — Tester les deux programmes</h3>
+            
+<p>Pourquoi on change d’exercice ? Les deux programmes sont écrits. Vérifie qu’ils marchent ensemble.</p>
+    
+
+<p>Ta mission : Tu vas tester ensemble, dans le simulateur, le programme du tracker complété et celui du récepteur. On attend ce que montre le récepteur et la preuve que le suivi du soleil marche toujours.</p>
+    
+
+<ol><li>Dans le simulateur de l’émetteur, change la lumière des capteurs gauche et droit.</li><li>Observe le récepteur (ou bascule entre les deux projets).</li><li>Vérifie que le suivi du soleil fonctionne toujours.</li></ol>
+    
+
+<p>Pourquoi revérifier le suivi du soleil ? C’est la preuve que l’ajout n’a rien cassé.</p>
+    
+
+<p>Ressource : MakeCode micro:bit (gratuit, dans le navigateur) (https://makecode.microbit.org/)</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Dans le simulateur, change la lumière des capteurs du tracker. Que montre la carte réceptrice ? Le suivi du soleil fonctionne-t-il toujours ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-tableau"><span>Pour t’entraîner — Dans le programme du tracker, que fait le servomoteur ?</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th></tr></thead><tbody><tr><td>gauche = 500, droite = 520</td><td></td></tr><tr><td>gauche = 600, droite = 500</td><td></td></tr><tr><td>gauche = 400, droite = 480</td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Défi (facultatif) — Pour aller plus loin</h3>
+            
+<p>Envoyer trop souvent occupe la radio et vide les piles.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Comment n’envoyer les mesures que toutes les 5 secondes, sans ralentir le suivi du soleil ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Conclusion de ton travail</h3>
+            
+<p>Pourquoi on change d’exercice ? Les deux programmes sont prêts. Il reste à répondre au problème de départ.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Réponds au problème du jour : comment as-tu ajouté l’envoi des mesures sans casser le programme du tracker ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>À retenir</h3>
+            
+<ul><li>Ajouter une fonction : on complète sans modifier ce qui marche.</li><li>Émetteur : groupe + envoi de valeurs nommées ; récepteur : quand reçue + conditions sur le nom.</li></ul>
+    
+
+
+            
+        </section>
+        
+    </article>
+</section>
 
     <fieldset id="course-answers" class="course-answer-fields" disabled>
         <legend>Réponses aux activités</legend>
@@ -543,7 +658,7 @@
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-steps.js?v=20261029-steps-1"></script>
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-progress.js"></script>
-
+<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-paper-version.js?v=20261022-paper-tab-1"></script>
 
 
 <script type="module" src="/tifsec-test-eleves/assets/js/eleve/student-theme.js"></script>

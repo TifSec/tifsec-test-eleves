@@ -47,7 +47,7 @@
     
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-activites.css?v=20261125-calcul">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-layout.css?v=20261029-mission-1">
-    
+    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-paper-version.css?v=20261204-tableau">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-sauvegarde.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/collaboration.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/student-evaluation.css">
@@ -101,7 +101,7 @@
     <div class="course-save-panel course-toolbar">
         <p id="course-identity" hidden></p>
         <p id="course-save-status" role="status" aria-live="polite">Préparation de la séance…</p>
-        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
+        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-paper-toggle">Version papier</button><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
     </div>
     <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="true">
         <div class="course-group-heading"><h2 id="course-group-heading" tabindex="-1">Travailler ensemble</h2><button type="button" id="course-group-close">Revenir au cours</button></div>
@@ -200,6 +200,112 @@
     <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">J’ai compris l’objectif : commencer la première mission <span aria-hidden="true">→</span></a></nav>
 </header>
 
+<section id="course-paper-version" class="course-paper-version" hidden aria-labelledby="course-paper-title">
+    <article class="course-paper-sheet">
+        <header><p class="course-paper-class">Technologie — 4e</p><p class="course-paper-kicker">Cours et exercices — version papier</p><h2 id="course-paper-title"><span class="course-paper-number">Séance 35</span> — Qui capte, qui décide, qui affiche ?</h2><p>Tu réponds directement sur cette feuille. Les questions « Pour t’entraîner » sont à faire si tu as fini.</p></header>
+        
+        <section class="course-paper-section">
+            <h3>Pourquoi cette séance ?</h3>
+            
+<p>Problématique : Quels constituants du monte-charge acquièrent, traitent et communiquent l’information ?</p>
+    
+
+<p>En 5e, la chaîne d’information du monte-charge t’était fournie. En séance 5, tu as repéré ses choix de conception.</p>
+    
+
+<p>Aujourd’hui, tu identifies toi-même la chaîne d’information.</p>
+    
+
+
+            
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 1 — Suivre les fils (poste maquette)</h3>
+            
+<p>Ta mission : Tu vas suivre les fils du monte-charge (au poste maquette, moteur arrêté, ou sur les photos) jusqu’à la carte micro:bit. On attend la broche et la fonction de chaque constituant.</p>
+    
+
+<ol><li>Au poste maquette, moteur arrêté, suis le fil de chaque constituant jusqu’à la carte.</li><li>Note la broche (P0, P1…) inscrite sur le connecteur.</li><li>Les autres groupes utilisent les photos de la carte.</li></ol>
+    
+
+<p>Pourquoi suivre les fils ? La broche dit au programme d’où vient l’information : c’est le lien entre l’objet réel et le programme.</p>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-tableau"><span>Sur le monte-charge, note la broche de la carte et la fonction (acquérir, traiter, communiquer) de chaque constituant.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Constituant</th><th scope="col">Broche</th><th scope="col">Fonction</th></tr></thead><tbody><tr><td>Bouton Étage</td><td></td><td></td></tr><tr><td>Contact haut</td><td></td><td></td></tr><tr><td>Capteur à ultrasons</td><td></td><td></td></tr></tbody></table></div></li><li class="course-paper-tableau"><span>Pour t’entraîner — Quelle fonction réalise chaque constituant du monte-charge ?</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th></tr></thead><tbody><tr><td>Moteur</td><td></td></tr><tr><td>Contact de fin de course</td><td></td></tr><tr><td>Bouton d’appel</td><td></td></tr><tr><td>Écran OLED</td><td></td></tr><tr><td>Capteur à ultrasons</td><td></td></tr><tr><td>Carte micro:bit</td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 2 — Construire la chaîne</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu as identifié les constituants. Range-les.</p>
+    
+
+<p>Ta mission : Tu vas construire la chaîne d’information complète du monte-charge (acquérir, traiter, communiquer). On attend chaque constituant dans la bonne colonne.</p>
+    
+
+<ol><li>Range tous les constituants en trois colonnes.</li><li>Acquérir = ce qui récupère une information ; traiter = ce qui décide ; communiquer = ce qui informe l’utilisateur.</li><li>Vérifie : le moteur n’y est pas.</li></ol>
+    
+
+<p>Pourquoi pas le moteur ? Il fait bouger la cabine : il appartient à la chaîne d’énergie, pas à celle de l’information.</p>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-tableau"><span>Range tous les constituants du monte-charge dans sa chaîne d’information.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Acquérir</th><th scope="col">Traiter</th><th scope="col">Communiquer</th></tr></thead><tbody><tr><td></td><td></td><td></td></tr></tbody></table></div></li><li><span>Pour t’entraîner — Remets dans l’ordre ce qui se passe quand on appelle la cabine. Numérote les étapes dans le bon ordre : Le contact haut signale l’arrivée ; Les voyants passent au rouge ; L’écran affiche l’arrêt ; La carte décide de faire monter la cabine ; Le bouton d’appel envoie l’information à la carte.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 3 — Les voyants</h3>
+            
+<p>Pourquoi on change d’exercice ? La chaîne est complète. Observe ce qu’elle communique.</p>
+    
+
+<p>Ta mission : Tu vas observer les voyants du monte-charge pendant une démonstration (démarrage, attente, trajet). On attend ce que communique chaque couleur.</p>
+    
+
+<ol><li>Observe la démonstration : démarrage, attente, trajet.</li><li>Note la couleur des voyants à chaque moment.</li><li>Explique ce qu’elle communique.</li></ol>
+    
+
+<p>Pourquoi des couleurs ? Elles informent l’utilisateur d’un coup d’œil, même de loin.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Que communique chaque couleur (orange, vert, rouge) ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-tableau"><span>Pour t’entraîner — Que communique chaque couleur des voyants ?</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th></tr></thead><tbody><tr><td>Orange</td><td></td></tr><tr><td>Rouge</td><td></td></tr><tr><td>Vert</td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Défi (facultatif) — Pour aller plus loin</h3>
+            
+<p>On voudrait un son à l’arrivée.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Quel constituant ajouter, et dans quelle fonction ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Conclusion de ton travail</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu as identifié toute la chaîne. Il reste à répondre au problème de départ.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Réponds au problème du jour : qui capte, qui décide, qui affiche dans le monte-charge ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>À retenir</h3>
+            
+<ul><li>Acquérir : boutons, contacts, ultrasons. Traiter : micro:bit. Communiquer : écran, voyants.</li><li>Broches : P0, P1, P2, P13, P15.</li></ul>
+    
+
+
+            
+        </section>
+        
+    </article>
+</section>
 
     <fieldset id="course-answers" class="course-answer-fields" disabled>
         <legend>Réponses aux activités</legend>
@@ -588,7 +694,7 @@
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-steps.js?v=20261029-steps-1"></script>
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-progress.js"></script>
-
+<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-paper-version.js?v=20261022-paper-tab-1"></script>
 
 
 <script type="module" src="/tifsec-test-eleves/assets/js/eleve/student-theme.js"></script>

@@ -47,7 +47,7 @@
     
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-activites.css?v=20261125-calcul">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-layout.css?v=20261029-mission-1">
-    
+    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-paper-version.css?v=20261204-tableau">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-sauvegarde.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/collaboration.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/student-evaluation.css">
@@ -101,7 +101,7 @@
     <div class="course-save-panel course-toolbar">
         <p id="course-identity" hidden></p>
         <p id="course-save-status" role="status" aria-live="polite">Préparation de la séance…</p>
-        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
+        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-paper-toggle">Version papier</button><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
     </div>
     <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="true">
         <div class="course-group-heading"><h2 id="course-group-heading" tabindex="-1">Travailler ensemble</h2><button type="button" id="course-group-close">Revenir au cours</button></div>
@@ -200,6 +200,118 @@
     <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">J’ai compris l’objectif : commencer la première mission <span aria-hidden="true">→</span></a></nav>
 </header>
 
+<section id="course-paper-version" class="course-paper-version" hidden aria-labelledby="course-paper-title">
+    <article class="course-paper-sheet">
+        <header><p class="course-paper-class">Technologie — 3e</p><p class="course-paper-kicker">Cours et exercices — version papier</p><h2 id="course-paper-title"><span class="course-paper-number">Séance 6</span> — L’IA peut-elle se tromper ?</h2><p>Tu réponds directement sur cette feuille.</p></header>
+        
+        <section class="course-paper-section">
+            <h3>Pourquoi cette séance ?</h3>
+            
+<p>Problématique : Pourquoi une IA peut-elle se tromper, et quelles précautions prendre ?</p>
+    
+
+<p>En séance 5, tu as entraîné un modèle avec des exemples variés.</p>
+    
+
+<p>Aujourd’hui, on fait exprès de mal l’entraîner pour comprendre d’où viennent les erreurs.</p>
+    
+
+
+            
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 1 — Un entraînement biaisé</h3>
+            
+<p>Ta mission : Tu vas entraîner volontairement une IA avec un lot de photos mal choisi (fond bleu / fond blanc), puis la piéger. On attend ce que répond le modèle et l’explication de son erreur.</p>
+    
+
+<ol><li>Prends le lot de photos « biaisé » fourni par le professeur : toutes les eaux claires sont sur fond bleu, toutes les eaux troubles sur fond blanc.</li><li>Entraîne un nouveau modèle dans Teachable Machine.</li><li>Teste-le avec une photo d’eau claire sur fond blanc.</li></ol>
+    
+
+<p>Pourquoi faire exprès ? En créant le défaut nous-mêmes, on voit exactement d’où il vient.</p>
+    
+
+<p>Ressource : Teachable Machine (Google) — apprentissage automatique dans le navigateur (https://teachablemachine.withgoogle.com/)</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Que répond le modèle entraîné avec le lot biaisé pour un verre d’eau claire sur fond blanc ? Explique pourquoi.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Comment appelle-t-on ce défaut d’une IA mal entraînée ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 2 — Des biais dans la réalité</h3>
+            
+<p>Pourquoi on change d’exercice ? Ce défaut existe aussi dans de vraies IA.</p>
+    
+
+<p>Ta mission : Tu vas analyser un cas réel de biais : un logiciel de recrutement, décrit ci-dessous. On attend une explication qui compare ce cas à ton expérience de la mission 1.</p>
+    
+
+<blockquote>Exemple réel souvent cité : un logiciel de recrutement entraîné surtout avec des CV d’hommes a défavorisé les CV de femmes ; il a été abandonné.</blockquote>
+    
+
+<ol><li>Lis l’exemple du logiciel de recrutement ci-dessous.</li><li>Compare-le à ton expérience de la mission 1 : quel « détail » l’IA a-t-elle appris ?</li><li>Explique le biais.</li></ol>
+    
+
+<p>Pourquoi un cas réel ? Les biais ne restent pas dans les exercices : ils peuvent causer des injustices.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Explique comment le biais du logiciel de recrutement s’est produit, en le comparant au fond bleu de la mission 1.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 3 — Des précautions</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu sais d’où viennent les biais. Comment s’en protéger ?</p>
+    
+
+<p>Ta mission : Tu vas proposer des précautions pour utiliser une IA de façon responsable, à partir des deux biais étudiés. On attend deux précautions précises.</p>
+    
+
+<ol><li>Reprends les deux biais étudiés.</li><li>Pour chacun, cherche ce qui aurait permis de l’éviter ou de le repérer.</li><li>Écris deux précautions générales.</li></ol>
+    
+
+<p>Pourquoi des précautions ? On ne peut pas supprimer tous les biais, mais on peut les repérer avant qu’ils fassent du tort.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Propose deux précautions à prendre avant d’utiliser une IA pour une décision importante (recruter, soigner…).</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Défi (facultatif) — Pour aller plus loin</h3>
+            
+<p>Les IA qui génèrent du texte peuvent inventer des informations.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Pourquoi faut-il vérifier une réponse donnée par une IA conversationnelle ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Conclusion de ton travail</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu connais les limites de l’IA. Il reste à répondre au problème de départ.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Réponds au problème du jour : pourquoi une IA peut-elle se tromper, et quelles précautions prendre ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>À retenir</h3>
+            
+<ul><li>Biais : exemples mal choisis → mauvaise règle apprise.</li><li>Précautions : exemples variés, tests, contrôle humain.</li></ul>
+    
+
+
+            
+        </section>
+        
+    </article>
+</section>
 
     <fieldset id="course-answers" class="course-answer-fields" disabled>
         <legend>Réponses aux activités</legend>
@@ -488,7 +600,7 @@
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-steps.js?v=20261029-steps-1"></script>
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-progress.js"></script>
-
+<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-paper-version.js?v=20261022-paper-tab-1"></script>
 
 
 <script type="module" src="/tifsec-test-eleves/assets/js/eleve/student-theme.js"></script>

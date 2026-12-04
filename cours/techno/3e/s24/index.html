@@ -47,7 +47,7 @@
     
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-activites.css?v=20261125-calcul">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-layout.css?v=20261029-mission-1">
-    
+    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-paper-version.css?v=20261204-tableau">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-sauvegarde.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/collaboration.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/student-evaluation.css">
@@ -101,7 +101,7 @@
     <div class="course-save-panel course-toolbar">
         <p id="course-identity" hidden></p>
         <p id="course-save-status" role="status" aria-live="polite">Préparation de la séance…</p>
-        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
+        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-paper-toggle">Version papier</button><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
     </div>
     <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="true">
         <div class="course-group-heading"><h2 id="course-group-heading" tabindex="-1">Travailler ensemble</h2><button type="button" id="course-group-close">Revenir au cours</button></div>
@@ -200,6 +200,118 @@
     <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">J’ai compris l’objectif : commencer la première mission <span aria-hidden="true">→</span></a></nav>
 </header>
 
+<section id="course-paper-version" class="course-paper-version" hidden aria-labelledby="course-paper-title">
+    <article class="course-paper-sheet">
+        <header><p class="course-paper-class">Technologie — 3e</p><p class="course-paper-kicker">Cours et exercices — version papier</p><h2 id="course-paper-title"><span class="course-paper-number">Séance 24</span> — Secteur, panneau solaire ou éolienne ?</h2><p>Tu réponds directement sur cette feuille. Les questions « Pour t’entraîner » sont à faire si tu as fini.</p></header>
+        
+        <section class="course-paper-section">
+            <h3>Pourquoi cette séance ?</h3>
+            
+<p>Problématique : Quelle source d’énergie choisir pour la cuve ?</p>
+    
+
+<p>En 4e, tu as comparé éolienne et panneau pour un capteur. En séance 23, tu as fait la chaîne d’énergie de la cuve.</p>
+    
+
+<p>Aujourd’hui, tu choisis la source de la cuve.</p>
+    
+
+
+            
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 1 — Le besoin et les sources</h3>
+            
+<p>Ta mission : Tu vas comparer trois sources d’énergie pour la cuve (secteur, panneau solaire, éolienne) avec son besoin quotidien (document 1). On attend le besoin total et la source qui le couvre le mieux.</p>
+    
+
+<div class="cours-table-wrapper"><table class="cours-table"><caption>Document 1 — Trois sources possibles (valeurs indicatives)</caption><thead><tr><th scope="col">Source</th><th scope="col">Production moyenne par jour</th><th scope="col">Contraintes</th></tr></thead><tbody><tr><td>Secteur (230 V)</td><td>Illimitée</td><td>Câble jusqu’au fond de la cour (travaux), sécurité</td></tr><tr><td>Panneau 10 W + batterie</td><td>≈ 30 Wh (soleil)</td><td>Peu l’hiver ; entretien faible</td></tr><tr><td>Petite éolienne</td><td>≈ 10 Wh (vent faible ici)</td><td>Bruit, pièces en mouvement</td></tr></tbody></table></div>
+    
+
+<p>Besoin de la cuve : carte + capteurs ≈ 2 Wh par jour ; pompe ≈ 1 Wh par jour.</p>
+    
+
+<ol><li>Lis le besoin de la cuve : additionne carte, capteurs et pompe.</li><li>Lis le document 1 : production et contraintes de chaque source.</li><li>Compare chaque production au besoin.</li></ol>
+    
+
+<p>Pourquoi partir du besoin ? Une source se choisit pour couvrir une consommation précise, avec de la marge pour les mauvais jours.</p>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-calcul"><span>D’après le texte ci-dessous, quel est le besoin total en énergie de la cuve par jour ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> Wh</span></li><li><span>D’après le document 1, quelle source couvre le besoin de la cuve avec la plus grande marge, sans travaux ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-calcul"><span>Pour t’entraîner — Le panneau produit environ 30 Wh par jour. Combien de fois couvre-t-il le besoin de la cuve (3 Wh) ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span></span></li><li class="course-paper-calcul"><span>L’hiver, le panneau ne produit plus que 4 Wh par jour. Combien de Wh reste-t-il pour recharger la batterie ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> Wh</span></li><li class="course-paper-tableau"><span>D’après le document 1, quelle source pose chaque contrainte ?</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th></tr></thead><tbody><tr><td>Bruit et pièces en mouvement</td><td></td></tr><tr><td>Produit peu l’hiver</td><td></td></tr><tr><td>Travaux pour tirer un câble</td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 2 — Au poste maquette</h3>
+            
+<p>Pourquoi on change d’exercice ? Observe les sources réelles.</p>
+    
+
+<p>Ta mission : Tu vas observer la production réelle du panneau du tracker et de l’éolienne dans de mauvaises conditions, lors d’une démonstration. On attend ce que tu observes et sa conséquence pour la cuve.</p>
+    
+
+<ol><li>Observe la démonstration : tension du panneau du tracker par temps couvert (ou lampe éloignée).</li><li>Puis tension de l’éolienne avec un vent faible. Seul le professeur branche l’alimentation 230 V.</li><li>Note ce qui arrive à la production.</li></ol>
+    
+
+<p>Pourquoi tester par mauvais temps ? La cuve doit fonctionner tous les jours, pas seulement quand il fait beau.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Que montrent les démonstrations sur le panneau du tracker et l’éolienne par mauvais temps ? Quelle conséquence pour la cuve ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-calcul"><span>Pour t’entraîner — La batterie doit tenir 5 jours sans soleil. Quelle énergie doit-elle stocker au minimum ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> Wh</span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 3 — Argumenter</h3>
+            
+<p>Pourquoi on change d’exercice ? Argumente maintenant ton choix.</p>
+    
+
+<p>Ta mission : Tu vas argumenter le choix de la source d’énergie de la cuve, avec les chiffres du document 1 et ton observation. On attend une argumentation en trois temps qui cite une limite.</p>
+    
+
+<ol><li>Reprends le besoin (mission 1) et l’observation (mission 2).</li><li>Écris ton argumentation en trois temps (R19) avec au moins deux chiffres.</li><li>Termine par la limite de ta solution et comment la compenser.</li></ol>
+    
+
+<p>Pourquoi la limite ? Un choix sans limite n’est pas crédible : le jury de soutenance la demandera.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Argumente en trois temps (R19) ton choix de source d’énergie pour la cuve, avec au moins deux chiffres du document 1.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-tableau"><span>Pour t’entraîner — Range ces phrases dans l’argumentation (R19).</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th></tr></thead><tbody><tr><td>Donc il couvre le besoin, et la batterie compense l’hiver.</td><td></td></tr><tr><td>Il produit environ 30 Wh par jour pour un besoin de 3 Wh, sans travaux.</td><td></td></tr><tr><td>Je choisis le panneau solaire avec une batterie.</td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Défi (facultatif) — Pour aller plus loin</h3>
+            
+<p>En hiver, le panneau ne produit que 8 Wh par jour.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Le besoin de la cuve reste-t-il couvert ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Conclusion de ton travail</h3>
+            
+<p>Pourquoi on change d’exercice ? Il reste à répondre au problème de départ.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Réponds au problème du jour : quelle source d’énergie choisir pour la cuve ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>À retenir</h3>
+            
+<ul><li>Choisir une source : besoin, production, contraintes, stockage.</li></ul>
+    
+
+
+            
+        </section>
+        
+    </article>
+</section>
 
     <fieldset id="course-answers" class="course-answer-fields" disabled>
         <legend>Réponses aux activités</legend>
@@ -491,7 +603,7 @@
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-steps.js?v=20261029-steps-1"></script>
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-progress.js"></script>
-
+<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-paper-version.js?v=20261022-paper-tab-1"></script>
 
 
 <script type="module" src="/tifsec-test-eleves/assets/js/eleve/student-theme.js"></script>

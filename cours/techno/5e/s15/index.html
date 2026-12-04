@@ -47,7 +47,7 @@
     
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-activites.css?v=20261125-calcul">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-layout.css?v=20261029-mission-1">
-    
+    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-paper-version.css?v=20261204-tableau">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-sauvegarde.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/collaboration.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/student-evaluation.css">
@@ -101,7 +101,7 @@
     <div class="course-save-panel course-toolbar">
         <p id="course-identity" hidden></p>
         <p id="course-save-status" role="status" aria-live="polite">Préparation de la séance…</p>
-        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
+        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-paper-toggle">Version papier</button><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
     </div>
     <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="true">
         <div class="course-group-heading"><h2 id="course-group-heading" tabindex="-1">Travailler ensemble</h2><button type="button" id="course-group-close">Revenir au cours</button></div>
@@ -202,6 +202,133 @@
     <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">J’ai compris l’objectif : commencer la première mission <span aria-hidden="true">→</span></a></nav>
 </header>
 
+<section id="course-paper-version" class="course-paper-version" hidden aria-labelledby="course-paper-title">
+    <article class="course-paper-sheet">
+        <header><p class="course-paper-class">Technologie — 5e</p><p class="course-paper-kicker">Cours et exercices — version papier</p><h2 id="course-paper-title"><span class="course-paper-number">Séance 15</span> — Comment décrire une cuve d’eau avec des données ?</h2><p>Tu réponds directement sur cette feuille. Les questions « Pour t’entraîner » sont à faire si tu as fini.</p></header>
+        
+        <section class="course-paper-section">
+            <h3>Pourquoi cette séance ?</h3>
+            
+<p>Problématique : Quelles données faut-il pour décrire une cuve de récupération d’eau de pluie et suivre son remplissage ?</p>
+    
+
+<p>Notre classe prépare un projet de cuve d’eau intelligente : une cuve qui récupère l’eau de pluie et surveille son niveau. Elle n’est pas encore construite : on l’étudie sur documents.</p>
+    
+
+<p>Pour qu’une cuve « intelligente » puisse prévenir quand elle est pleine, elle doit utiliser des données. Aujourd’hui, tu apprends à décrire un objet avec des données.</p>
+    
+
+
+            
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 1 — Descripteurs et valeurs</h3>
+            
+<p>Ta mission : Tu vas apprendre à décrire un objet avec des données, à partir de l’exemple de la cuve. On attend le type de chaque donnée : nombre, texte ou booléen.</p>
+    
+
+<p>Un descripteur, c’est une caractéristique qu’on peut mesurer ou noter. Sa valeur, c’est ce qu’on mesure ou note.</p>
+    
+
+<div class="cours-table-wrapper"><table class="cours-table"><caption>Exemple expliqué : la cuve du document</caption><thead><tr><th scope="col">Descripteur</th><th scope="col">Valeur</th><th scope="col">Type de donnée</th></tr></thead><tbody><tr><td>Capacité</td><td>1 000</td><td>Nombre (en litres)</td></tr><tr><td>Matériau</td><td>Plastique</td><td>Texte</td></tr><tr><td>Couvercle fermé</td><td>Vrai</td><td>Booléen (vrai ou faux)</td></tr></tbody></table></div>
+    
+
+<p>Un booléen n’a que deux valeurs : vrai ou faux. L’ordinateur l’écrit avec un seul bit : 1 pour vrai, 0 pour faux (séance 14).</p>
+    
+
+<ol><li>Lis l’exemple : chaque descripteur a une valeur.</li><li>Pour chaque donnée, demande-toi : est-ce un nombre, un mot, ou seulement vrai / faux ?</li><li>Écris le type.</li></ol>
+    
+
+<p>Pourquoi un type ? L’ordinateur ne range pas de la même façon un nombre, un texte ou un vrai / faux.</p>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-tableau"><span>Donne le type de chaque donnée de la cuve : nombre, texte ou booléen.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Descripteur</th><th scope="col">Valeur</th><th scope="col">Type</th></tr></thead><tbody><tr><td>Hauteur d’eau</td><td>42 cm</td><td></td></tr><tr><td>Couleur</td><td>Vert</td><td></td></tr><tr><td>Cuve pleine</td><td>Faux</td><td></td></tr><tr><td>Nombre de litres récupérés hier</td><td>120</td><td></td></tr></tbody></table></div></li><li class="course-paper-tableau"><span>Pour t’entraîner — Quel est le type de chaque donnée ?</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th></tr></thead><tbody><tr><td>Voyant allumé : vrai</td><td></td></tr><tr><td>Quantité de pluie : 12 (mm)</td><td></td></tr><tr><td>Hauteur d’eau : 62 (cm)</td><td></td></tr><tr><td>Couleur : vert</td><td></td></tr><tr><td>Filtre propre : faux</td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 2 — Une fiche de données pour la cuve</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu sais ce qu’est un descripteur et un type de donnée. Applique cela à notre projet : la cuve intelligente.</p>
+    
+
+<p>Ta mission : Tu vas étudier les données que la cuve intelligente pourrait mesurer, à partir du document 1. On attend la donnée calculée, le type de « cuve pleine » et sa valeur en bit.</p>
+    
+
+<h4>Document 1 — Ce que la cuve intelligente pourrait mesurer</h4>
+    
+
+<blockquote>Un capteur placé dans le couvercle mesure la distance jusqu’à la surface de l’eau. La carte électronique en déduit la hauteur d’eau. Quand la hauteur dépasse 90 cm, la cuve est considérée comme pleine et un voyant s’allume. Chaque soir, la hauteur est enregistrée avec la date.</blockquote>
+    
+
+<p>Rappel du réflexe brevet n° 5 (séance 14) : écris toujours l’unité.</p>
+    
+
+<ol><li>Lis le document 1 : que mesure le capteur, que calcule la carte ?</li><li>Repère quand « cuve pleine » devient vraie.</li><li>Compare 95 cm avec le seuil du document.</li></ol>
+    
+
+<p>Pourquoi un booléen ? Pour décider d’allumer un voyant, la carte n’a besoin que de savoir : oui ou non.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>D’après le document 1, quelle donnée la cuve calcule-t-elle à partir de la distance mesurée ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>D’après le document 1, la donnée « cuve pleine » est-elle un nombre, un texte ou un booléen ? Explique quand elle vaut vrai.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-calcul"><span>Ce soir, la hauteur d’eau est de 95 cm. Écris la valeur du booléen « cuve pleine » avec un bit (1 pour vrai, 0 pour faux).</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span></span></li><li class="course-paper-tableau"><span>Pour t’entraîner — D’après le document 1, la donnée « cuve pleine » vaut-elle 1 (vrai) ou 0 (faux) ? Réponds par « 1 » ou « 0 » et justifie.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th><th scope="col">Pourquoi ?</th></tr></thead><tbody><tr><td>Hauteur 91 cm</td><td></td><td></td></tr><tr><td>Hauteur 90 cm</td><td></td><td></td></tr><tr><td>Hauteur 40 cm</td><td></td><td></td></tr><tr><td>Hauteur 95 cm</td><td></td><td></td></tr></tbody></table></div></li><li class="course-paper-calcul"><span>Le capteur est à 100 cm du fond de la cuve. Il mesure 30 cm jusqu’à l’eau. Quelle est la hauteur d’eau ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> cm</span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 3 — Choisir ses descripteurs</h3>
+            
+<p>Pourquoi on change d’exercice ? Les données du document ont été choisies par le concepteur. À toi de proposer les tiennes.</p>
+    
+
+<p>Ta mission : Tu vas proposer d’autres descripteurs utiles pour suivre la cuve. On attend deux descripteurs, avec leur type, leur unité et leur utilité.</p>
+    
+
+<p>Un descripteur utile aide à répondre à une question. Exemple : pour savoir s’il faut arroser avec l’eau de la cuve, la hauteur d’eau est utile ; la couleur de la cuve ne l’est pas.</p>
+    
+
+<ol><li>Relis l’exemple : un descripteur utile aide à répondre à une question.</li><li>Pense à ce que le collège voudrait savoir sur sa cuve.</li><li>Pour chaque descripteur, écris son type, son unité et à quoi il sert.</li></ol>
+    
+
+<p>Pourquoi choisir ? Mesurer tout ne sert à rien : on garde les données qui aident à décider.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Propose deux autres descripteurs utiles pour suivre la cuve, avec leur type et leur unité si c’est un nombre. Explique à quoi sert chacun.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-tableau"><span>Pour t’entraîner — Ces descripteurs sont-ils utiles pour suivre la cuve ? Réponds par « Utile » ou « Pas utile » et justifie.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th><th scope="col">Pourquoi ?</th></tr></thead><tbody><tr><td>Hauteur d’eau</td><td></td><td></td></tr><tr><td>Couleur de la cuve</td><td></td><td></td></tr><tr><td>Eau trouble (oui / non)</td><td></td><td></td></tr><tr><td>Quantité de pluie tombée</td><td></td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Défi (facultatif) — Pour aller plus loin</h3>
+            
+<p>Une cuve de 1 000 L mesure 1 m de haut.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Si la hauteur d’eau est de 40 cm, combien de litres environ contient-elle ? Explique ton calcul.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Conclusion de ton travail</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu as décrit la cuve avec des données. Il reste à répondre au problème de départ.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Réponds au problème du jour : quelles données faut-il pour décrire la cuve et suivre son remplissage ? Donne au moins trois données avec leur type.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>À retenir</h3>
+            
+<ul><li>Un descripteur est une caractéristique ; il prend une valeur.</li><li>Types de données : nombre, texte, booléen (vrai/faux, 1/0).</li><li>Les données permettent à un objet « intelligent » de décider (ex. : cuve pleine).</li></ul>
+    
+
+
+            
+        </section>
+        
+    </article>
+</section>
 
     <fieldset id="course-answers" class="course-answer-fields" disabled>
         <legend>Réponses aux activités</legend>
@@ -632,7 +759,7 @@
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-steps.js?v=20261029-steps-1"></script>
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-progress.js"></script>
-
+<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-paper-version.js?v=20261022-paper-tab-1"></script>
 
 
 <script type="module" src="/tifsec-test-eleves/assets/js/eleve/student-theme.js"></script>

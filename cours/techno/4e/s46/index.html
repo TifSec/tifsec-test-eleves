@@ -47,7 +47,7 @@
     
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-activites.css?v=20261125-calcul">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-layout.css?v=20261029-mission-1">
-    
+    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-paper-version.css?v=20261204-tableau">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-sauvegarde.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/collaboration.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/student-evaluation.css">
@@ -101,7 +101,7 @@
     <div class="course-save-panel course-toolbar">
         <p id="course-identity" hidden></p>
         <p id="course-save-status" role="status" aria-live="polite">Préparation de la séance…</p>
-        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
+        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-paper-toggle">Version papier</button><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
     </div>
     <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="true">
         <div class="course-group-heading"><h2 id="course-group-heading" tabindex="-1">Travailler ensemble</h2><button type="button" id="course-group-close">Revenir au cours</button></div>
@@ -200,6 +200,115 @@
     <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">J’ai compris l’objectif : commencer la première mission <span aria-hidden="true">→</span></a></nav>
 </header>
 
+<section id="course-paper-version" class="course-paper-version" hidden aria-labelledby="course-paper-title">
+    <article class="course-paper-sheet">
+        <header><p class="course-paper-class">Technologie — 4e</p><p class="course-paper-kicker">Cours et exercices — version papier</p><h2 id="course-paper-title"><span class="course-paper-number">Séance 46</span> — Calc n° 2 : que nous apprennent les mesures reçues ?</h2><p>Tu réponds directement sur cette feuille. Les questions « Pour t’entraîner » sont à faire si tu as fini.</p></header>
+        
+        <section class="course-paper-section">
+            <h3>Pourquoi cette séance ?</h3>
+            
+<p>Problématique : Que nous apprennent les mesures de lumière reçues pendant une journée ?</p>
+    
+
+<p>En séance 45, la liaison radio a été testée. La carte réceptrice a enregistré la lumière envoyée par le tracker toutes les heures.</p>
+    
+
+<p>Aujourd’hui, tu exploites ces mesures dans Calc.</p>
+    
+
+
+            
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 1 — Les calculs</h3>
+            
+<p>Ta mission : Tu vas calculer dans Calc la valeur la plus faible, la plus forte et la moyenne des mesures de lumière envoyées par le tracker pendant une journée (document 1). On attend un fichier enregistré et les trois résultats.</p>
+    
+
+<div class="cours-table-wrapper"><table class="cours-table"><caption>Document 1 — Lumière reçue par la carte réceptrice, une journée ensoleillée (exemple)</caption><thead><tr><th scope="col">Heure</th><th scope="col">8 h</th><th scope="col">9 h</th><th scope="col">10 h</th><th scope="col">11 h</th><th scope="col">12 h</th><th scope="col">13 h</th><th scope="col">14 h</th><th scope="col">15 h</th><th scope="col">16 h</th><th scope="col">17 h</th></tr></thead><tbody><tr><td>Lumière (0-510)</td><td>60</td><td>150</td><td>280</td><td>390</td><td>460</td><td>470</td><td>430</td><td>300</td><td>170</td><td>70</td></tr></tbody></table></div>
+    
+
+<ol><li>Ouvre Calc et enregistre sous 4e_S46_groupe.ods.</li><li>Recopie le document 1 : heures en ligne 1, valeurs en ligne 2, à partir de la colonne B.</li><li>En B4, écris =MIN(B2:K2) ; en B5, =MAX(B2:K2) ; en B6, =MOYENNE(B2:K2).</li><li>Écris une étiquette en A4, A5, A6.</li></ol>
+    
+
+<p>Pourquoi des fonctions ? Si une mesure change, Calc recalcule tout seul : pas d’erreur de calcul à la main.</p>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-tableau"><span>Recopie les résultats calculés par Calc pour les mesures de lumière du document 1.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Fonction</th><th scope="col">Résultat</th></tr></thead><tbody><tr><td>MIN</td><td></td></tr><tr><td>MAX</td><td></td></tr><tr><td>MOYENNE</td><td></td></tr></tbody></table></div></li><li class="course-paper-tableau"><span>Pour t’entraîner — Pour le document 1, quels résultats donne Calc ?</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th></tr></thead><tbody><tr><td>=MIN(B2:K2)</td><td></td></tr><tr><td>=MOYENNE(B2:K2)</td><td></td></tr><tr><td>=MAX(B2:K2)</td><td></td></tr></tbody></table></div></li><li class="course-paper-calcul"><span>Fichier des relevés toutes les 30 min : que donne =MAX(B2:T2) ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span></span></li><li class="course-paper-calcul"><span>Fichier des relevés toutes les 30 min : que donne =MOYENNE(B2:T2) ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span></span></li><li class="course-paper-calcul"><span>Fichier des relevés toutes les 30 min : écris =NB.SI(B2:T2;&quot;&gt;300&quot;). Quel nombre obtiens-tu ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 2 — Le graphique</h3>
+            
+<p>Pourquoi on change d’exercice ? Les calculs sont faits. Un graphique montre l’évolution.</p>
+    
+
+<p>Ta mission : Tu vas tracer dans Calc la courbe de la lumière reçue au cours de la journée, avec un titre et des axes nommés. On attend une description de la courbe et son explication.</p>
+    
+
+<ol><li>Sélectionne les lignes 1 et 2 (A1:K2).</li><li>Insertion &gt; Diagramme &gt; Lignes.</li><li>Titre : « Lumière reçue par le tracker » ; axe X : « Heure » ; axe Y : « Lumière ».</li><li>Enregistre (Ctrl + S).</li></ol>
+    
+
+<p>Pourquoi une courbe ? Elle montre comment une grandeur évolue dans le temps : on voit d’un coup d’œil le matin, midi et le soir.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Décris l’évolution de la lumière reçue par le tracker pendant la journée et explique-la.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Pourquoi un graphique en courbe plutôt qu’en secteurs pour ces mesures ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Pour t’entraîner — D’après le fichier des relevés toutes les 30 min, à quelle heure la lumière est-elle maximale ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 3 — Interpréter</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu as décrit la courbe. Tire-en une information utile.</p>
+    
+
+<p>Ta mission : Tu vas utiliser les mesures de lumière pour savoir à quels moments le panneau du tracker est le plus efficace. On attend un nombre d’heures lu sur les mesures.</p>
+    
+
+<ol><li>Repère sur ta courbe les heures où la lumière dépasse 300.</li><li>Compte ces heures.</li><li>Fais le lien avec la production d’électricité du panneau du tracker.</li></ol>
+    
+
+<p>Pourquoi relier au panneau ? Le tracker sert à produire de l’électricité : ces mesures disent quand il est le plus utile.</p>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-calcul"><span>D’après le document 1, pendant combien d’heures relevées la lumière dépasse-t-elle 300 ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> h</span></li><li class="course-paper-calcul"><span>Pour t’entraîner — Fichier des relevés toutes les 30 min : la lumière dépasse 300 sur 9 relevés consécutifs, de 10 h 30 à 14 h 30. Combien d’heures cela fait-il ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> h</span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Défi (facultatif) — Pour aller plus loin</h3>
+            
+<p>La fonction SI permet d’écrire « Fort » ou « Faible ».</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Écris une formule qui affiche « Fort » si la valeur de B2 dépasse 300, sinon « Faible ».</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Conclusion de ton travail</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu as exploité les mesures. Il reste à répondre au problème de départ.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Réponds au problème du jour : que nous apprennent les mesures de lumière reçues pendant une journée ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>À retenir</h3>
+            
+<ul><li>MIN, MAX, MOYENNE sur une plage ; graphique en courbe pour une évolution dans le temps.</li></ul>
+    
+
+
+            
+        </section>
+        
+    </article>
+</section>
 
     <fieldset id="course-answers" class="course-answer-fields" disabled>
         <legend>Réponses aux activités</legend>
@@ -553,7 +662,7 @@
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-steps.js?v=20261029-steps-1"></script>
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-progress.js"></script>
-
+<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-paper-version.js?v=20261022-paper-tab-1"></script>
 
 
 <script type="module" src="/tifsec-test-eleves/assets/js/eleve/student-theme.js"></script>

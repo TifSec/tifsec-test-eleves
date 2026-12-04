@@ -47,7 +47,7 @@
     
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-activites.css?v=20261125-calcul">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-layout.css?v=20261029-mission-1">
-    
+    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-paper-version.css?v=20261204-tableau">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-sauvegarde.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/collaboration.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/student-evaluation.css">
@@ -101,7 +101,7 @@
     <div class="course-save-panel course-toolbar">
         <p id="course-identity" hidden></p>
         <p id="course-save-status" role="status" aria-live="polite">Préparation de la séance…</p>
-        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
+        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-paper-toggle">Version papier</button><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
     </div>
     <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="true">
         <div class="course-group-heading"><h2 id="course-group-heading" tabindex="-1">Travailler ensemble</h2><button type="button" id="course-group-close">Revenir au cours</button></div>
@@ -202,6 +202,131 @@
     <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">J’ai compris l’objectif : commencer la première mission <span aria-hidden="true">→</span></a></nav>
 </header>
 
+<section id="course-paper-version" class="course-paper-version" hidden aria-labelledby="course-paper-title">
+    <article class="course-paper-sheet">
+        <header><p class="course-paper-class">Technologie — 5e</p><p class="course-paper-kicker">Cours et exercices — version papier</p><h2 id="course-paper-title"><span class="course-paper-number">Séance 32</span> — Arcade : quand a-t-on gagné ?</h2><p>Tu réponds directement sur cette feuille. Les questions « Pour t’entraîner » sont à faire si tu as fini.</p></header>
+        
+        <section class="course-paper-section">
+            <h3>Pourquoi cette séance ?</h3>
+            
+<p>Problématique : Comment un programme décide-t-il que la partie est gagnée, et comment vérifier qu’il fonctionne ?</p>
+    
+
+<p>En séance 31, ton jeu compte les objets ramassés.</p>
+    
+
+<p>Un jeu doit pouvoir se terminer. Aujourd’hui, tu ajoutes une condition de victoire, puis tu testes ton jeu comme un vrai testeur. Ce sont exactement les blocs que tu retrouveras dans le programme du monte-charge.</p>
+    
+
+
+            
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 1 — La condition de victoire</h3>
+            
+<p>Ta mission : Tu vas programmer la condition de victoire de ton jeu Arcade (score de 10). On attend une prévision et l’explication de la place de la condition.</p>
+    
+
+<ol><li>Dans l’événement « lorsque Player chevauche Food », après « modifier le score de 1 », ajoute « Logique » &gt; « si … alors ».</li><li>Dans le « si », mets la comparaison « score = 10 » (« Logique » &gt; comparaison, et « Info » &gt; « score »).</li><li>Dans le « alors », ajoute « Jeu » &gt; « fin du jeu » et choisis « gagné ».</li></ol>
+    
+
+<pre class="cours-code"><code>lorsque sprite de type Player chevauche otherSprite de type Food
+    modifier le score de 1
+    définir otherSprite position x (au hasard) y (au hasard)
+    si score = 10 alors
+        fin du jeu (gagné)</code></pre>
+    
+
+<p>Exemple expliqué : à chaque objet ramassé, le programme vérifie la condition. Tant que le score vaut moins de 10, la condition est fausse et le jeu continue. Quand il vaut 10, elle devient vraie : la partie est gagnée.</p>
+    
+
+<p>Ressource : MakeCode Arcade (gratuit, dans le navigateur) (https://arcade.makecode.com/)</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Le score vaut 6. Le joueur ramasse un objet. La partie est-elle gagnée ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Pourquoi la condition est-elle placée dans l’événement « lorsque Player chevauche Food » et pas dans « au démarrage » ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-tableau"><span>Pour t’entraîner — Avec « si score = 10 alors fin du jeu gagné », la partie est-elle gagnée ? Réponds par « Gagnée » ou « Pas encore gagnée » et justifie.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th><th scope="col">Pourquoi ?</th></tr></thead><tbody><tr><td>Le score vaut 0 au démarrage</td><td></td><td></td></tr><tr><td>Le score passe de 9 à 10</td><td></td><td></td></tr><tr><td>Le score passe de 7 à 8</td><td></td><td></td></tr></tbody></table></div></li><li><span>On ajoute « modifier le score de 3 » au lieu de 1. Avec « si score = 10 », que se passe-t-il ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Quelle condition corrige ce problème ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 2 — Tester comme un professionnel</h3>
+            
+<p>Pourquoi on change d’exercice ? Ton jeu peut être gagné. Mais fonctionne-t-il vraiment ? On le vérifie avec une liste de tests.</p>
+    
+
+<p>Ta mission : Tu vas tester ton jeu avec une liste de vérifications, comme un professionnel. On attend le résultat de chaque test et une correction (ou l’intérêt de tester).</p>
+    
+
+<div class="cours-table-wrapper"><table class="cours-table"><caption>Liste de vérifications</caption><thead><tr><th scope="col">Test</th><th scope="col">Ce que je fais</th><th scope="col">Ce qui doit se passer</th><th scope="col">Résultat (OK ou pas OK)</th></tr></thead><tbody><tr><td>1</td><td>Je ramasse un objet</td><td>Le score passe de 0 à 1 et l’objet change de place</td><td>…</td></tr><tr><td>2</td><td>Je touche un ennemi</td><td>Je perds une vie</td><td>…</td></tr><tr><td>3</td><td>Je ramasse 10 objets</td><td>La partie est gagnée</td><td>…</td></tr><tr><td>4</td><td>Je perds toutes mes vies</td><td>La partie est perdue</td><td>…</td></tr></tbody></table></div>
+    
+
+<p>Rappel du réflexe n° 8 : on teste une chose à la fois. Si un test échoue, on cherche le bloc responsable avant de tout changer.</p>
+    
+
+<ol><li>Lis la liste de vérifications.</li><li>Fais les tests un par un.</li><li>Note OK ou pas OK, et corrige le bloc en cause si besoin.</li></ol>
+    
+
+<p>Pourquoi une liste ? Sans liste, on oublie des cas ; avec elle, on teste tout, dans l’ordre.</p>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-tableau"><span>Écris le résultat de chaque test de ton jeu : OK ou pas OK.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Test</th><th scope="col">Résultat</th></tr></thead><tbody><tr><td>1 (objet ramassé)</td><td></td></tr><tr><td>2 (ennemi)</td><td></td></tr><tr><td>3 (10 objets)</td><td></td></tr><tr><td>4 (plus de vies)</td><td></td></tr></tbody></table></div></li><li><span>Si un test était « pas OK », quel bloc as-tu corrigé et comment ? Si tout était OK, explique à quoi sert de tester quand même.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-tableau"><span>Pour t’entraîner — Le test 3 (« je ramasse 10 objets ») échoue : la partie n’est pas gagnée. Quel bloc vérifier ?</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th></tr></thead><tbody><tr><td>En premier</td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 3 — Faire tester par un camarade</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu as testé ton jeu. Un autre joueur verra peut-être des choses que tu n’as pas vues.</p>
+    
+
+<p>Ta mission : Tu vas faire tester ton jeu par un camarade pendant 3 minutes. On attend son avis et l’amélioration que tu vas faire.</p>
+    
+
+<p>Échange ton poste avec un camarade pendant 3 minutes. Il joue à ton jeu et te dit ce qui est facile ou difficile, comme en séance 5.</p>
+    
+
+<ol><li>Échange ton poste avec un camarade.</li><li>Pendant qu’il joue, note ce qu’il dit.</li><li>Choisis une amélioration à faire.</li></ol>
+    
+
+<p>Pourquoi un testeur ? Comme en séance 5, l’utilisateur voit des difficultés que le concepteur ne voit plus.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Qu’a dit ton camarade de ton jeu ? Quelle amélioration vas-tu faire ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Défi (facultatif) — Défi : le chrono</h3>
+            
+<p>« Info » &gt; « démarrer le compte à rebours » permet de limiter le temps.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Ajoute un compte à rebours de 30 secondes. Que se passe-t-il quand il arrive à 0 ? Le jeu est-il plus intéressant ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Conclusion de ton travail</h3>
+            
+<p>Pourquoi on change d’exercice ? Ton jeu est terminé et testé. Il reste à répondre au problème de départ.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Réponds au problème du jour : comment le programme décide-t-il que la partie est gagnée, et comment vérifier qu’il fonctionne ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>À retenir</h3>
+            
+<ul><li>Une condition « si … alors … » permet au programme de décider.</li><li>On place une condition là où la valeur change (dans l’événement).</li><li>Tester : une liste de cas, un à la fois, puis faire tester par quelqu’un d’autre.</li></ul>
+    
+
+
+            
+        </section>
+        
+    </article>
+</section>
 
     <fieldset id="course-answers" class="course-answer-fields" disabled>
         <legend>Réponses aux activités</legend>
@@ -604,7 +729,7 @@
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-steps.js?v=20261029-steps-1"></script>
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-progress.js"></script>
-
+<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-paper-version.js?v=20261022-paper-tab-1"></script>
 
 
 <script type="module" src="/tifsec-test-eleves/assets/js/eleve/student-theme.js"></script>

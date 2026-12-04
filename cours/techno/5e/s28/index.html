@@ -47,7 +47,7 @@
     
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-activites.css?v=20261125-calcul">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-layout.css?v=20261029-mission-1">
-    
+    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-paper-version.css?v=20261204-tableau">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-sauvegarde.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/collaboration.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/student-evaluation.css">
@@ -101,7 +101,7 @@
     <div class="course-save-panel course-toolbar">
         <p id="course-identity" hidden></p>
         <p id="course-save-status" role="status" aria-live="polite">Préparation de la séance…</p>
-        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
+        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-paper-toggle">Version papier</button><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
     </div>
     <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="true">
         <div class="course-group-heading"><h2 id="course-group-heading" tabindex="-1">Travailler ensemble</h2><button type="button" id="course-group-close">Revenir au cours</button></div>
@@ -200,6 +200,124 @@
     <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">J’ai compris l’objectif : commencer la première mission <span aria-hidden="true">→</span></a></nav>
 </header>
 
+<section id="course-paper-version" class="course-paper-version" hidden aria-labelledby="course-paper-title">
+    <article class="course-paper-sheet">
+        <header><p class="course-paper-class">Technologie — 5e</p><p class="course-paper-kicker">Cours et exercices — version papier</p><h2 id="course-paper-title"><span class="course-paper-number">Séance 28</span> — Éolienne, panneau solaire ou pile ?</h2><p>Tu réponds directement sur cette feuille. Les questions « Pour t’entraîner » sont à faire si tu as fini.</p></header>
+        
+        <section class="course-paper-section">
+            <h3>Pourquoi cette séance ?</h3>
+            
+<p>Problématique : Quelle source d’énergie choisir pour alimenter un petit capteur de la cuve, au fond du jardin du collège ?</p>
+    
+
+<p>Notre future cuve intelligente aura un petit capteur de niveau d’eau et un voyant. Elle sera au fond du jardin, loin de toute prise.</p>
+    
+
+<p>Quelle source d’énergie choisir ? Tu connais maintenant l’éolienne et la lampe solaire de jardin : à toi de décider.</p>
+    
+
+
+            
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 1 — Le besoin</h3>
+            
+<p>Ta mission : Tu vas étudier le besoin du capteur de la cuve, au fond du jardin du collège. On attend la raison pour laquelle une prise n’est pas pratique.</p>
+    
+
+<blockquote>Besoin — Le capteur et le voyant de la cuve consomment très peu d’énergie. Ils doivent fonctionner jour et nuit, toute l’année, à 50 m de la prise la plus proche, sans qu’on ait à intervenir chaque semaine.</blockquote>
+    
+
+<ol><li>Lis le besoin.</li><li>Repère la distance entre la cuve et la prise.</li><li>Explique le problème que cela pose.</li></ol>
+    
+
+<p>Pourquoi partir du besoin ? La bonne source est celle qui répond à ce besoin précis, pas la plus puissante.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Pourquoi brancher la cuve sur une prise du collège n’est-il pas pratique ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-calcul"><span>Pour t’entraîner — Un câble coûte 1,50 € le mètre. Combien coûterait le câble pour la cuve, à 50 m de la prise ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> €</span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 2 — Comparer les sources</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu connais le besoin. Compare maintenant trois sources possibles.</p>
+    
+
+<p>Ta mission : Tu vas comparer trois sources d’énergie pour la cuve avec le document 1. On attend un avantage et un inconvénient de chaque source.</p>
+    
+
+<div class="cours-table-wrapper"><table class="cours-table"><caption>Document 1 — Trois sources possibles (comparaison simplifiée)</caption><thead><tr><th scope="col">Critère</th><th scope="col">Pile</th><th scope="col">Petite éolienne + batterie</th><th scope="col">Petit panneau solaire + batterie</th></tr></thead><tbody><tr><td>Fonctionne la nuit ?</td><td>Oui</td><td>Oui (batterie)</td><td>Oui (batterie)</td></tr><tr><td>Dépend de la météo ?</td><td>Non</td><td>Oui, du vent</td><td>Oui, du soleil</td></tr><tr><td>Entretien</td><td>Changer la pile tous les quelques mois</td><td>Pièces qui tournent : usure, bruit</td><td>Nettoyer le panneau de temps en temps</td></tr><tr><td>Déchets</td><td>Piles usagées à recycler</td><td>Peu</td><td>Peu</td></tr><tr><td>Coût de départ</td><td>Très faible</td><td>Moyen</td><td>Faible</td></tr></tbody></table></div>
+    
+
+<p>Rappel du réflexe brevet n° 6 : croise ligne et colonne.</p>
+    
+
+<ol><li>Lis le document 1 en croisant ligne et colonne.</li><li>Pour chaque source, note un avantage et un inconvénient.</li><li>Repère celle qui demande le plus d’interventions.</li></ol>
+    
+
+<p>Pourquoi avantages et inconvénients ? Aucune source n’est parfaite : on choisit celle dont les inconvénients gênent le moins.</p>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-tableau"><span>D’après le document 1, écris un avantage et un inconvénient de chaque source.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Source</th><th scope="col">Un avantage</th><th scope="col">Un inconvénient</th></tr></thead><tbody><tr><td>Pile</td><td></td><td></td></tr><tr><td>Panneau solaire + batterie</td><td></td><td></td></tr></tbody></table></div></li><li><span>D’après le document 1, quelle source demande le plus d’interventions pendant l’année ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-tableau"><span>Pour t’entraîner — D’après le document 1, quelle source correspond à chaque description ?</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th></tr></thead><tbody><tr><td>Il faut la changer tous les quelques mois</td><td></td></tr><tr><td>Il faut le nettoyer de temps en temps</td><td></td></tr><tr><td>Elle ne dépend pas de la météo</td><td></td></tr><tr><td>Des pièces tournent : usure et bruit</td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 3 — Choisir et justifier</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu as les données. Un concepteur doit maintenant choisir et argumenter.</p>
+    
+
+<p>Ta mission : Tu vas choisir la source d’énergie de la cuve et justifier ton choix avec le besoin et le document 1. On attend un choix justifié par trois éléments et une limite.</p>
+    
+
+<p>Un bon choix répond au besoin. Exemple de raisonnement : « Le besoin dit ‘sans intervenir chaque semaine’ ; donc la pile, qu’il faut changer souvent, convient mal. »</p>
+    
+
+<ol><li>Relis l’exemple de raisonnement.</li><li>Choisis une source et écris trois arguments (besoin + document).</li><li>Cherche la limite de ton choix et comment la réduire.</li></ol>
+    
+
+<p>Pourquoi trois arguments ? Un choix est convaincant quand il répond à plusieurs exigences du besoin.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Quelle source choisis-tu pour la cuve ? Justifie avec au moins trois éléments du besoin et du document 1.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Ton choix a une limite. Laquelle, et comment la réduire ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-calcul"><span>Pour t’entraîner — Une pile dure 4 mois. Combien de piles faut-il pour 2 ans ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span></span></li><li class="course-paper-tableau"><span>Ces arguments sont-ils en faveur du panneau solaire avec batterie ? Réponds par « Pour » ou « Contre » et justifie.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th><th scope="col">Pourquoi ?</th></tr></thead><tbody><tr><td>Il produit peu en hiver</td><td></td><td></td></tr><tr><td>La batterie assure la nuit</td><td></td><td></td></tr><tr><td>Il fait peu de déchets</td><td></td><td></td></tr><tr><td>Il ne faut pas tirer de câble de 50 m</td><td></td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Défi (facultatif) — Défi</h3>
+            
+<p>Notre tracker solaire oriente son panneau vers la lumière.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Serait-il utile de mettre un tracker sur la cuve ? Donne un avantage et un inconvénient.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Conclusion de ton travail</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu as comparé et choisi. Il reste à répondre au problème de départ.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Réponds au problème du jour : quelle source d’énergie choisir pour le capteur de la cuve, et pourquoi ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>À retenir</h3>
+            
+<ul><li>Une source d’énergie se choisit selon le besoin : énergie nécessaire, lieu, entretien, coût, déchets.</li><li>Le soleil et le vent sont gratuits mais dépendent de la météo : une batterie stocke l’énergie.</li></ul>
+    
+
+
+            
+        </section>
+        
+    </article>
+</section>
 
     <fieldset id="course-answers" class="course-answer-fields" disabled>
         <legend>Réponses aux activités</legend>
@@ -570,7 +688,7 @@
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-steps.js?v=20261029-steps-1"></script>
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-progress.js"></script>
-
+<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-paper-version.js?v=20261022-paper-tab-1"></script>
 
 
 <script type="module" src="/tifsec-test-eleves/assets/js/eleve/student-theme.js"></script>

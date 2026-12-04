@@ -47,7 +47,7 @@
     
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-activites.css?v=20261125-calcul">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-layout.css?v=20261029-mission-1">
-    
+    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-paper-version.css?v=20261204-tableau">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-sauvegarde.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/collaboration.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/student-evaluation.css">
@@ -101,7 +101,7 @@
     <div class="course-save-panel course-toolbar">
         <p id="course-identity" hidden></p>
         <p id="course-save-status" role="status" aria-live="polite">Préparation de la séance…</p>
-        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
+        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-paper-toggle">Version papier</button><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
     </div>
     <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="true">
         <div class="course-group-heading"><h2 id="course-group-heading" tabindex="-1">Travailler ensemble</h2><button type="button" id="course-group-close">Revenir au cours</button></div>
@@ -200,6 +200,118 @@
     <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">J’ai compris l’objectif : commencer la première mission <span aria-hidden="true">→</span></a></nav>
 </header>
 
+<section id="course-paper-version" class="course-paper-version" hidden aria-labelledby="course-paper-title">
+    <article class="course-paper-sheet">
+        <header><p class="course-paper-class">Technologie — 3e</p><p class="course-paper-kicker">Cours et exercices — version papier</p><h2 id="course-paper-title"><span class="course-paper-number">Séance 9</span> — Combien pèsent une photo et un son ?</h2><p>Tu réponds directement sur cette feuille.</p></header>
+        
+        <section class="course-paper-section">
+            <h3>Pourquoi cette séance ?</h3>
+            
+<p>Problématique : Comment une photo et un son sont-ils numérisés, et pourquoi pèsent-ils si lourd ?</p>
+    
+
+<p>En séance 8, tu as codé des nombres et des lettres. En 4e, tu as calculé des durées d’envoi.</p>
+    
+
+<p>Aujourd’hui : images et sons.</p>
+    
+
+
+            
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 1 — L’image</h3>
+            
+<p>Ta mission : Tu vas calculer la taille d’une image numérique non compressée, à partir de l’exemple expliqué. On attend un calcul en octets et le sens des 3 octets par pixel.</p>
+    
+
+<p>Exemple expliqué : une image de 100 × 100 pixels contient 10 000 pixels ; à 3 octets par pixel, elle pèse 30 000 octets, soit 30 ko.</p>
+    
+
+<ol><li>Lis l’exemple expliqué.</li><li>Calcule le nombre de pixels : largeur × hauteur.</li><li>Multiplie par 3 octets (rouge, vert, bleu).</li></ol>
+    
+
+<p>Pourquoi 3 octets par pixel ? Chaque pixel mélange trois lumières : rouge, verte et bleue, chacune codée par un nombre de 0 à 255.</p>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-calcul"><span>Combien d’octets pèse une image de 200 × 100 pixels non compressée ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> octets</span></li><li><span>Pourquoi compte-t-on 3 octets par pixel dans une image en couleur ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 2 — Le son</h3>
+            
+<p>Pourquoi on change d’exercice ? Une image se calcule. Et un son ?</p>
+    
+
+<p>Ta mission : Tu vas comprendre comment un son est transformé en nombres, et l’intérêt de la compression MP3, à partir du texte ci-dessous. On attend deux explications.</p>
+    
+
+<p>Un microphone transforme le son en signal électrique ; la carte son mesure ce signal 44 100 fois par seconde et code chaque mesure en nombre.</p>
+    
+
+<ol><li>Lis comment un son est numérisé.</li><li>Pense à un dessin fait avec peu de points : il perd des détails.</li><li>Lis les tailles d’une chanson en qualité CD et en MP3, et compare.</li></ol>
+    
+
+<p>Pourquoi compresser ? Un fichier 10 fois plus léger se stocke et s’envoie 10 fois plus vite, au prix d’un peu de qualité.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Pourquoi la carte son mesure-t-elle le son 44 100 fois par seconde ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Une chanson de 3 min pèse environ 30 Mo en qualité CD et 3 Mo en MP3. Quel est l’intérêt de la compression ? Y a-t-il un inconvénient ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 3 — Lien avec le réseau</h3>
+            
+<p>Pourquoi on change d’exercice ? Ces fichiers doivent voyager sur Internet.</p>
+    
+
+<p>Ta mission : Tu vas calculer le temps d’envoi d’une photo non compressée, avec la méthode de la 4e (× 8, ÷ débit). On attend une durée en secondes.</p>
+    
+
+<ol><li>Reprends la photo de 36 Mo (4 000 × 3 000 pixels).</li><li>Convertis en mégabits (× 8), comme en 4e.</li><li>Divise par le débit.</li></ol>
+    
+
+<p>Pourquoi relier au réseau ? Ces fichiers lourds voyagent sur Internet : leur taille décide du temps d’envoi.</p>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-calcul"><span>Combien de secondes faut-il pour envoyer la photo de 36 Mo avec un débit de 8 Mbit/s ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> s</span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Défi (facultatif) — Pour aller plus loin</h3>
+            
+<p>Le JPEG peut diviser la taille d’une photo par 10.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Combien pèserait alors la photo de 36 Mo ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Conclusion de ton travail</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu sais pourquoi les fichiers pèsent lourd. Il reste à répondre au problème de départ.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Réponds au problème du jour : comment une photo et un son sont-ils numérisés, et pourquoi pèsent-ils lourd ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>À retenir</h3>
+            
+<ul><li>Image : pixels × 3 octets (RVB).</li><li>Son : échantillonné (44 100 fois par seconde) ; compression = fichier plus léger, un peu de qualité perdue.</li></ul>
+    
+
+
+            
+        </section>
+        
+    </article>
+</section>
 
     <fieldset id="course-answers" class="course-answer-fields" disabled>
         <legend>Réponses aux activités</legend>
@@ -512,7 +624,7 @@
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-steps.js?v=20261029-steps-1"></script>
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-progress.js"></script>
-
+<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-paper-version.js?v=20261022-paper-tab-1"></script>
 
 
 <script type="module" src="/tifsec-test-eleves/assets/js/eleve/student-theme.js"></script>

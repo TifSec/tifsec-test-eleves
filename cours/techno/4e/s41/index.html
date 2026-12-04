@@ -47,7 +47,7 @@
     
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-activites.css?v=20261125-calcul">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-layout.css?v=20261029-mission-1">
-    
+    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-paper-version.css?v=20261204-tableau">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-sauvegarde.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/collaboration.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/student-evaluation.css">
@@ -101,7 +101,7 @@
     <div class="course-save-panel course-toolbar">
         <p id="course-identity" hidden></p>
         <p id="course-save-status" role="status" aria-live="polite">Préparation de la séance…</p>
-        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
+        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-paper-toggle">Version papier</button><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
     </div>
     <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="true">
         <div class="course-group-heading"><h2 id="course-group-heading" tabindex="-1">Travailler ensemble</h2><button type="button" id="course-group-close">Revenir au cours</button></div>
@@ -202,6 +202,124 @@
     <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">J’ai compris l’objectif : commencer la première mission <span aria-hidden="true">→</span></a></nav>
 </header>
 
+<section id="course-paper-version" class="course-paper-version" hidden aria-labelledby="course-paper-title">
+    <article class="course-paper-sheet">
+        <header><p class="course-paper-class">Technologie — 4e</p><p class="course-paper-kicker">Cours et exercices — version papier</p><h2 id="course-paper-title"><span class="course-paper-number">Séance 41</span> — Quelle nouvelle fonction pour le tracker ?</h2><p>Tu réponds directement sur cette feuille. Les questions « Pour t’entraîner » sont à faire si tu as fini.</p></header>
+        
+        <section class="course-paper-section">
+            <h3>Pourquoi cette séance ?</h3>
+            
+<p>Problématique : Quel besoin justifie d’ajouter une fonction au tracker, et comment l’écrire dans un cahier des charges ?</p>
+    
+
+<p>En 5e, tu as modifié le comportement du tracker. En séance 2, tu as vu les étapes d’un projet.</p>
+    
+
+<p>En 4e, ton groupe va ajouter une vraie nouvelle fonction au tracker : communiquer à distance.</p>
+    
+
+
+            
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 1 — Le besoin</h3>
+            
+<p>Ta mission : Tu vas formuler le besoin à l’origine du projet de l’année : rendre le tracker solaire du collège « communicant ». Tu t’appuies sur la demande de l’utilisateur ci-dessous. On attend une phrase de besoin et la fonction à ajouter.</p>
+    
+
+<blockquote>La personne qui s’occupe du tracker veut savoir, depuis la salle, si le tracker reçoit du soleil et vers où il est tourné, sans aller dans la cour.</blockquote>
+    
+
+<ol><li>Lis la demande de l’utilisateur ci-dessous.</li><li>Écris ce qu’il veut, en commençant par « Je voudrais… », sans parler de technique.</li><li>Puis écris la fonction à ajouter au tracker pour y répondre.</li></ol>
+    
+
+<p>Pourquoi séparer besoin et fonction ? Le besoin, c’est ce que veut l’utilisateur ; la fonction, c’est ce que l’objet devra faire pour y répondre.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Formule le besoin de l’utilisateur du tracker en une phrase (« Je voudrais… »), puis la fonction à ajouter au tracker.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-tableau"><span>Pour t’entraîner — Ces phrases expriment-elles un besoin ou une fonction ? Réponds par « Besoin » ou « Fonction » et justifie.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th><th scope="col">Pourquoi ?</th></tr></thead><tbody><tr><td>« La carte réceptrice affiche l’angle. »</td><td></td><td></td></tr><tr><td>« Je voudrais savoir depuis la salle si le tracker reçoit du soleil. »</td><td></td><td></td></tr><tr><td>« Je voudrais ne plus aller dans la cour pour vérifier. »</td><td></td><td></td></tr><tr><td>« Le tracker envoie la luminosité par radio. »</td><td></td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 2 — Le cahier des charges (Writer n° 2)</h3>
+            
+<p>Pourquoi on change d’exercice ? Le besoin est clair. Écris-le dans un vrai document.</p>
+    
+
+<p>Ta mission : Tu vas rédiger dans Writer le cahier des charges du tracker communicant, sous forme de tableau (fonction, critère, niveau), en t’aidant de l’exemple de ligne. On attend un fichier enregistré et deux lignes complètes recopiées.</p>
+    
+
+<p>Exemple de ligne : Fonction « Envoyer la luminosité » ; critère « distance de réception » ; niveau « au moins 10 m ».</p>
+    
+
+<p>Rappel de la séance 6 : styles de titres et en-tête.</p>
+    
+
+<ol><li>Ouvre Writer et enregistre sous 4e_S41_groupe.odt.</li><li>Écris le titre « Cahier des charges du tracker communicant » en style Titre.</li><li>Insère un tableau de 3 colonnes : Fonction, Critère, Niveau (Tableau &gt; Insérer un tableau).</li><li>Remplis au moins deux lignes, puis ajoute un en-tête avec les noms du groupe.</li></ol>
+    
+
+<p>Pourquoi un critère et un niveau ? « Envoyer la luminosité » ne suffit pas : il faut dire comment on vérifiera (la distance) et la valeur à atteindre (10 m).</p>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-tableau"><span>Recopie deux lignes du cahier des charges du tracker communicant que tu as écrit dans Writer.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Fonction</th><th scope="col">Critère</th><th scope="col">Niveau</th></tr></thead><tbody><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr></tbody></table></div></li><li class="course-paper-tableau"><span>Pour t’entraîner — Ces lignes de cahier des charges sont-elles complètes ?</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th></tr></thead><tbody><tr><td>Envoyer la luminosité / distance de réception / au moins 10 m</td><td></td></tr><tr><td>Fonctionner sur batterie / — / 8 heures</td><td></td></tr><tr><td>Afficher l’angle / délai de mise à jour / —</td><td></td></tr></tbody></table></div></li><li><span>Dans Writer, quel menu permet d’insérer le tableau du cahier des charges ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 3 — Le planning du groupe</h3>
+            
+<p>Pourquoi on change d’exercice ? Le cahier des charges est prêt. Organisez le travail du groupe.</p>
+    
+
+<p>Ta mission : Tu vas organiser le travail de ton groupe pour le projet du tracker communicant, à partir du planning proposé (séances 42 à 48). On attend une répartition des rôles et ton propre rôle.</p>
+    
+
+<div class="cours-table-wrapper"><table class="cours-table"><caption>Planning proposé</caption><thead><tr><th scope="col">Séance</th><th scope="col">Tâche</th></tr></thead><tbody><tr><td>42</td><td>Découvrir la radio dans le simulateur</td></tr><tr><td>43</td><td>Identifier les constituants manquants</td></tr><tr><td>44</td><td>Programmer émetteur et récepteur</td></tr><tr><td>45</td><td>Tester la liaison</td></tr><tr><td>46</td><td>Exploiter les mesures (Calc)</td></tr><tr><td>47-48</td><td>Préparer et présenter la revue de projet</td></tr></tbody></table></div>
+    
+
+<ol><li>Lis le planning proposé (séances 42 à 48).</li><li>Liste les rôles utiles : programmeur émetteur, programmeur récepteur, testeur, rédacteur…</li><li>Répartissez-les dans le groupe.</li></ol>
+    
+
+<p>Pourquoi des rôles ? Chacun sait ce qu’il doit faire à chaque séance, et rien n’est oublié.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Pour le projet du tracker communicant, répartissez les rôles dans le groupe (au moins deux rôles) et écris le tien.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-tableau"><span>Pour t’entraîner — D’après le planning, à quelle séance fait-on chaque tâche ?</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th></tr></thead><tbody><tr><td>Découvrir la radio dans le simulateur</td><td></td></tr><tr><td>Programmer émetteur et récepteur</td><td></td></tr><tr><td>Tester la liaison</td><td></td></tr><tr><td>Exploiter les mesures dans Calc</td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Défi (facultatif) — Pour aller plus loin</h3>
+            
+<p>La radio de la micro:bit fonctionne sur un « groupe » (un canal) de 0 à 255.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Pourquoi chaque groupe de la classe doit-il choisir un numéro de groupe radio différent ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Conclusion de ton travail</h3>
+            
+<p>Pourquoi on change d’exercice ? Le projet est lancé. Il reste à répondre au problème de départ.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Réponds au problème du jour : quel besoin justifie la nouvelle fonction du tracker, et comment l’as-tu écrite dans le cahier des charges ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>À retenir</h3>
+            
+<ul><li>Ajouter une fonction : partir d’un besoin.</li><li>Cahier des charges : fonction, critère, niveau.</li></ul>
+    
+
+
+            
+        </section>
+        
+    </article>
+</section>
 
     <fieldset id="course-answers" class="course-answer-fields" disabled>
         <legend>Réponses aux activités</legend>
@@ -540,7 +658,7 @@
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-steps.js?v=20261029-steps-1"></script>
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-progress.js"></script>
-
+<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-paper-version.js?v=20261022-paper-tab-1"></script>
 
 
 <script type="module" src="/tifsec-test-eleves/assets/js/eleve/student-theme.js"></script>

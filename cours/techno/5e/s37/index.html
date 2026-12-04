@@ -47,7 +47,7 @@
     
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-activites.css?v=20261125-calcul">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-layout.css?v=20261029-mission-1">
-    
+    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-paper-version.css?v=20261204-tableau">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-sauvegarde.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/collaboration.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/student-evaluation.css">
@@ -101,7 +101,7 @@
     <div class="course-save-panel course-toolbar">
         <p id="course-identity" hidden></p>
         <p id="course-save-status" role="status" aria-live="polite">Préparation de la séance…</p>
-        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
+        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-paper-toggle">Version papier</button><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
     </div>
     <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="true">
         <div class="course-group-heading"><h2 id="course-group-heading" tabindex="-1">Travailler ensemble</h2><button type="button" id="course-group-close">Revenir au cours</button></div>
@@ -202,6 +202,133 @@
     <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">J’ai compris l’objectif : commencer la première mission <span aria-hidden="true">→</span></a></nav>
 </header>
 
+<section id="course-paper-version" class="course-paper-version" hidden aria-labelledby="course-paper-title">
+    <article class="course-paper-sheet">
+        <header><p class="course-paper-class">Technologie — 5e</p><p class="course-paper-kicker">Cours et exercices — version papier</p><h2 id="course-paper-title"><span class="course-paper-number">Séance 37</span> — Le programme fait-il ce qu’on attend ?</h2><p>Tu réponds directement sur cette feuille. Les questions « Pour t’entraîner » sont à faire si tu as fini.</p></header>
+        
+        <section class="course-paper-section">
+            <h3>Pourquoi cette séance ?</h3>
+            
+<p>Problématique : Comment vérifier, test après test, que le monte-charge et son jumeau numérique se comportent comme prévu ?</p>
+    
+
+<p>En séance 32, tu as testé ton jeu avec une liste de vérifications. En séance 35, tu as lu le programme du monte-charge.</p>
+    
+
+<p>Aujourd’hui, tu vérifies le vrai monte-charge de la même façon. Le professeur montre aussi son jumeau numérique : une copie en 3D qui bouge comme la maquette.</p>
+    
+
+
+            
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 1 — Préparer la liste de vérifications</h3>
+            
+<p>Ta mission : Tu vas préparer la liste de vérifications du monte-charge en écrivant le résultat attendu de chaque test, d’après le programme. On attend un attendu par test.</p>
+    
+
+<p>Rappel du programme (séance 35) : au démarrage, voyants orange ; en attente, voyants verts et « Attente » ; si la cabine est en bas et qu’on appuie sur Étage, elle monte jusqu’au contact haut ; si elle est en haut et qu’on appuie sur RDC, elle descend jusqu’au contact bas.</p>
+    
+
+<p>Exemple expliqué : test « on allume la maquette » → résultat attendu : les voyants s’allument en orange, car c’est la couleur choisie dans « au démarrage ».</p>
+    
+
+<ol><li>Relis le programme (séance 35) rappelé ci-dessus.</li><li>Lis l’exemple expliqué.</li><li>Pour chaque test, écris ce que le programme doit faire.</li></ol>
+    
+
+<p>Pourquoi écrire l’attendu avant ? Sinon, on trouve « normal » tout ce que fait la maquette.</p>
+    
+
+<p>Ressource : MakeCode micro:bit (gratuit, dans le navigateur) (https://makecode.microbit.org/)</p>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-tableau"><span>Écris le résultat attendu de chaque test, d’après le programme du monte-charge (séance 35).</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Test</th><th scope="col">Résultat attendu</th></tr></thead><tbody><tr><td>Rien n’est appuyé (attente)</td><td></td></tr><tr><td>Cabine en bas, appui sur Étage</td><td></td></tr><tr><td>Cabine en haut, appui sur Étage</td><td></td></tr><tr><td>Cabine en haut, appui sur RDC</td><td></td></tr></tbody></table></div></li><li class="course-paper-tableau"><span>Pour t’entraîner — Quel est le résultat attendu de chaque test ?</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th></tr></thead><tbody><tr><td>Cabine en haut + Étage</td><td></td></tr><tr><td>Cabine en haut + RDC</td><td></td></tr><tr><td>On allume la maquette</td><td></td></tr><tr><td>On n’appuie sur rien</td><td></td></tr><tr><td>Cabine en bas + Étage</td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 2 — Tester la maquette (poste maquette)</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu sais ce qui doit se passer. Vérifions maintenant ce qui se passe vraiment.</p>
+    
+
+<p>Ta mission : Tu vas tester le monte-charge au poste maquette, test par test, et noter ce que tu observes. On attend un résultat observé par test et une analyse d’un cas particulier.</p>
+    
+
+<p>Les groupes passent à tour de rôle : un élève fait l’action, un autre lit le résultat attendu, un troisième note le résultat observé. Les résultats de toute la classe sont mis en commun.</p>
+    
+
+<p>Rappel du réflexe n° 8 : un test à la fois. Si un résultat est différent de l’attendu, on le note sans rien modifier.</p>
+    
+
+<ol><li>Un élève fait l’action, un autre lit l’attendu, un troisième note l’observé.</li><li>Fais un seul test à la fois.</li><li>Note OK ou décris la différence.</li></ol>
+    
+
+<p>Pourquoi trois rôles ? Chacun se concentre sur une tâche : on ne rate rien.</p>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-tableau"><span>Écris le résultat observé pour chaque test (OK si conforme, sinon décris ce qui s’est passé).</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Test</th><th scope="col">Résultat observé</th></tr></thead><tbody><tr><td>Attente</td><td></td></tr><tr><td>En bas + Étage</td><td></td></tr><tr><td>En haut + Étage</td><td></td></tr><tr><td>En haut + RDC</td><td></td></tr></tbody></table></div></li><li><span>Pendant le test « En haut + Étage », la cabine ne bouge pas. Est-ce une panne ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-tableau"><span>Pour t’entraîner — Ces observations sont-elles une panne ? Réponds par « Panne » ou « Comportement attendu » et justifie.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th><th scope="col">Pourquoi ?</th></tr></thead><tbody><tr><td>La cabine monte et ne s’arrête pas en haut</td><td></td><td></td></tr><tr><td>Cabine en bas + Étage : rien ne bouge</td><td></td><td></td></tr><tr><td>Cabine en haut + Étage : rien ne bouge</td><td></td><td></td></tr><tr><td>Cabine en bas + RDC : rien ne bouge</td><td></td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 3 — La maquette et son jumeau numérique</h3>
+            
+<p>Pourquoi on change d’exercice ? La maquette fonctionne comme prévu. Le professeur montre maintenant sa copie virtuelle.</p>
+    
+
+<p>Ta mission : Tu vas découvrir le jumeau numérique du monte-charge, lors d’une démonstration avec OpenSpace3D. On attend un point commun, une différence et un intérêt pour un vrai ascenseur.</p>
+    
+
+<p>Démonstration : le professeur relie la maquette à l’ordinateur et lance le jumeau numérique (logiciel OpenSpace3D). Quand la vraie cabine monte, la cabine virtuelle monte aussi à l’écran, dans un bâtiment en 3D.</p>
+    
+
+<p>Le jumeau utilise un autre programme sur la carte, prévu pour communiquer avec l’ordinateur. Les ingénieurs utilisent des jumeaux numériques pour tester et surveiller de vrais équipements à distance.</p>
+    
+
+<ol><li>Observe la vraie cabine et la cabine virtuelle en même temps.</li><li>Note ce qui est pareil et ce qui est différent.</li><li>Imagine l’intérêt pour un immeuble.</li></ol>
+    
+
+<p>Pourquoi un jumeau numérique ? Il permet de surveiller et de tester un objet à distance, sans risque.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Décris un point commun et une différence entre la maquette et son jumeau numérique, d’après la démonstration.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Donne un intérêt d’un jumeau numérique pour un vrai ascenseur d’immeuble.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-tableau"><span>Pour t’entraîner — Ces affirmations sur le jumeau numérique sont-elles vraies ? Réponds par « Vrai » ou « Faux » et justifie.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th><th scope="col">Pourquoi ?</th></tr></thead><tbody><tr><td>La cabine virtuelle bouge en même temps que la vraie</td><td></td><td></td></tr><tr><td>Il permet de surveiller un ascenseur à distance</td><td></td><td></td></tr><tr><td>On peut y mettre une vraie charge</td><td></td><td></td></tr><tr><td>C’est une copie virtuelle de l’objet réel</td><td></td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Défi (facultatif) — Défi</h3>
+            
+<p>Un test oublié : on appuie sur les deux boutons en même temps.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>D’après le programme, que va-t-il se passer si la cabine est en bas et qu’on appuie sur Étage et RDC en même temps ? Explique.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Conclusion de ton travail</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu as préparé, réalisé et comparé des tests. Il reste à répondre au problème de départ.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Réponds au problème du jour : comment vérifier, test après test, que le monte-charge se comporte comme prévu ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>À retenir</h3>
+            
+<ul><li>Tester : pour chaque action, comparer le résultat observé au résultat attendu.</li><li>Un jumeau numérique est une copie virtuelle qui reproduit le comportement de l’objet réel.</li></ul>
+    
+
+
+            
+        </section>
+        
+    </article>
+</section>
 
     <fieldset id="course-answers" class="course-answer-fields" disabled>
         <legend>Réponses aux activités</legend>
@@ -688,7 +815,7 @@
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-steps.js?v=20261029-steps-1"></script>
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-progress.js"></script>
-
+<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-paper-version.js?v=20261022-paper-tab-1"></script>
 
 
 <script type="module" src="/tifsec-test-eleves/assets/js/eleve/student-theme.js"></script>

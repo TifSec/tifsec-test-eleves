@@ -47,7 +47,7 @@
     
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-activites.css?v=20261125-calcul">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-layout.css?v=20261029-mission-1">
-    
+    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-paper-version.css?v=20261204-tableau">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-sauvegarde.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/collaboration.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/student-evaluation.css">
@@ -101,7 +101,7 @@
     <div class="course-save-panel course-toolbar">
         <p id="course-identity" hidden></p>
         <p id="course-save-status" role="status" aria-live="polite">Préparation de la séance…</p>
-        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
+        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-paper-toggle">Version papier</button><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
     </div>
     <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="true">
         <div class="course-group-heading"><h2 id="course-group-heading" tabindex="-1">Travailler ensemble</h2><button type="button" id="course-group-close">Revenir au cours</button></div>
@@ -202,6 +202,124 @@
     <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">J’ai compris l’objectif : commencer la première mission <span aria-hidden="true">→</span></a></nav>
 </header>
 
+<section id="course-paper-version" class="course-paper-version" hidden aria-labelledby="course-paper-title">
+    <article class="course-paper-sheet">
+        <header><p class="course-paper-class">Technologie — 3e</p><p class="course-paper-kicker">Cours et exercices — version papier</p><h2 id="course-paper-title"><span class="course-paper-number">Séance 37</span> — La cuve prévient l’afficheur</h2><p>Tu réponds directement sur cette feuille. Les questions « Pour t’entraîner » sont à faire si tu as fini.</p></header>
+        
+        <section class="course-paper-section">
+            <h3>Pourquoi cette séance ?</h3>
+            
+<p>Problématique : Comment deux objets communicants échangent-ils plusieurs alertes différentes ?</p>
+    
+
+<p>En 4e, tu as programmé la liaison radio du tracker. En séance 36, tu as programmé ta fonction.</p>
+    
+
+<p>Aujourd’hui, la cuve prévient l’afficheur, avec plusieurs alertes.</p>
+    
+
+
+            
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 1 — Ce que je sais déjà (4e)</h3>
+            
+<p>Ta mission : Tu vas retrouver de mémoire les blocs de la liaison radio programmée en 4e avec le tracker, puis les vérifier avec le rappel. On attend le bloc radio qui correspond à chaque rôle.</p>
+    
+
+<p>Rappel de 4e : les deux cartes utilisent le même groupe radio ; l’émetteur envoie une donnée ; le récepteur réagit dans le bloc « quand une donnée est reçue ».</p>
+    
+
+<blockquote>Réflexe brevet n° 13 : je cherche le bloc ou la ligne qui manque.</blockquote>
+    
+
+<ol><li>Sans regarder ton projet de 4e, écris les trois blocs indispensables d’une liaison radio.</li><li>Vérifie ensuite avec le rappel ci-dessous.</li><li>Corrige ce qui manquait.</li></ol>
+    
+
+<p>Pourquoi commencer de mémoire ? Retrouver seul ce qu’on a appris l’an dernier le fixe bien mieux que le relire.</p>
+    
+
+<p>Ressource : MakeCode micro:bit (simulateur gratuit) (https://makecode.microbit.org/)</p>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-tableau"><span>Écris le bloc radio qui correspond à chaque rôle (vu en 4e avec le tracker).</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Rôle</th><th scope="col">Bloc radio</th></tr></thead><tbody><tr><td>Les deux cartes s’écoutent</td><td></td></tr><tr><td>La carte de la cuve parle</td><td></td></tr><tr><td>La carte afficheur réagit</td><td></td></tr></tbody></table></div></li><li class="course-paper-tableau"><span>Pour t’entraîner — Quel bloc radio pour chaque rôle ?</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th></tr></thead><tbody><tr><td>Émettre une alerte</td><td></td></tr><tr><td>Choisir le canal commun</td><td></td></tr><tr><td>Réagir à l’alerte sur l’afficheur</td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 2 — Plusieurs alertes, un vocabulaire commun</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu sais relier deux cartes. Fais-leur maintenant échanger plusieurs alertes.</p>
+    
+
+<p>Ta mission : Tu vas faire envoyer par la cuve trois alertes différentes et programmer l’afficheur pour qu’il réagisse à chacune, dans le simulateur. On attend le tableau des messages et une explication sur l’importance du vocabulaire commun.</p>
+    
+
+<ol><li>Dans declencherAlerte, envoie « PLEINE », « VIDE » ou « TROUBLE » selon la situation de la cuve.</li><li>Sur l’afficheur, dans « quand une chaîne est reçue », ajoute un SI … SINON SI … pour chaque message : texte affiché et son différent.</li><li>Teste dans le simulateur : change le niveau et la turbidité simulés, vérifie la réaction de l’afficheur.</li></ol>
+    
+
+<p>Pourquoi un vocabulaire commun ? Si la cuve envoie « Pleine » et que l’afficheur attend « PLEINE », rien ne se passe : les deux objets doivent parler exactement la même langue.</p>
+    
+
+<p>Ressource : MakeCode micro:bit (simulateur gratuit) (https://makecode.microbit.org/)</p>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-tableau"><span>Complète le tableau des messages échangés entre la cuve et l’afficheur.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Situation de la cuve</th><th scope="col">Message envoyé</th><th scope="col">Réaction de l’afficheur</th></tr></thead><tbody><tr><td>Niveau &gt; 95 %</td><td></td><td></td></tr><tr><td>Niveau &lt; 10 %</td><td></td><td></td></tr></tbody></table></div></li><li><span>Explique pourquoi l’afficheur ne réagit pas si la cuve envoie « Pleine » au lieu de « PLEINE ».</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-tableau"><span>Pour t’entraîner — L’afficheur teste : SI chaîne reçue = « PLEINE »… Réagit-il à ces messages ? Réponds par « Il réagit » ou « Il ne réagit pas » et justifie.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th><th scope="col">Pourquoi ?</th></tr></thead><tbody><tr><td>PLEINE  (avec un espace à la fin)</td><td></td><td></td></tr><tr><td>pleine</td><td></td><td></td></tr><tr><td>PLEINE</td><td></td><td></td></tr><tr><td>Pleine</td><td></td><td></td></tr></tbody></table></div></li><li class="course-paper-tableau"><span>Quel message la cuve envoie-t-elle ?</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th></tr></thead><tbody><tr><td>Niveau 4 %</td><td></td></tr><tr><td>Niveau 50 %, eau très trouble</td><td></td></tr><tr><td>Niveau 96 %, eau claire</td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 3 — Test réel (poste maquette)</h3>
+            
+<p>Pourquoi on change d’exercice ? La simulation marche. Testons en vrai.</p>
+    
+
+<p>Ta mission : Tu vas tester les alertes radio sur de vraies cartes micro:bit, au poste maquette. On attend le résultat du test pour chaque alerte et la distance maximale de réception.</p>
+    
+
+<ol><li>Le professeur téléverse l’émetteur sur la carte libre et le récepteur sur la carte du tracker (son programme est sauvegardé).</li><li>Envoyez chaque alerte, puis éloignez progressivement les deux cartes.</li><li>Notez la plus grande distance où l’alerte est reçue.</li></ol>
+    
+
+<p>Pourquoi un test réel ? Le simulateur ne connaît ni les murs ni la distance : seul l’essai réel le prouve.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Le test réel des trois alertes a-t-il fonctionné ? Jusqu’à quelle distance ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Après le test, que faut-il faire sur la carte du tracker ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Pour t’entraîner — Le test réel échoue à 20 m alors que le simulateur fonctionnait. Pourquoi ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Défi (facultatif) — Pour aller plus loin</h3>
+            
+<p>Il pourrait y avoir plusieurs cuves dans le collège.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Comment l’afficheur saurait-il quelle cuve alerte ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Conclusion de ton travail</h3>
+            
+<p>Pourquoi on change d’exercice ? Il reste à répondre au problème de départ.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Réponds au problème du jour : comment deux objets communicants échangent-ils plusieurs alertes différentes ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>À retenir</h3>
+            
+<ul><li>Deux objets communicants : même groupe radio et messages définis à l’avance, identiques des deux côtés (protocole).</li><li>On teste en simulation, puis en réel.</li></ul>
+    
+
+
+            
+        </section>
+        
+    </article>
+</section>
 
     <fieldset id="course-answers" class="course-answer-fields" disabled>
         <legend>Réponses aux activités</legend>
@@ -641,7 +759,7 @@
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-steps.js?v=20261029-steps-1"></script>
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-progress.js"></script>
-
+<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-paper-version.js?v=20261022-paper-tab-1"></script>
 
 
 <script type="module" src="/tifsec-test-eleves/assets/js/eleve/student-theme.js"></script>

@@ -47,7 +47,7 @@
     
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-activites.css?v=20261125-calcul">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-layout.css?v=20261029-mission-1">
-    
+    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-paper-version.css?v=20261204-tableau">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-sauvegarde.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/collaboration.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/student-evaluation.css">
@@ -101,7 +101,7 @@
     <div class="course-save-panel course-toolbar">
         <p id="course-identity" hidden></p>
         <p id="course-save-status" role="status" aria-live="polite">Préparation de la séance…</p>
-        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
+        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-paper-toggle">Version papier</button><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
     </div>
     <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="true">
         <div class="course-group-heading"><h2 id="course-group-heading" tabindex="-1">Travailler ensemble</h2><button type="button" id="course-group-close">Revenir au cours</button></div>
@@ -200,6 +200,139 @@
     <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">J’ai compris l’objectif : commencer la première mission <span aria-hidden="true">→</span></a></nav>
 </header>
 
+<section id="course-paper-version" class="course-paper-version" hidden aria-labelledby="course-paper-title">
+    <article class="course-paper-sheet">
+        <header><p class="course-paper-class">Technologie — 5e</p><p class="course-paper-kicker">Cours et exercices — version papier</p><h2 id="course-paper-title"><span class="course-paper-number">Séance 8</span> — Monter une lampe de poche… dans un simulateur</h2><p>Tu réponds directement sur cette feuille.</p></header>
+        
+        <section class="course-paper-section">
+            <h3>Pourquoi cette séance ?</h3>
+            
+<p>Problématique : Quels constituants faut-il assembler, et dans quel ordre, pour qu’une lampe de poche s’allume ?</p>
+    
+
+<p>En séance 4, tu as étudié ce qui agit autour de la lampe de poche. En séance 7, tu as présenté un objet du quotidien.</p>
+    
+
+<p>Aujourd’hui, tu passes de l’autre côté : tu assembles toi-même les constituants d’une lampe de poche, dans un simulateur. Rien ne peut casser : tu peux essayer, te tromper et recommencer.</p>
+    
+
+
+            
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 1 — Les constituants d’une lampe de poche</h3>
+            
+<p>Ta mission : Tu vas découvrir le rôle de chaque constituant d’une lampe de poche (document 1), avant de l’assembler dans le simulateur PhET. On attend le rôle de la pile, de l’interrupteur et de la lampe.</p>
+    
+
+<div class="cours-table-wrapper"><table class="cours-table"><caption>Document 1 — Ce que l’on va assembler</caption><thead><tr><th scope="col">Constituant</th><th scope="col">Rôle</th><th scope="col">Dans le simulateur</th></tr></thead><tbody><tr><td>Pile</td><td>Fournit l’énergie électrique.</td><td>Pile (batterie)</td></tr><tr><td>Interrupteur</td><td>Ouvre ou ferme le circuit.</td><td>Interrupteur</td></tr><tr><td>Lampe</td><td>Transforme l’énergie électrique en lumière.</td><td>Ampoule</td></tr><tr><td>Fils</td><td>Relient les constituants en boucle.</td><td>Fil</td></tr></tbody></table></div>
+    
+
+<p>Exemple expliqué : dans une vraie lampe de poche, les fils sont souvent remplacés par des lamelles de métal. Leur rôle est le même : faire une boucle de la pile à la lampe, puis de la lampe à la pile.</p>
+    
+
+<ol><li>Lis le document 1 ligne par ligne.</li><li>Pour chaque constituant, repère la colonne « Rôle ».</li><li>Écris le rôle avec tes mots.</li></ol>
+    
+
+<p>Pourquoi connaître les rôles avant d’assembler ? On sait alors ce que chaque pièce doit faire dans le circuit, et on comprend pourquoi il ne marche pas.</p>
+    
+
+<p>Ressource : PhET (université du Colorado) — Kit de construction de circuits CC : laboratoire virtuel (https://phet.colorado.edu/fr/simulations/circuit-construction-kit-dc-virtual-lab)</p>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-tableau"><span>D’après le document 1, écris le rôle de chaque constituant.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Constituant</th><th scope="col">Rôle</th></tr></thead><tbody><tr><td>Pile</td><td></td></tr><tr><td>Interrupteur</td><td></td></tr><tr><td>Lampe</td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 2 — Assembler le circuit</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu connais les constituants. Assemble maintenant ton prototype virtuel.</p>
+    
+
+<p>Ta mission : Tu vas assembler une lampe de poche virtuelle dans le simulateur PhET, en suivant les étapes. On attend un circuit qui fonctionne et la description de ton montage.</p>
+    
+
+<ol><li>Ouvre le simulateur (lien ci-dessous) et choisis l’écran « Laboratoire ».</li><li>Fais glisser sur le plan de travail : une pile, un interrupteur, une ampoule et des fils.</li><li>Relie-les pour former une seule boucle : pile → interrupteur → ampoule → retour à la pile.</li><li>Clique sur l’interrupteur pour le fermer : l’ampoule doit s’allumer et des points bougent dans les fils.</li></ol>
+    
+
+<p>Si rien ne s’allume, vérifie chaque connexion : les extrémités des fils doivent être bien collées (un petit cercle apparaît).</p>
+    
+
+<p>Pourquoi une boucle ? L’électricité doit pouvoir partir de la pile et y revenir : un seul fil manquant, et rien ne s’allume.</p>
+    
+
+<p>Ressource : PhET (université du Colorado) — Kit de construction de circuits CC : laboratoire virtuel (https://phet.colorado.edu/fr/simulations/circuit-construction-kit-dc-virtual-lab)</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>L’ampoule est allumée. Que se passe-t-il si tu ouvres l’interrupteur ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Décris dans l’ordre comment tu as relié les constituants pour que l’ampoule s’allume.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 3 — Tester et dépanner</h3>
+            
+<p>Pourquoi on change d’exercice ? Ton prototype fonctionne. Un vrai concepteur vérifie aussi ce qui se passe quand quelque chose ne va pas.</p>
+    
+
+<p>Ta mission : Tu vas tester ton circuit virtuel avec les trois essais du document 2, puis aider un camarade à trouver une panne. On attend le résultat de chaque essai et deux causes de panne possibles.</p>
+    
+
+<p>Un prototype se teste. Fais les essais du tableau un par un, en remettant le circuit en état entre deux essais (réflexe : une seule modification à la fois).</p>
+    
+
+<div class="cours-table-wrapper"><table class="cours-table"><caption>Document 2 — Essais à faire</caption><thead><tr><th scope="col">Essai</th><th scope="col">Ce que je change</th></tr></thead><tbody><tr><td>1</td><td>J’ouvre l’interrupteur.</td></tr><tr><td>2</td><td>Je retire un fil entre l’ampoule et la pile.</td></tr><tr><td>3</td><td>Je remplace la pile par une deuxième ampoule (plus de pile).</td></tr></tbody></table></div>
+    
+
+<ol><li>Fais l’essai 1, observe, puis remets le circuit comme avant.</li><li>Fais l’essai 2, puis l’essai 3, de la même façon.</li><li>Utilise tes observations pour proposer des causes de panne.</li></ol>
+    
+
+<p>Pourquoi un seul changement à la fois ? Si on change deux choses, on ne sait pas laquelle a éteint la lampe.</p>
+    
+
+<p>Ressource : PhET (université du Colorado) — Kit de construction de circuits CC : laboratoire virtuel (https://phet.colorado.edu/fr/simulations/circuit-construction-kit-dc-virtual-lab)</p>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-tableau"><span>Pour chaque essai, écris si l’ampoule s’allume (oui ou non).</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Essai</th><th scope="col">L’ampoule s’allume ?</th></tr></thead><tbody><tr><td>1</td><td></td></tr><tr><td>2</td><td></td></tr><tr><td>3</td><td></td></tr></tbody></table></div></li><li><span>Un camarade dit : « Ma lampe de poche ne marche plus. » Propose deux causes possibles, d’après tes essais.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Défi (facultatif) — Défi</h3>
+            
+<p>Dans le simulateur, ajoute une deuxième ampoule.</p>
+    
+
+<p>Ressource : PhET (université du Colorado) — Kit de construction de circuits CC : laboratoire virtuel (https://phet.colorado.edu/fr/simulations/circuit-construction-kit-dc-virtual-lab)</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Trouve un montage où les deux ampoules s’allument. Décris-le. Que se passe-t-il si tu dévisses (retires) l’une des deux ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Conclusion de ton travail</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu as assemblé, testé et dépanné une lampe de poche virtuelle. Il reste à répondre au problème de départ.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Réponds au problème du jour : quels constituants faut-il assembler, et comment, pour qu’une lampe de poche s’allume ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>À retenir</h3>
+            
+<ul><li>Une lampe de poche : pile + interrupteur + lampe + fils, reliés en une boucle fermée (le circuit).</li><li>Circuit ouvert = la lampe s’éteint. On teste en ne changeant qu’une seule chose à la fois.</li></ul>
+    
+
+
+            
+        </section>
+        
+    </article>
+</section>
 
     <fieldset id="course-answers" class="course-answer-fields" disabled>
         <legend>Réponses aux activités</legend>
@@ -664,7 +797,7 @@
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-steps.js?v=20261029-steps-1"></script>
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-progress.js"></script>
-
+<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-paper-version.js?v=20261022-paper-tab-1"></script>
 
 
 <script type="module" src="/tifsec-test-eleves/assets/js/eleve/student-theme.js"></script>

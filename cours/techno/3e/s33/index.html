@@ -47,7 +47,7 @@
     
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-activites.css?v=20261125-calcul">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-layout.css?v=20261029-mission-1">
-    
+    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-paper-version.css?v=20261204-tableau">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-sauvegarde.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/collaboration.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/student-evaluation.css">
@@ -101,7 +101,7 @@
     <div class="course-save-panel course-toolbar">
         <p id="course-identity" hidden></p>
         <p id="course-save-status" role="status" aria-live="polite">Préparation de la séance…</p>
-        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
+        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-paper-toggle">Version papier</button><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
     </div>
     <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="true">
         <div class="course-group-heading"><h2 id="course-group-heading" tabindex="-1">Travailler ensemble</h2><button type="button" id="course-group-close">Revenir au cours</button></div>
@@ -198,6 +198,115 @@
     <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">J’ai compris l’objectif : commencer la première mission <span aria-hidden="true">→</span></a></nav>
 </header>
 
+<section id="course-paper-version" class="course-paper-version" hidden aria-labelledby="course-paper-title">
+    <article class="course-paper-sheet">
+        <header><p class="course-paper-class">Technologie — 3e</p><p class="course-paper-kicker">Cours et exercices — version papier</p><h2 id="course-paper-title"><span class="course-paper-number">Séance 33</span> — Brevet blanc n° 2 : correction et reprise</h2><p>Tu réponds directement sur cette feuille. Les questions « Pour t’entraîner » sont à faire si tu as fini.</p></header>
+        
+        <section class="course-paper-section">
+            <h3>Pourquoi cette séance ?</h3>
+            
+<p>Problématique : Comment progresser à partir de mes erreurs du brevet blanc n° 2 ?</p>
+    
+
+<p>En séance 32, tu as passé le brevet blanc n° 2.</p>
+    
+
+<p>Aujourd’hui, correction et remédiation.</p>
+    
+
+
+            
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 1 — Analyser</h3>
+            
+<p>Ta mission : Tu vas analyser ta copie corrigée du brevet blanc n° 2 et la comparer à celle du n° 1. On attend ton erreur principale, le réflexe qui la corrige et la comparaison.</p>
+    
+
+<ol><li>Reprends ta copie corrigée du brevet blanc n° 2.</li><li>Repère la question où tu as perdu le plus de points.</li><li>Compare avec ton erreur principale du brevet blanc n° 1 (séance 15) : est-ce la même ?</li></ol>
+    
+
+<p>Pourquoi comparer avec le n° 1 ? Si c’est la même erreur, le réflexe n’est pas encore acquis : c’est lui qu’il faut travailler en priorité.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Quelle a été ton erreur principale au brevet blanc n° 2, et quel réflexe la corrige ? Est-ce la même qu’au brevet blanc n° 1 ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 2 — Reprise : algorithme</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu connais ton erreur. Entraîne-toi sur un exercice proche.</p>
+    
+
+<p>Ta mission : Tu vas refaire un exercice proche du brevet blanc sur un cas nouveau : la fontaine à eau de pluie de la cour (ci-dessous). On attend son algorithme complet.</p>
+    
+
+<blockquote>Une fontaine à eau de pluie dans la cour : un capteur de niveau mesure la cuve de 200 L ; si le niveau est inférieur à 20 L, la fontaine affiche « vide » et la pompe s’arrête.</blockquote>
+    
+
+<ol><li>Lis la situation de la fontaine.</li><li>Écris l’algorithme avec TOUJOURS, SI … ALORS … SINON (R12).</li><li>Vérifie : toutes les actions de la situation sont-elles dans ton algorithme ?</li></ol>
+    
+
+<p>Pourquoi vérifier les actions ? L’oubli d’une action (ici, arrêter la pompe) est l’erreur la plus fréquente dans les algorithmes.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Écris l’algorithme de la fontaine à eau de pluie de la cour.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-tableau"><span>Pour t’entraîner — Avec l’algorithme de la fontaine, que se passe-t-il ? Réponds par « « vide » et pompe arrêtée » ou « Pompe autorisée » et justifie.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th><th scope="col">Pourquoi ?</th></tr></thead><tbody><tr><td>120 L</td><td></td><td></td></tr><tr><td>0 L</td><td></td><td></td></tr><tr><td>15 L</td><td></td><td></td></tr><tr><td>20 L</td><td></td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 3 — Reprise : calcul et justification</h3>
+            
+<p>Pourquoi on change d’exercice ? L’algorithme est écrit. Continue avec le calcul et la justification.</p>
+    
+
+<p>Ta mission : Tu vas calculer un seuil en pourcentage et justifier un choix de conception de la fontaine. On attend un pourcentage et une justification avec « car ».</p>
+    
+
+<ol><li>Calcule la part de la cuve que représentent 20 L (un pourcentage).</li><li>Explique le rôle de l’arrêt de la pompe avec « car » (R4).</li><li>Relis tes unités.</li></ol>
+    
+
+<p>Pourquoi un pourcentage ? Au brevet, les seuils sont souvent donnés en % : il faut savoir passer des litres aux pourcentages.</p>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-calcul"><span>Quel pourcentage de la cuve de la fontaine représentent 20 L ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> %</span></li><li><span>Pourquoi la fontaine arrête-t-elle la pompe quand la cuve est presque vide ? Justifie avec « car » (R4).</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-calcul"><span>Pour t’entraîner — Quel pourcentage de la cuve de 200 L représentent 50 L ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> %</span></li><li class="course-paper-calcul"><span>On veut un seuil de 15 % pour la cuve de 200 L. Combien de litres ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> L</span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Défi (facultatif) — Pour aller plus loin</h3>
+            
+<p>Le niveau de la fontaine est mesuré par ultrasons.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Donne la formule hauteur → volume si le fond mesure 4 dm².</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Conclusion de ton travail</h3>
+            
+<p>Pourquoi on change d’exercice ? Fais le point.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Quel réflexe vas-tu travailler pour le brevet blanc n° 3 ? Comment, concrètement ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>À retenir</h3>
+            
+<ul><li>Une erreur = un réflexe à retravailler.</li></ul>
+    
+
+
+            
+        </section>
+        
+    </article>
+</section>
 
     <fieldset id="course-answers" class="course-answer-fields" disabled>
         <legend>Réponses aux activités</legend>
@@ -486,7 +595,7 @@
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-steps.js?v=20261029-steps-1"></script>
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-progress.js"></script>
-
+<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-paper-version.js?v=20261022-paper-tab-1"></script>
 
 
 <script type="module" src="/tifsec-test-eleves/assets/js/eleve/student-theme.js"></script>

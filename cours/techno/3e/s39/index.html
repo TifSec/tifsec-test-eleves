@@ -47,7 +47,7 @@
     
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-activites.css?v=20261125-calcul">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-layout.css?v=20261029-mission-1">
-    
+    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-paper-version.css?v=20261204-tableau">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-sauvegarde.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/collaboration.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/student-evaluation.css">
@@ -101,7 +101,7 @@
     <div class="course-save-panel course-toolbar">
         <p id="course-identity" hidden></p>
         <p id="course-save-status" role="status" aria-live="polite">Préparation de la séance…</p>
-        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
+        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-paper-toggle">Version papier</button><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
     </div>
     <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="true">
         <div class="course-group-heading"><h2 id="course-group-heading" tabindex="-1">Travailler ensemble</h2><button type="button" id="course-group-close">Revenir au cours</button></div>
@@ -200,6 +200,121 @@
     <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">J’ai compris l’objectif : commencer la première mission <span aria-hidden="true">→</span></a></nav>
 </header>
 
+<section id="course-paper-version" class="course-paper-version" hidden aria-labelledby="course-paper-title">
+    <article class="course-paper-sheet">
+        <header><p class="course-paper-class">Technologie — 3e</p><p class="course-paper-kicker">Cours et exercices — version papier</p><h2 id="course-paper-title"><span class="course-paper-number">Séance 39</span> — Une pièce cassée : la refaire sur mesure</h2><p>Tu réponds directement sur cette feuille. Les questions « Pour t’entraîner » sont à faire si tu as fini.</p></header>
+        
+        <section class="course-paper-section">
+            <h3>Pourquoi cette séance ?</h3>
+            
+<p>Problématique : Comment remplacer une pièce cassée en la redessinant sur mesure ?</p>
+    
+
+<p>En 5e et en 4e, tu as dépanné le monte-charge. En 4e, tu as dessiné en CAO.</p>
+    
+
+<p>Aujourd’hui : le support du capteur est cassé (photo), il faut le refaire.</p>
+    
+
+
+            
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 1 — Hypothèses</h3>
+            
+<p>Ta mission : Tu vas diagnostiquer une panne simulée du monte-charge : son capteur à ultrasons pend et l’écran affiche n’importe quoi. On attend deux hypothèses, chacune avec sa vérification.</p>
+    
+
+<p>Symptôme (situation simulée) : l’écran du monte-charge affiche des positions incohérentes ; la photo montre le capteur à ultrasons qui pend, son support est fendu.</p>
+    
+
+<ol><li>Lis le symptôme et regarde la photo projetée.</li><li>Liste les causes possibles des positions incohérentes.</li><li>Pour chacune, écris comment la vérifier sans rien démonter.</li></ol>
+    
+
+<p>Pourquoi plusieurs hypothèses ? La pièce cassée est évidente, mais un fil peut aussi s’être débranché dans la chute : il faut tout vérifier.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Le monte-charge affiche des positions incohérentes et son capteur pend. Formule deux hypothèses de panne et la vérification de chacune.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-tableau"><span>Pour t’entraîner — Pour chaque hypothèse, quelle vérification sans démonter ?</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th></tr></thead><tbody><tr><td>Le fil du capteur s’est débranché</td><td></td></tr><tr><td>Le support cassé oriente mal le capteur</td><td></td></tr><tr><td>Le capteur est défectueux</td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 2 — Redessiner</h3>
+            
+<p>Pourquoi on change d’exercice ? Le support est en cause. Redessine-le.</p>
+    
+
+<p>Ta mission : Tu vas redessiner dans Tinkercad le support cassé du capteur, à partir des mesures relevées sur la pièce (ci-dessous). On attend une pièce aux bonnes cotes, avec du jeu.</p>
+    
+
+<p>Mesures relevées sur la pièce cassée : plaque 50 × 25 × 3 mm ; deux trous de 16 mm à 26 mm d’entraxe ; deux trous de fixation de 3 mm aux coins.</p>
+    
+
+<ol><li>Lis les mesures relevées sur la pièce cassée.</li><li>Dans Tinkercad, crée la plaque et ses perçages.</li><li>Prévois du jeu pour les trous du capteur (+1 mm).</li><li>Ajoute les trous de fixation.</li></ol>
+    
+
+<p>Pourquoi du jeu ? L’impression 3D n’est pas parfaitement précise : sans jeu, le capteur n’entrera pas.</p>
+    
+
+<p>Ressource : Tinkercad — conception 3D (connexion avec le code de classe du professeur) (https://www.tinkercad.com/)</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Décris le support de capteur que tu as modélisé dans Tinkercad : cotes, trous, jeu prévu, fixations.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-calcul"><span>Pour t’entraîner — Le capteur a des « yeux » de 16 mm. Quel diamètre donner aux trous avec 1 mm de jeu ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> mm</span></li><li class="course-paper-calcul"><span>Les centres des deux trous du capteur sont à 26 mm et chaque trou fait 17 mm de diamètre. Quelle épaisseur de matière reste-t-il entre les deux trous ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> mm</span></li><li class="course-paper-calcul"><span>La plaque mesure 50 mm de long. Les deux trous du capteur sont centrés sur la plaque. À combien de mm du bord gauche se trouve le centre du premier trou ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> mm</span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 3 — Améliorer la pièce</h3>
+            
+<p>Pourquoi on change d’exercice ? La pièce est redessinée. Peut-on faire mieux ?</p>
+    
+
+<p>Ta mission : Tu vas améliorer le support redessiné pour qu’il ne casse plus. On attend une modification justifiée.</p>
+    
+
+<ol><li>Regarde où le support s’est fendu (photo).</li><li>Cherche pourquoi il a cassé à cet endroit.</li><li>Propose une modification qui le renforce.</li></ol>
+    
+
+<p>Pourquoi améliorer ? Refaire la même pièce, c’est risquer la même panne : un bon réparateur supprime la cause.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Quelle modification apportes-tu au support du capteur pour qu’il ne casse plus ? Justifie.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-tableau"><span>Pour t’entraîner — Ces modifications renforcent-elles le support ? Réponds par « Renforce » ou « Ne renforce pas » et justifie.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th><th scope="col">Pourquoi ?</th></tr></thead><tbody><tr><td>Orienter l’impression pour que l’effort ne sépare pas les couches</td><td></td><td></td></tr><tr><td>Agrandir les trous à 20 mm</td><td></td><td></td></tr><tr><td>Passer de 3 à 5 mm d’épaisseur</td><td></td><td></td></tr><tr><td>Ajouter un renfort en équerre</td><td></td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Défi (facultatif) — Pour aller plus loin</h3>
+            
+<p>L’impression 3D de la pièce prend environ 30 minutes.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Comment vérifier la pièce avant de l’imprimer pour de bon ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Conclusion de ton travail</h3>
+            
+<p>Pourquoi on change d’exercice ? Il reste à répondre au problème de départ.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Réponds au problème du jour : comment remplacer une pièce cassée en la redessinant sur mesure ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>À retenir</h3>
+            
+<ul><li>Dépanner : hypothèses → vérifications → réparation.</li><li>Pièce introuvable : mesurer, redessiner, fabriquer.</li></ul>
+    
+
+
+            
+        </section>
+        
+    </article>
+</section>
 
     <fieldset id="course-answers" class="course-answer-fields" disabled>
         <legend>Réponses aux activités</legend>
@@ -475,7 +590,7 @@
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-steps.js?v=20261029-steps-1"></script>
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-progress.js"></script>
-
+<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-paper-version.js?v=20261022-paper-tab-1"></script>
 
 
 <script type="module" src="/tifsec-test-eleves/assets/js/eleve/student-theme.js"></script>

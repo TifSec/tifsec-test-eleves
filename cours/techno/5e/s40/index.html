@@ -47,7 +47,7 @@
     
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-activites.css?v=20261125-calcul">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-layout.css?v=20261029-mission-1">
-    
+    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-paper-version.css?v=20261204-tableau">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-sauvegarde.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/collaboration.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/student-evaluation.css">
@@ -101,7 +101,7 @@
     <div class="course-save-panel course-toolbar">
         <p id="course-identity" hidden></p>
         <p id="course-save-status" role="status" aria-live="polite">Préparation de la séance…</p>
-        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
+        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-paper-toggle">Version papier</button><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
     </div>
     <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="true">
         <div class="course-group-heading"><h2 id="course-group-heading" tabindex="-1">Travailler ensemble</h2><button type="button" id="course-group-close">Revenir au cours</button></div>
@@ -200,6 +200,118 @@
     <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">J’ai compris l’objectif : commencer la première mission <span aria-hidden="true">→</span></a></nav>
 </header>
 
+<section id="course-paper-version" class="course-paper-version" hidden aria-labelledby="course-paper-title">
+    <article class="course-paper-sheet">
+        <header><p class="course-paper-class">Technologie — 5e</p><p class="course-paper-kicker">Cours et exercices — version papier</p><h2 id="course-paper-title"><span class="course-paper-number">Séance 40</span> — Quelle pièce est abîmée ?</h2><p>Tu réponds directement sur cette feuille. Les questions « Pour t’entraîner » sont à faire si tu as fini.</p></header>
+        
+        <section class="course-paper-section">
+            <h3>Pourquoi cette séance ?</h3>
+            
+<p>Problématique : Comment repérer, en observant, la pièce qui empêche une maquette de bien fonctionner ?</p>
+    
+
+<p>En séance 39, tu as vu pourquoi les objets tombent en panne.</p>
+    
+
+<p>Aujourd’hui, tu deviens dépanneur. Le professeur projette des photos de nos maquettes avec des pièces abîmées ; ton travail est de trouver la pièce en cause.</p>
+    
+
+
+            
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 1 — Du symptôme à la pièce</h3>
+            
+<p>Ta mission : Tu vas apprendre une méthode pour trouver la pièce abîmée à partir d’un symptôme, avec l’exemple de l’éolienne. On attend l’étape qui suit la description du symptôme.</p>
+    
+
+<p>Exemple expliqué : symptôme « l’éolienne vibre et fait du bruit en tournant ». Les pièces qui tournent sont les pales et l’axe. En observant, on voit qu’une pale est fendue : elle est plus légère d’un côté, le rotor est déséquilibré. La pièce en cause est la pale fendue.</p>
+    
+
+<ol><li>J’observe et je décris le symptôme.</li><li>Je liste les pièces qui participent à la fonction qui ne marche pas.</li><li>J’observe ces pièces une par une.</li><li>Je repère celle qui est abîmée et j’explique le lien avec le symptôme.</li></ol>
+    
+
+
+            <ol class="course-paper-questions"><li><span>D’après la méthode, que fait-on juste après avoir décrit le symptôme ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Pour t’entraîner — Remets la méthode dans l’ordre. Numérote les étapes dans le bon ordre : Observer ces pièces une par une ; Lister les pièces qui participent à la fonction ; Décrire le symptôme ; Repérer la pièce abîmée et expliquer le lien.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 2 — Enquête sur les photos</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu connais la méthode. Applique-la aux photos de nos maquettes.</p>
+    
+
+<p>Ta mission : Tu vas enquêter sur des photos de pièces abîmées (document 1) en appliquant la méthode. On attend la pièce en cause sur chaque photo et un lien expliqué.</p>
+    
+
+<div class="cours-table-wrapper"><table class="cours-table"><caption>Document 1 — Les photos projetées (descriptions)</caption><thead><tr><th scope="col">Photo</th><th scope="col">Maquette</th><th scope="col">Symptôme</th><th scope="col">Ce que montre la photo</th></tr></thead><tbody><tr><td>1</td><td>Monte-charge</td><td>La cabine penche et frotte dans ses rails.</td><td>Le câble de levage est détendu d’un côté.</td></tr><tr><td>2</td><td>Tracker</td><td>La tête ne tourne plus du tout, mais la carte est allumée.</td><td>Le fil du servomoteur est débranché du connecteur Grove.</td></tr><tr><td>3</td><td>Éolienne</td><td>Le rotor tourne mais le multimètre affiche 0 V.</td><td>Un des deux fils du moteur de CD est sorti de sa borne.</td></tr><tr><td>4</td><td>Monte-charge</td><td>La cabine monte mais ne s’arrête pas en haut : le moteur force.</td><td>Le contact haut est tordu : la cabine ne l’appuie plus.</td></tr></tbody></table></div>
+    
+
+<p>Rappel de la séance 33 : le contact haut signale que la cabine est arrivée.</p>
+    
+
+<ol><li>Lis la description de chaque photo.</li><li>Applique la méthode : symptôme, pièces concernées, observation.</li><li>Écris la pièce en cause.</li></ol>
+    
+
+<p>Pourquoi une méthode ? Sans méthode, on change des pièces au hasard ; avec elle, on va droit à la bonne.</p>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-tableau"><span>Pour chaque photo, écris la pièce en cause.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Photo</th><th scope="col">Pièce en cause</th></tr></thead><tbody><tr><td>1</td><td></td></tr><tr><td>2</td><td></td></tr><tr><td>3</td><td></td></tr><tr><td>4</td><td></td></tr></tbody></table></div></li><li><span>Photo 4 : explique le lien entre la pièce abîmée et le symptôme.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-tableau"><span>Pour t’entraîner — D’après le document 1, quelle pièce est en cause sur chaque photo ?</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th></tr></thead><tbody><tr><td>Photo 2 : la tête du tracker ne tourne plus</td><td></td></tr><tr><td>Photo 3 : le multimètre affiche 0 V</td><td></td></tr><tr><td>Photo 1 : la cabine penche</td><td></td></tr><tr><td>Photo 4 : la cabine ne s’arrête pas en haut</td><td></td></tr></tbody></table></div></li><li class="course-paper-tableau"><span>Nouveaux symptômes : quelle pièce vérifier en premier ?</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th></tr></thead><tbody><tr><td>L’écran du monte-charge reste noir, voyants éteints</td><td></td></tr><tr><td>L’éolienne vibre en tournant</td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 3 — Pourquoi c’est dangereux ?</h3>
+            
+<p>Pourquoi on change d’exercice ? Trouver la pièce ne suffit pas : certaines pannes sont dangereuses si on continue à utiliser l’objet.</p>
+    
+
+<p>Ta mission : Tu vas réfléchir aux dangers d’une maquette abîmée et aux règles de sécurité. On attend un risque, l’action à faire et la raison de mettre hors tension.</p>
+    
+
+<ol><li>Relis les photos 2 et 4.</li><li>Pour chacune, imagine ce qui pourrait arriver.</li><li>Écris la règle de sécurité qui protège.</li></ol>
+    
+
+<p>Pourquoi hors tension ? On ne touche jamais un fil sous tension : c’est la première règle de sécurité.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Photo 4 : quel risque y a-t-il à laisser fonctionner le monte-charge dans cet état ? Que faut-il faire immédiatement ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Photo 2 : pourquoi faut-il débrancher (ou éteindre) le tracker avant de rebrancher le fil ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Pour t’entraîner — Photo 4 : remets dans l’ordre ce qu’il faut faire. Numérote les étapes dans le bon ordre : Redresser le contact haut ; Refaire un test de montée ; Couper l’alimentation ; Prévenir le professeur.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Défi (facultatif) — Défi</h3>
+            
+<p>Une panne peut avoir plusieurs causes possibles.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Photo 3 : propose une autre cause possible du 0 V, et comment la vérifier.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Conclusion de ton travail</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu as enquêté sur des pannes réelles de nos maquettes. Il reste à répondre au problème de départ.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Réponds au problème du jour : comment repérer, en observant, la pièce qui empêche une maquette de bien fonctionner ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>À retenir</h3>
+            
+<ul><li>Symptôme → pièces concernées → observation → pièce en cause.</li><li>On intervient toujours hors tension et on prévient le professeur en cas de danger.</li></ul>
+    
+
+
+            
+        </section>
+        
+    </article>
+</section>
 
     <fieldset id="course-answers" class="course-answer-fields" disabled>
         <legend>Réponses aux activités</legend>
@@ -584,7 +696,7 @@
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-steps.js?v=20261029-steps-1"></script>
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-progress.js"></script>
-
+<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-paper-version.js?v=20261022-paper-tab-1"></script>
 
 
 <script type="module" src="/tifsec-test-eleves/assets/js/eleve/student-theme.js"></script>

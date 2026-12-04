@@ -47,7 +47,7 @@
     
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-activites.css?v=20261125-calcul">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-layout.css?v=20261029-mission-1">
-    
+    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-paper-version.css?v=20261204-tableau">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-sauvegarde.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/collaboration.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/student-evaluation.css">
@@ -101,7 +101,7 @@
     <div class="course-save-panel course-toolbar">
         <p id="course-identity" hidden></p>
         <p id="course-save-status" role="status" aria-live="polite">Préparation de la séance…</p>
-        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
+        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-paper-toggle">Version papier</button><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
     </div>
     <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="true">
         <div class="course-group-heading"><h2 id="course-group-heading" tabindex="-1">Travailler ensemble</h2><button type="button" id="course-group-close">Revenir au cours</button></div>
@@ -200,6 +200,130 @@
     <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">J’ai compris l’objectif : commencer la première mission <span aria-hidden="true">→</span></a></nav>
 </header>
 
+<section id="course-paper-version" class="course-paper-version" hidden aria-labelledby="course-paper-title">
+    <article class="course-paper-sheet">
+        <header><p class="course-paper-class">Technologie — 5e</p><p class="course-paper-kicker">Cours et exercices — version papier</p><h2 id="course-paper-title"><span class="course-paper-number">Séance 33</span> — Comment le monte-charge sait-il où est la cabine ?</h2><p>Tu réponds directement sur cette feuille. Les questions « Pour t’entraîner » sont à faire si tu as fini.</p></header>
+        
+        <section class="course-paper-section">
+            <h3>Pourquoi cette séance ?</h3>
+            
+<p>Problématique : Quels constituants donnent des informations au monte-charge, lesquels décident et lesquels préviennent l’utilisateur ?</p>
+    
+
+<p>En séance 1, tu as découvert le monte-charge du collège. Depuis, tu as appris ce qu’est une chaîne d’énergie, puis à programmer avec des blocs.</p>
+    
+
+<p>Aujourd’hui, le professeur fait fonctionner la maquette. Tu cherches comment elle « sait » où est la cabine et quand elle doit s’arrêter.</p>
+    
+
+
+            
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 1 — La démonstration</h3>
+            
+<p>Ta mission : Tu vas observer le monte-charge pendant une démonstration et identifier ses constituants d’information (document 1). On attend comment il sait que la cabine est en haut et qui décide.</p>
+    
+
+<p>Le professeur met le monte-charge en marche. Observe : la cabine est en bas. Le professeur appuie sur le bouton d’appel de l’étage : la cabine monte, puis s’arrête toute seule en haut. L’écran affiche des messages et des voyants changent de couleur.</p>
+    
+
+<div class="cours-table-wrapper"><table class="cours-table"><caption>Document 1 — Les constituants d’information du monte-charge</caption><thead><tr><th scope="col">Constituant</th><th scope="col">Où il est</th><th scope="col">Ce qu’il fait</th></tr></thead><tbody><tr><td>Bouton d’appel « Étage »</td><td>En haut de la maquette</td><td>Demande que la cabine monte.</td></tr><tr><td>Bouton d’appel « RDC » (rez-de-chaussée)</td><td>En bas de la maquette</td><td>Demande que la cabine descende.</td></tr><tr><td>Contact haut (capteur de fin de course)</td><td>En haut du guidage</td><td>Signale que la cabine est arrivée en haut.</td></tr><tr><td>Contact bas (capteur de fin de course)</td><td>En bas du guidage</td><td>Signale que la cabine est arrivée en bas.</td></tr><tr><td>Capteur à ultrasons</td><td>Au-dessus de la cabine</td><td>Mesure une distance (en cm) ; elle s’affiche pendant le trajet.</td></tr><tr><td>Carte micro:bit et sa carte d’extension</td><td>Sur le côté</td><td>Lit les informations et décide quoi faire grâce à son programme.</td></tr><tr><td>Écran OLED</td><td>Sur la façade</td><td>Affiche des messages : « Attente », « Appel Etage », « Stop Etage »…</td></tr><tr><td>Voyants de couleur</td><td>Près des boutons</td><td>Verts en attente, rouges pendant le trajet.</td></tr></tbody></table></div>
+    
+
+<ol><li>Observe la démonstration : la cabine monte, puis s’arrête en haut.</li><li>Lis le document 1.</li><li>Cherche le constituant qui détecte l’arrivée, puis celui qui décide.</li></ol>
+    
+
+<p>Pourquoi observer d’abord ? En voyant la cabine s’arrêter toute seule, on comprend qu’un constituant a « senti » son arrivée.</p>
+    
+
+<p>Ressource : Éduscol — Édubase : le projet de monte-charge (https://edubase.eduscol.education.fr/fiche/24732)</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>D’après le document 1, comment le monte-charge sait-il que la cabine est arrivée en haut ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Quel constituant décide de faire monter ou descendre la cabine ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-tableau"><span>Pour t’entraîner — Que fait chaque constituant du monte-charge ?</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th></tr></thead><tbody><tr><td>Contact bas</td><td></td></tr><tr><td>Carte micro:bit</td><td></td></tr><tr><td>Bouton « Étage »</td><td></td></tr><tr><td>Contact haut</td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 2 — La chaîne d’information</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu connais les constituants. Range-les maintenant selon leur fonction : c’est la chaîne d’information.</p>
+    
+
+<p>Ta mission : Tu vas ranger les constituants du monte-charge dans la chaîne d’information : acquérir, traiter, communiquer. On attend la fonction de chaque constituant.</p>
+    
+
+<div class="cours-table-wrapper"><table class="cours-table"><caption>Exemple expliqué</caption><thead><tr><th scope="col">Fonction</th><th scope="col">Ce que cela veut dire</th><th scope="col">Exemple pour la lampe de poche</th></tr></thead><tbody><tr><td>Acquérir</td><td>Recevoir une information</td><td>L’interrupteur reçoit l’ordre de l’utilisateur</td></tr><tr><td>Traiter</td><td>Décider quoi faire</td><td>(pas de carte : l’interrupteur ferme directement le circuit)</td></tr><tr><td>Communiquer</td><td>Donner une information à l’utilisateur</td><td>La lumière montre que la lampe est allumée</td></tr></tbody></table></div>
+    
+
+<p>Pour le monte-charge, l’organisation est fournie : à toi de placer chaque constituant dans la bonne fonction.</p>
+    
+
+<ol><li>Lis l’exemple expliqué.</li><li>Pour chaque constituant, demande-toi : récupère-t-il une information, décide-t-il, ou informe-t-il l’utilisateur ?</li><li>Écris la fonction.</li></ol>
+    
+
+<p>Pourquoi trois fonctions ? Tout objet qui « réfléchit » fait ces trois choses : il capte, il décide, il prévient.</p>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-tableau"><span>Pour chaque constituant du document 1, écris sa fonction : acquérir, traiter ou communiquer.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Constituant</th><th scope="col">Fonction</th></tr></thead><tbody><tr><td>Bouton d’appel « Étage »</td><td></td></tr><tr><td>Contact bas</td><td></td></tr><tr><td>Carte micro:bit</td><td></td></tr><tr><td>Écran OLED</td><td></td></tr><tr><td>Voyants de couleur</td><td></td></tr><tr><td>Capteur à ultrasons</td><td></td></tr></tbody></table></div></li><li class="course-paper-tableau"><span>Pour t’entraîner — Range chaque constituant dans la chaîne d’information.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th></tr></thead><tbody><tr><td>Capteur à ultrasons</td><td></td></tr><tr><td>Voyants</td><td></td></tr><tr><td>Carte micro:bit</td><td></td></tr><tr><td>Bouton « RDC »</td><td></td></tr><tr><td>Écran OLED</td><td></td></tr></tbody></table></div></li><li class="course-paper-tableau"><span>Pour une lampe de poche, quelle fonction pour chaque élément ? Réponds par « Acquérir » ou « Communiquer » et justifie.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th><th scope="col">Pourquoi ?</th></tr></thead><tbody><tr><td>La lumière</td><td></td><td></td></tr><tr><td>L’interrupteur</td><td></td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 3 — Lire l’écran et les voyants</h3>
+            
+<p>Pourquoi on change d’exercice ? La chaîne d’information se termine par « communiquer » : regardons ce que l’utilisateur voit.</p>
+    
+
+<p>Ta mission : Tu vas lire ce que l’écran et les voyants du monte-charge disent à l’utilisateur. On attend ce qu’il voit pendant la montée et l’utilité du voyant rouge.</p>
+    
+
+<p>Rappel de la séance 4 : l’utilisateur est un élément extérieur. L’écran et les voyants communiquent avec lui.</p>
+    
+
+<ol><li>Relis le document 1 : l’écran et les voyants.</li><li>Repense à la démonstration pendant la montée.</li><li>Explique l’utilité du voyant rouge avec « car ».</li></ol>
+    
+
+<p>Pourquoi informer l’utilisateur ? Il doit savoir si la cabine bouge, pour ne pas mettre la main dedans.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>La cabine monte. D’après le document 1 et la démonstration, que voit l’utilisateur sur les voyants et sur l’écran ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Pourquoi est-il utile que l’utilisateur voie un voyant rouge pendant le trajet ? Explique avec « car ».</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Pour t’entraîner — Remets dans l’ordre ce qu’affiche l’écran pendant une montée. Numérote les étapes dans le bon ordre : Des distances en cm ; Appel Etage ; Stop Etage.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Défi (facultatif) — Défi</h3>
+            
+<p>Le capteur à ultrasons mesure la distance au-dessus de la cabine.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Quand la cabine monte, la distance mesurée augmente-t-elle ou diminue-t-elle ? Explique.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Conclusion de ton travail</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu as identifié la chaîne d’information du monte-charge. Il reste à répondre au problème de départ.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Réponds au problème du jour : quels constituants informent le monte-charge, lesquels décident et lesquels préviennent l’utilisateur ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>À retenir</h3>
+            
+<ul><li>Chaîne d’information : acquérir (boutons, capteurs), traiter (carte programmable), communiquer (écran, voyants).</li><li>Un contact de fin de course signale qu’une position est atteinte.</li></ul>
+    
+
+
+            
+        </section>
+        
+    </article>
+</section>
 
     <fieldset id="course-answers" class="course-answer-fields" disabled>
         <legend>Réponses aux activités</legend>
@@ -632,7 +756,7 @@
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-steps.js?v=20261029-steps-1"></script>
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-progress.js"></script>
-
+<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-paper-version.js?v=20261022-paper-tab-1"></script>
 
 
 <script type="module" src="/tifsec-test-eleves/assets/js/eleve/student-theme.js"></script>

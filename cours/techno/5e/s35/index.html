@@ -47,7 +47,7 @@
     
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-activites.css?v=20261125-calcul">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-layout.css?v=20261029-mission-1">
-    
+    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-paper-version.css?v=20261204-tableau">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-sauvegarde.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/collaboration.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/student-evaluation.css">
@@ -101,7 +101,7 @@
     <div class="course-save-panel course-toolbar">
         <p id="course-identity" hidden></p>
         <p id="course-save-status" role="status" aria-live="polite">Préparation de la séance…</p>
-        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
+        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-paper-toggle">Version papier</button><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
     </div>
     <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="true">
         <div class="course-group-heading"><h2 id="course-group-heading" tabindex="-1">Travailler ensemble</h2><button type="button" id="course-group-close">Revenir au cours</button></div>
@@ -200,6 +200,155 @@
     <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">J’ai compris l’objectif : commencer la première mission <span aria-hidden="true">→</span></a></nav>
 </header>
 
+<section id="course-paper-version" class="course-paper-version" hidden aria-labelledby="course-paper-title">
+    <article class="course-paper-sheet">
+        <header><p class="course-paper-class">Technologie — 5e</p><p class="course-paper-kicker">Cours et exercices — version papier</p><h2 id="course-paper-title"><span class="course-paper-number">Séance 35</span> — Que fait le programme du monte-charge ?</h2><p>Tu réponds directement sur cette feuille. Les questions « Pour t’entraîner » sont à faire si tu as fini.</p></header>
+        
+        <section class="course-paper-section">
+            <h3>Pourquoi cette séance ?</h3>
+            
+<p>Problématique : Que fait le programme du monte-charge quand on appuie sur le bouton d’appel de l’étage ?</p>
+    
+
+<p>En séance 32, tu as écrit une condition « si … alors » dans ton jeu. En séance 33, tu as vu les constituants d’information du monte-charge.</p>
+    
+
+<p>Aujourd’hui, tu ouvres le vrai programme du monte-charge et tu retrouves les blocs de ton jeu. Le guidage est un peu plus léger : appuie-toi sur la méthode du réflexe n° 9.</p>
+    
+
+
+            
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 1 — Retrouver les blocs du jeu</h3>
+            
+<p>Ta mission : Tu vas lire le programme du monte-charge (version simplifiée projetée) et retrouver les blocs de ton jeu Arcade. On attend des associations et ce que fait la carte au repos.</p>
+    
+
+<p>Le professeur projette le programme dans MakeCode micro:bit. Voici une version simplifiée, en français, de ses parties principales (la fonction Descendre ressemble à Monter, vers le bas).</p>
+    
+
+<pre class="cours-code"><code>au démarrage
+    voyants Étage et RDC en orange
+    Etat = 0
+
+toujours
+    écran : effacer
+    si (contact bas appuyé) ET (bouton Étage appuyé) alors
+        appeler Monter
+    si (contact haut appuyé) ET (bouton RDC appuyé) alors
+        appeler Descendre
+    écran : écrire « Attente »
+    voyants Étage et RDC en vert
+
+fonction Monter
+    Etat = 1
+    voyant Étage en rouge
+    écran : écrire « Appel Etage »
+    tant que (contact haut pas appuyé)
+        faire tourner le moteur vers l’avant à la vitesse 137
+        écran : écrire la distance mesurée par le capteur à ultrasons (cm)
+    freiner le moteur
+    écran : écrire « Stop Etage »
+    Etat = 0</code></pre>
+    
+
+<p>Rappel du réflexe n° 9 : lis bloc par bloc, de haut en bas.</p>
+    
+
+<ol><li>Lis le programme bloc par bloc (réflexe n° 9).</li><li>Pour chaque élément, cherche un bloc semblable dans ton jeu Arcade.</li><li>Repère ce que fait la boucle « toujours » quand rien n’est appuyé.</li></ol>
+    
+
+<p>Pourquoi comparer avec Arcade ? Les mêmes idées (événement, condition, boucle) servent dans un jeu et dans un vrai objet.</p>
+    
+
+<p>Ressource : MakeCode micro:bit (gratuit, dans le navigateur) (https://makecode.microbit.org/)</p>
+    
+
+<p>Ressource : Éduscol — Édubase : le projet de monte-charge (https://edubase.eduscol.education.fr/fiche/24732)</p>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-tableau"><span>Associe chaque élément du programme du monte-charge à ce qu’il ressemble dans ton jeu Arcade.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Dans le monte-charge</th><th scope="col">Dans mon jeu Arcade (séances 30 à 32)</th></tr></thead><tbody><tr><td>Le bloc « toujours »</td><td></td></tr><tr><td>si … alors …</td><td></td></tr><tr><td>La variable Etat</td><td></td></tr></tbody></table></div></li><li><span>D’après le programme du monte-charge, que fait la carte quand rien n’est appuyé ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-calcul"><span>Pour t’entraîner — Preuve de travail : dans le programme importé, quel nombre règle la vitesse du moteur ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span></span></li><li><span>Preuve de travail : comment s’appellent les deux fonctions du programme importé ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-tableau"><span>Quel bloc du jeu Arcade ressemble à chaque élément du programme ?</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th></tr></thead><tbody><tr><td>« toujours »</td><td></td></tr><tr><td>Etat (0, 1 ou −1)</td><td></td></tr><tr><td>« si contact bas ET bouton Étage alors »</td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 2 — Entrées et sorties du programme</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu as reconnu la structure du programme. Repère maintenant les données qu’il lit et celles qu’il produit.</p>
+    
+
+<p>Ta mission : Tu vas ranger les éléments du programme du monte-charge en entrées et sorties. On attend le bon classement de chaque élément.</p>
+    
+
+<p>Une entrée est une donnée lue par le programme ; une sortie est une donnée produite pour commander un constituant.</p>
+    
+
+<ol><li>Relis : une entrée est lue, une sortie commande un constituant.</li><li>Pour chaque élément, demande-toi : le programme le lit-il ou le commande-t-il ?</li><li>Écris « entrée » ou « sortie ».</li></ol>
+    
+
+<p>Pourquoi entrées et sorties ? Elles relient le programme aux constituants : les entrées viennent des capteurs, les sorties vont au moteur et à l’écran.</p>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-tableau"><span>Range chaque élément du programme du monte-charge : entrée ou sortie.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Élément</th><th scope="col">Entrée ou sortie ?</th></tr></thead><tbody><tr><td>Contact bas</td><td></td></tr><tr><td>Bouton Étage</td><td></td></tr><tr><td>Moteur</td><td></td></tr><tr><td>Écran OLED</td><td></td></tr><tr><td>Capteur à ultrasons</td><td></td></tr><tr><td>Voyants</td><td></td></tr></tbody></table></div></li><li class="course-paper-tableau"><span>Pour t’entraîner — Entrée ou sortie du programme ? Réponds par « Entrée » ou « Sortie » et justifie.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th><th scope="col">Pourquoi ?</th></tr></thead><tbody><tr><td>Moteur</td><td></td><td></td></tr><tr><td>Contact haut</td><td></td><td></td></tr><tr><td>Capteur à ultrasons</td><td></td><td></td></tr><tr><td>Voyants</td><td></td><td></td></tr><tr><td>Écran</td><td></td><td></td></tr><tr><td>Bouton Étage</td><td></td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 3 — Prévoir le comportement</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu sais ce qui entre et ce qui sort. Tu peux maintenant prévoir ce que fera le monte-charge.</p>
+    
+
+<p>Ta mission : Tu vas dérouler le programme du monte-charge dans ta tête pour prévoir ce qu’il fait. On attend le déroulé de la montée et ce qui se passe si la cabine est déjà en haut.</p>
+    
+
+<p>Prévoir, c’est dérouler le programme dans sa tête avant de tester.</p>
+    
+
+<ol><li>Pars de l’état de départ : cabine en bas.</li><li>Suis les blocs dans l’ordre quand on appuie sur Étage.</li><li>Recommence avec la cabine déjà en haut.</li></ol>
+    
+
+<p>Pourquoi prévoir ? Savoir ce qu’un programme va faire avant de tester, c’est la preuve qu’on le comprend.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>La cabine est en bas. Un élève appuie sur le bouton Étage. Raconte ce que fait le programme, dans l’ordre, jusqu’à l’arrêt.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>La cabine est déjà en haut. On appuie sur le bouton Étage. Que se passe-t-il ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Pour t’entraîner — Cabine en bas, on appuie sur Étage. Remets dans l’ordre ce que fait le programme. Numérote les étapes dans le bon ordre : La condition est vraie : Monter démarre ; Le moteur s’arrête ; « Stop Etage » ; Le moteur tourne tant que le contact haut n’est pas appuyé ; Voyant rouge et « Appel Etage ».</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-tableau"><span>Que se passe-t-il ?</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th></tr></thead><tbody><tr><td>Cabine en bas, on appuie sur Étage</td><td></td></tr><tr><td>Cabine en haut, on appuie sur Étage</td><td></td></tr><tr><td>Cabine en bas, on appuie sur RDC</td><td></td></tr><tr><td>Cabine en haut, on appuie sur RDC</td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Défi (facultatif) — Défi</h3>
+            
+<p>La variable Etat vaut 1 pendant la montée, -1 pendant la descente et 0 à l’arrêt.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>À quoi pourrait servir cette variable si on voulait ajouter une nouvelle fonction ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Conclusion de ton travail</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu as lu, analysé et prévu. Il reste à répondre au problème de départ.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Réponds au problème du jour : que fait le programme quand on appuie sur le bouton d’appel de l’étage ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>À retenir</h3>
+            
+<ul><li>Le programme lit des entrées (boutons, contacts, capteur) et commande des sorties (moteur, écran, voyants).</li><li>Mêmes blocs que dans le jeu : boucle « toujours », condition « si … alors », variable, fonction.</li></ul>
+    
+
+
+            
+        </section>
+        
+    </article>
+</section>
 
     <fieldset id="course-answers" class="course-answer-fields" disabled>
         <legend>Réponses aux activités</legend>
@@ -722,7 +871,7 @@ fonction Monter
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-steps.js?v=20261029-steps-1"></script>
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-progress.js"></script>
-
+<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-paper-version.js?v=20261022-paper-tab-1"></script>
 
 
 <script type="module" src="/tifsec-test-eleves/assets/js/eleve/student-theme.js"></script>

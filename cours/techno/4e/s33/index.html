@@ -47,7 +47,7 @@
     
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-activites.css?v=20261125-calcul">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-layout.css?v=20261029-mission-1">
-    
+    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-paper-version.css?v=20261204-tableau">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-sauvegarde.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/collaboration.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/student-evaluation.css">
@@ -101,7 +101,7 @@
     <div class="course-save-panel course-toolbar">
         <p id="course-identity" hidden></p>
         <p id="course-save-status" role="status" aria-live="polite">Préparation de la séance…</p>
-        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
+        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-paper-toggle">Version papier</button><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
     </div>
     <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="true">
         <div class="course-group-heading"><h2 id="course-group-heading" tabindex="-1">Travailler ensemble</h2><button type="button" id="course-group-close">Revenir au cours</button></div>
@@ -200,6 +200,121 @@
     <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">J’ai compris l’objectif : commencer la première mission <span aria-hidden="true">→</span></a></nav>
 </header>
 
+<section id="course-paper-version" class="course-paper-version" hidden aria-labelledby="course-paper-title">
+    <article class="course-paper-sheet">
+        <header><p class="course-paper-class">Technologie — 4e</p><p class="course-paper-kicker">Cours et exercices — version papier</p><h2 id="course-paper-title"><span class="course-paper-number">Séance 33</span> — Une vague d’ennemis</h2><p>Tu réponds directement sur cette feuille. Les questions « Pour t’entraîner » sont à faire si tu as fini.</p></header>
+        
+        <section class="course-paper-section">
+            <h3>Pourquoi cette séance ?</h3>
+            
+<p>Problématique : Comment gérer plusieurs objets du même type avec une liste et une boucle « pour chaque » ?</p>
+    
+
+<p>En séance 32, tu as fait tomber des fruits un par un.</p>
+    
+
+<p>Aujourd’hui, tu ajoutes une vague de pièges qui doivent tous accélérer ensemble : il faut une liste.</p>
+    
+
+
+            
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 1 — Comprendre une liste</h3>
+            
+<p>Ta mission : Tu vas découvrir ce qu’est une liste en programmation, à partir de l’exemple expliqué. On attend que tu saches lire un élément par son indice et donner la longueur d’une liste.</p>
+    
+
+<p>Exemple expliqué : vitesses = [30, 50, 80]. Indice 0 → 30 ; indice 1 → 50 ; indice 2 → 80. Longueur : 3.</p>
+    
+
+<ol><li>Lis l’exemple expliqué.</li><li>Compte les éléments à partir de 0.</li><li>Réponds sur la liste des couleurs.</li></ol>
+    
+
+<p>Pourquoi commencer à 0 ? C’est la convention de presque tous les langages : le premier élément est à l’indice 0.</p>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-tableau"><span>Voici une liste : couleurs = [rouge, vert, bleu, jaune]. Complète le tableau.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Question</th><th scope="col">Réponse</th></tr></thead><tbody><tr><td>Élément d’indice 0</td><td></td></tr><tr><td>Élément d’indice 2</td><td></td></tr><tr><td>Longueur</td><td></td></tr></tbody></table></div></li><li><span>Quel est l’indice du dernier élément d’une liste de 4 éléments ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-tableau"><span>Pour t’entraîner — vitesses = [20, 45, 70, 95, 120]. Complète.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th></tr></thead><tbody><tr><td>Élément d’indice 3</td><td></td></tr><tr><td>Indice du dernier élément</td><td></td></tr><tr><td>Longueur de la liste</td><td></td></tr><tr><td>Élément d’indice 0</td><td></td></tr></tbody></table></div></li><li class="course-paper-calcul"><span>Une liste contient 12 éléments. Quel est l’indice du dernier ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 2 — Créer la vague</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu sais ce qu’est une liste. Utilise-la.</p>
+    
+
+<p>Ta mission : Tu vas ajouter à ton jeu « Récolte » une vague de 5 pièges rangés dans une liste, qui accélèrent tous ensemble grâce à « pour chaque ». On attend l’explication de l’intérêt de « pour chaque ».</p>
+    
+
+<ol><li>Au démarrage, crée 5 sprites « piège » (type Enemy).</li><li>Utilise « tableau de sprites de type Enemy » pour les récupérer dans une liste.</li><li>Toutes les 5 s : « pour chaque valeur de pièges » → mettre vy de valeur à 80.</li><li>Teste : tous accélèrent ensemble.</li></ol>
+    
+
+<p>Pourquoi « pour chaque » ? Un seul bloc agit sur tous les pièges, quel que soit leur nombre.</p>
+    
+
+<p>Ressource : MakeCode Arcade (gratuit, dans le navigateur) (https://arcade.makecode.com/)</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Pourquoi « pour chaque » est-il plus pratique que 5 blocs « mettre vy » ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Décris en langage naturel ce que fait ton programme toutes les 5 secondes.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-calcul"><span>Pour t’entraîner — Tu ajoutes 3 pièges à ta vague de 5. Combien de blocs « mettre vy » faut-il dans « pour chaque » ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span></span></li><li class="course-paper-calcul"><span>Sans « pour chaque », combien de blocs « mettre vy » faudrait-il pour 8 pièges ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 3 — Compter les pièges</h3>
+            
+<p>Pourquoi on change d’exercice ? La vague fonctionne. Compte les pièges.</p>
+    
+
+<p>Ta mission : Tu vas afficher dans ton jeu le nombre de pièges restants. On attend le bloc utilisé et sa valeur quand tous les pièges sont détruits.</p>
+    
+
+<ol><li>Affiche le nombre de pièges restants (longueur de la liste).</li><li>Détruis un piège en le touchant.</li><li>Observe le nombre qui change.</li></ol>
+    
+
+<p>Pourquoi la longueur ? Elle permet de savoir quand la vague est terminée.</p>
+    
+
+<p>Ressource : MakeCode Arcade (gratuit, dans le navigateur) (https://arcade.makecode.com/)</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Quel bloc donne le nombre de pièges, et que vaut-il quand tous sont détruits ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-calcul"><span>Pour t’entraîner — La vague contient 5 pièges. Tu en détruis 2. Que vaut la longueur de la liste des pièges ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span></span></li><li><span>Quelle condition permet de savoir que la vague est terminée ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Défi (facultatif) — Pour aller plus loin</h3>
+            
+<p>Une nouvelle vague peut arriver quand la précédente est finie.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Écris la règle en langage naturel.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Conclusion de ton travail</h3>
+            
+<p>Pourquoi on change d’exercice ? Ta vague fonctionne. Il reste à répondre au problème de départ.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Réponds au problème du jour : comment gérer plusieurs objets du même type ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>À retenir</h3>
+            
+<ul><li>Liste : indice à partir de 0, longueur.</li><li>« pour chaque » : même action sur tous.</li></ul>
+    
+
+
+            
+        </section>
+        
+    </article>
+</section>
 
     <fieldset id="course-answers" class="course-answer-fields" disabled>
         <legend>Réponses aux activités</legend>
@@ -574,7 +689,7 @@
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-steps.js?v=20261029-steps-1"></script>
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-progress.js"></script>
-
+<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-paper-version.js?v=20261022-paper-tab-1"></script>
 
 
 <script type="module" src="/tifsec-test-eleves/assets/js/eleve/student-theme.js"></script>

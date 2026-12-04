@@ -47,7 +47,7 @@
     
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-activites.css?v=20261125-calcul">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-layout.css?v=20261029-mission-1">
-    
+    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-paper-version.css?v=20261204-tableau">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-sauvegarde.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/collaboration.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/student-evaluation.css">
@@ -101,7 +101,7 @@
     <div class="course-save-panel course-toolbar">
         <p id="course-identity" hidden></p>
         <p id="course-save-status" role="status" aria-live="polite">Préparation de la séance…</p>
-        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
+        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-paper-toggle">Version papier</button><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
     </div>
     <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="true">
         <div class="course-group-heading"><h2 id="course-group-heading" tabindex="-1">Travailler ensemble</h2><button type="button" id="course-group-close">Revenir au cours</button></div>
@@ -204,6 +204,136 @@
     <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">J’ai compris l’objectif : commencer la première mission <span aria-hidden="true">→</span></a></nav>
 </header>
 
+<section id="course-paper-version" class="course-paper-version" hidden aria-labelledby="course-paper-title">
+    <article class="course-paper-sheet">
+        <header><p class="course-paper-class">Technologie — 5e</p><p class="course-paper-kicker">Cours et exercices — version papier</p><h2 id="course-paper-title"><span class="course-paper-number">Séance 14</span> — Combien pèse un fichier ?</h2><p>Tu réponds directement sur cette feuille. Les questions « Pour t’entraîner » sont à faire si tu as fini.</p></header>
+        
+        <section class="course-paper-section">
+            <h3>Pourquoi cette séance ?</h3>
+            
+<p>Problématique : Comment mesurer la quantité d’information d’un fichier, et pourquoi une vidéo prend-elle plus de place qu’un texte ?</p>
+    
+
+<p>En séance 13, tu as vu que chaque fichier a un type.</p>
+    
+
+<p>Les fichiers n’ont pas tous la même taille : une vidéo remplit vite une clé USB, un texte presque pas. Aujourd’hui, tu apprends à mesurer cette quantité d’information.</p>
+    
+
+
+            
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 1 — Bits et octets</h3>
+            
+<p>Ta mission : Tu vas découvrir comment on mesure la quantité d’information : le bit, l’octet et leurs multiples. On attend deux conversions.</p>
+    
+
+<p>Dans un ordinateur, toute information est écrite avec seulement deux symboles : 0 et 1. Un 0 ou un 1 s’appelle un bit.</p>
+    
+
+<p>8 bits forment un octet. Un octet suffit pour écrire une lettre, par exemple la lettre A.</p>
+    
+
+<div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Unité</th><th scope="col">Valeur</th></tr></thead><tbody><tr><td>1 octet</td><td>8 bits</td></tr><tr><td>1 kilooctet (Ko)</td><td>1 000 octets</td></tr><tr><td>1 mégaoctet (Mo)</td><td>1 000 Ko</td></tr><tr><td>1 gigaoctet (Go)</td><td>1 000 Mo</td></tr></tbody></table></div>
+    
+
+<p>Exemple expliqué : combien de Ko dans 3 Mo ? 1 Mo = 1 000 Ko, donc 3 Mo = 3 × 1 000 = 3 000 Ko.</p>
+    
+
+<ol><li>Lis : 8 bits = 1 octet ; 1 Ko = 1 000 octets ; 1 Mo = 1 000 Ko ; 1 Go = 1 000 Mo.</li><li>Lis l’exemple expliqué de conversion.</li><li>Pour chaque question, multiplie par 8 ou par 1 000.</li></ol>
+    
+
+<p>Pourquoi des multiples ? Les fichiers contiennent des millions d’octets : Ko, Mo, Go évitent d’écrire des nombres immenses.</p>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-calcul"><span>Combien de bits y a-t-il dans 4 octets ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> bits</span></li><li class="course-paper-calcul"><span>Combien de Mo y a-t-il dans 2 Go ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> Mo</span></li><li class="course-paper-calcul"><span>Pour t’entraîner — Combien de bits dans 10 octets ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> bits</span></li><li class="course-paper-calcul"><span>Combien de Ko dans 5 Mo ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> Ko</span></li><li class="course-paper-calcul"><span>Combien d’octets faut-il pour écrire le mot « ROBOT » (une lettre = un octet) ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> octets</span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 2 — Quel fichier est le plus lourd ?</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu sais convertir les unités. Maintenant, compare la taille de fichiers différents et vois ce qui les rend lourds.</p>
+    
+
+<p>Ta mission : Tu vas comparer la taille de différents fichiers avec le document 1, en écrivant toujours l’unité (réflexe n° 5). On attend une lecture du document, un calcul et une explication.</p>
+    
+
+<div class="cours-table-wrapper"><table class="cours-table"><caption>Document 1 — Tailles habituelles (ordres de grandeur)</caption><thead><tr><th scope="col">Fichier</th><th scope="col">Taille</th></tr></thead><tbody><tr><td>Fiche Writer de 2 pages (texte)</td><td>20 Ko</td></tr><tr><td>Photo prise avec un téléphone</td><td>4 Mo</td></tr><tr><td>Chanson de 3 minutes (MP3)</td><td>5 Mo</td></tr><tr><td>Vidéo de 1 minute en haute définition</td><td>100 Mo</td></tr></tbody></table></div>
+    
+
+<blockquote>Réflexe brevet n° 5 : j’écris toujours l’unité de mes résultats (Ko, Mo, Go, km, W…). Un nombre sans unité ne veut rien dire.</blockquote>
+    
+
+<p>Exemple : « 4 » ne dit rien ; « 4 Mo » dit qu’il s’agit d’une photo d’environ 4 mégaoctets.</p>
+    
+
+<ol><li>Lis le document 1 et repère la plus grande taille.</li><li>Pour le calcul, convertis 1 Go en Mo, puis divise par 4.</li><li>Écris chaque résultat avec son unité.</li></ol>
+    
+
+<p>Pourquoi une vidéo est-elle si lourde ? Elle contient des milliers d’images et du son : beaucoup plus d’informations qu’un texte.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>D’après le document 1, quel fichier est le plus lourd ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-calcul"><span>D’après le document 1, combien de photos de 4 Mo peut-on mettre sur une clé USB de 1 Go ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> photos</span></li><li><span>Pourquoi une vidéo est-elle beaucoup plus lourde qu’un texte ? Explique avec « car ».</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Pour t’entraîner — Range ces fichiers du plus léger au plus lourd (document 1). Numérote les étapes dans le bon ordre : Chanson de 3 minutes (5 Mo) ; Vidéo de 1 minute (100 Mo) ; Photo de téléphone (4 Mo) ; Fiche Writer de 2 pages (20 Ko).</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-calcul"><span>Combien de vidéos d’une minute (100 Mo) tiennent sur une clé de 1 Go ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span></span></li><li class="course-paper-calcul"><span>Combien de fiches Writer de 20 Ko tiennent dans 1 Mo ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 3 — Envoyer et stocker</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu sais quels fichiers sont lourds. Cela a des conséquences quand on les envoie ou qu’on les garde.</p>
+    
+
+<p>Ta mission : Tu vas réfléchir aux conséquences des fichiers lourds quand on les envoie et les stocke. On attend un conseil précis et son intérêt.</p>
+    
+
+<p>Plus un fichier est lourd, plus il met de temps à être envoyé et plus il remplit la mémoire d’un téléphone ou d’un serveur. Les serveurs qui stockent nos fichiers consomment de l’électricité.</p>
+    
+
+<ol><li>Relis : plus un fichier est lourd, plus il met de temps et remplit les mémoires.</li><li>Pense à ce que tu peux faire avant d’envoyer des photos.</li><li>Écris ton conseil et explique-le avec « car ».</li></ol>
+    
+
+<p>Pourquoi s’en soucier ? Chaque fichier envoyé et stocké consomme de l’énergie dans les réseaux et les serveurs.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Donne un conseil pour envoyer moins de données quand on partage des photos, et explique pourquoi c’est utile.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-tableau"><span>Pour t’entraîner — Ces gestes permettent-ils d’envoyer moins de données ? Réponds par « Oui » ou « Non » et justifie.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th><th scope="col">Pourquoi ?</th></tr></thead><tbody><tr><td>Envoyer la même vidéo à 30 personnes une par une</td><td></td><td></td></tr><tr><td>Envoyer seulement les photos utiles</td><td></td><td></td></tr><tr><td>Envoyer un lien plutôt que la vidéo entière</td><td></td><td></td></tr><tr><td>Réduire la taille des photos avant l’envoi</td><td></td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Défi (facultatif) — Défi calcul</h3>
+            
+<p>Une minute de vidéo pèse environ 100 Mo.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Combien pèse environ un film de 2 heures ? Donne le résultat en Go, avec le calcul.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Conclusion de ton travail</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu as appris les unités, comparé des fichiers et réfléchi à leur envoi. Il reste à répondre au problème de départ.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Réponds au problème du jour : comment mesurer la quantité d’information d’un fichier, et pourquoi une vidéo prend-elle plus de place qu’un texte ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>À retenir</h3>
+            
+<ul><li>Bit : 0 ou 1. Octet : 8 bits. Ko, Mo, Go : on multiplie par 1 000 à chaque fois.</li><li>Une vidéo est bien plus lourde qu’une photo, elle-même plus lourde qu’un texte.</li><li>Réflexe brevet n° 5 : j’écris toujours l’unité.</li></ul>
+    
+
+
+            
+        </section>
+        
+    </article>
+</section>
 
     <fieldset id="course-answers" class="course-answer-fields" disabled>
         <legend>Réponses aux activités</legend>
@@ -555,7 +685,7 @@
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-steps.js?v=20261029-steps-1"></script>
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-progress.js"></script>
-
+<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-paper-version.js?v=20261022-paper-tab-1"></script>
 
 
 <script type="module" src="/tifsec-test-eleves/assets/js/eleve/student-theme.js"></script>

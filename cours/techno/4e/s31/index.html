@@ -47,7 +47,7 @@
     
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-activites.css?v=20261125-calcul">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-layout.css?v=20261029-mission-1">
-    
+    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-paper-version.css?v=20261204-tableau">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-sauvegarde.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/collaboration.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/student-evaluation.css">
@@ -101,7 +101,7 @@
     <div class="course-save-panel course-toolbar">
         <p id="course-identity" hidden></p>
         <p id="course-save-status" role="status" aria-live="polite">Préparation de la séance…</p>
-        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
+        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-paper-toggle">Version papier</button><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
     </div>
     <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="true">
         <div class="course-group-heading"><h2 id="course-group-heading" tabindex="-1">Travailler ensemble</h2><button type="button" id="course-group-close">Revenir au cours</button></div>
@@ -200,6 +200,121 @@
     <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">J’ai compris l’objectif : commencer la première mission <span aria-hidden="true">→</span></a></nav>
 </header>
 
+<section id="course-paper-version" class="course-paper-version" hidden aria-labelledby="course-paper-title">
+    <article class="course-paper-sheet">
+        <header><p class="course-paper-class">Technologie — 4e</p><p class="course-paper-kicker">Cours et exercices — version papier</p><h2 id="course-paper-title"><span class="course-paper-number">Séance 31</span> — Écrire les règles d’un jeu avant de le programmer</h2><p>Tu réponds directement sur cette feuille. Les questions « Pour t’entraîner » sont à faire si tu as fini.</p></header>
+        
+        <section class="course-paper-section">
+            <h3>Pourquoi cette séance ?</h3>
+            
+<p>Problématique : Comment écrire l’algorithme d’un jeu avant de le programmer ?</p>
+    
+
+<p>En 5e, tu as modifié un jeu Arcade tout fait. En séance 30, tu as écrit des instructions précises.</p>
+    
+
+<p>En 4e, tu écris d’abord les règles de ton jeu « Récolte ».</p>
+    
+
+
+            
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 1 — Les règles du jeu</h3>
+            
+<p>Ta mission : Tu vas lire les règles du jeu « Récolte » (panier, fruits qui tombent, score, vies) que tu programmeras ensuite. On attend que tu reconnaisses un événement et une condition.</p>
+    
+
+<blockquote>Réflexe brevet n° 12 : j’écris un algorithme en langage naturel : QUAND…, SI… ALORS… SINON…</blockquote>
+    
+
+<blockquote>Jeu « Récolte » : un panier se déplace avec les flèches ; des fruits tombent ; si le panier attrape un fruit, le score augmente de 1 ; si un fruit touche le sol, on perd une vie ; à 0 vie, la partie est perdue.</blockquote>
+    
+
+<p>Exemple expliqué : « QUAND le panier touche un fruit : ajouter 1 au score, détruire le fruit. »</p>
+    
+
+<ol><li>Lis la description du jeu « Récolte ».</li><li>Souligne dans ta tête les événements (QUAND…).</li><li>Puis les conditions (SI…).</li><li>Lis l’exemple expliqué.</li></ol>
+    
+
+<p>Pourquoi écrire les règles avant ? On réfléchit à ce que doit faire le jeu sans se perdre dans les blocs ; programmer devient ensuite une traduction.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>« Quand le panier touche un fruit » est…</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>« Si vies = 0 alors perdu » est…</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-tableau"><span>Pour t’entraîner — Dans le jeu « Récolte », chaque phrase est-elle un événement, une condition ou une répétition ?</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th></tr></thead><tbody><tr><td>Quand un fruit touche le sol</td><td></td></tr><tr><td>Quand le joueur appuie sur une flèche</td><td></td></tr><tr><td>Si les vies valent 0</td><td></td></tr><tr><td>Toutes les 2 secondes, un fruit apparaît</td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 2 — Écrire l’algorithme</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu reconnais les éléments. Écris l’algorithme.</p>
+    
+
+<p>Ta mission : Tu vas écrire l’algorithme du jeu « Récolte » en langage naturel, ligne par ligne, à partir de ses règles. On attend les actions de chaque événement ou condition, avec des verbes simples.</p>
+    
+
+<ol><li>Pour chaque ligne du tableau, écris les actions.</li><li>Utilise des verbes simples : déplacer, ajouter, retirer, détruire, afficher.</li><li>Relis : chaque règle du jeu est-elle traduite ?</li></ol>
+    
+
+<p>Pourquoi des verbes simples ? Chaque verbe deviendra un bloc : plus il est simple, plus la traduction est facile.</p>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-tableau"><span>Pour le jeu « Récolte », écris les actions à faire pour chaque événement ou condition.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Événement ou condition</th><th scope="col">Actions</th></tr></thead><tbody><tr><td>QUAND on appuie sur une flèche</td><td></td></tr><tr><td>QUAND le panier touche un fruit</td><td></td></tr><tr><td>QUAND un fruit touche le sol</td><td></td></tr><tr><td>SI vies = 0</td><td></td></tr></tbody></table></div></li><li class="course-paper-tableau"><span>Pour t’entraîner — Choisis l’action qui traduit chaque règle du jeu.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th></tr></thead><tbody><tr><td>Le panier attrape un fruit</td><td></td></tr><tr><td>Les vies valent 0</td><td></td></tr><tr><td>Un fruit touche le sol</td><td></td></tr></tbody></table></div></li><li class="course-paper-calcul"><span>Une partie commence avec 3 vies. Le joueur attrape 7 fruits et en laisse tomber 2. Combien de vies lui reste-t-il ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span></span></li><li class="course-paper-calcul"><span>Dans la même partie, quel est son score ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 3 — Les fruits qui tombent</h3>
+            
+<p>Pourquoi on change d’exercice ? Les règles du panier sont écrites. Il faut faire tomber les fruits.</p>
+    
+
+<p>Ta mission : Tu vas écrire l’algorithme qui fait apparaître les fruits du jeu « Récolte ». On attend un algorithme avec RÉPÉTER, le hasard et le délai de 2 secondes.</p>
+    
+
+<ol><li>Imagine l’apparition d’un fruit toutes les 2 secondes.</li><li>Précise où il apparaît (au hasard) et comment il bouge.</li><li>Écris l’algorithme avec RÉPÉTER.</li></ol>
+    
+
+<p>Pourquoi « au hasard » ? Sinon les fruits tomberaient toujours au même endroit et le jeu serait trop facile.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Écris l’algorithme qui fait apparaître un fruit en haut, au hasard, toutes les 2 secondes.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-calcul"><span>Pour t’entraîner — Un fruit apparaît toutes les 2 secondes. Combien de fruits sont apparus après 1 minute de jeu ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span></span></li><li><span>Pourquoi faire apparaître les fruits « au hasard » ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Défi (facultatif) — Pour aller plus loin</h3>
+            
+<p>Le jeu devient plus difficile avec le temps.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Écris la règle qui accélère les fruits tous les 10 points.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Conclusion de ton travail</h3>
+            
+<p>Pourquoi on change d’exercice ? Ton algorithme est prêt. Il reste à répondre au problème de départ.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Réponds au problème du jour : comment écrire l’algorithme d’un jeu avant de le programmer ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>À retenir</h3>
+            
+<ul><li>Algorithme : QUAND, SI … ALORS … SINON, RÉPÉTER.</li><li>Réflexe R12.</li></ul>
+    
+
+
+            
+        </section>
+        
+    </article>
+</section>
 
     <fieldset id="course-answers" class="course-answer-fields" disabled>
         <legend>Réponses aux activités</legend>
@@ -571,7 +686,7 @@
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-steps.js?v=20261029-steps-1"></script>
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-progress.js"></script>
-
+<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-paper-version.js?v=20261022-paper-tab-1"></script>
 
 
 <script type="module" src="/tifsec-test-eleves/assets/js/eleve/student-theme.js"></script>

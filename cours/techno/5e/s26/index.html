@@ -47,7 +47,7 @@
     
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-activites.css?v=20261125-calcul">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-layout.css?v=20261029-mission-1">
-    
+    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-paper-version.css?v=20261204-tableau">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-sauvegarde.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/collaboration.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/student-evaluation.css">
@@ -101,7 +101,7 @@
     <div class="course-save-panel course-toolbar">
         <p id="course-identity" hidden></p>
         <p id="course-save-status" role="status" aria-live="polite">Préparation de la séance…</p>
-        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
+        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-paper-toggle">Version papier</button><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
     </div>
     <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="true">
         <div class="course-group-heading"><h2 id="course-group-heading" tabindex="-1">Travailler ensemble</h2><button type="button" id="course-group-close">Revenir au cours</button></div>
@@ -204,6 +204,130 @@
     <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">J’ai compris l’objectif : commencer la première mission <span aria-hidden="true">→</span></a></nav>
 </header>
 
+<section id="course-paper-version" class="course-paper-version" hidden aria-labelledby="course-paper-title">
+    <article class="course-paper-sheet">
+        <header><p class="course-paper-class">Technologie — 5e</p><p class="course-paper-kicker">Cours et exercices — version papier</p><h2 id="course-paper-title"><span class="course-paper-number">Séance 26</span> — Comment mesurer ce que produit l’éolienne ?</h2><p>Tu réponds directement sur cette feuille. Les questions « Pour t’entraîner » sont à faire si tu as fini.</p></header>
+        
+        <section class="course-paper-section">
+            <h3>Pourquoi cette séance ?</h3>
+            
+<p>Problématique : Comment mesurer correctement la tension produite par l’éolienne pour comparer plusieurs rotors ?</p>
+    
+
+<p>Notre éolienne a trois rotors interchangeables : à 3, 4 et 5 pales. Lequel produit le plus ?</p>
+    
+
+<p>Pour le savoir, il faut mesurer, et bien mesurer. Aujourd’hui, chaque groupe fait une mesure au poste maquette ; toute la classe partage ensuite ses résultats. Sécurité : l’alimentation de l’éolienne se branche sur la prise du mur (230 V). Seul le professeur la branche et la débranche. On change un rotor seulement quand le ventilateur est arrêté.</p>
+    
+
+
+            
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 1 — Le protocole</h3>
+            
+<p>Ta mission : Tu vas comprendre le protocole de mesure de la tension produite par l’éolienne (document 1). On attend deux explications sur les règles du protocole.</p>
+    
+
+<div class="cours-table-wrapper"><table class="cours-table"><caption>Document 1 — Protocole de mesure</caption><thead><tr><th scope="col">Étape</th><th scope="col">Ce qu’on fait</th><th scope="col">Pourquoi</th></tr></thead><tbody><tr><td>1</td><td>Le professeur place le ventilateur à 20 cm de l’éolienne et le règle toujours à la même vitesse.</td><td>Pour que le vent soit le même pour tous les rotors.</td></tr><tr><td>2</td><td>Ventilateur arrêté, on monte le rotor à tester.</td><td>Sécurité : on ne touche jamais un rotor qui tourne.</td></tr><tr><td>3</td><td>On règle le multimètre sur la position V (tension continue).</td><td>Pour mesurer une tension en volts.</td></tr><tr><td>4</td><td>On allume le ventilateur et on attend 10 secondes.</td><td>Pour que la vitesse de rotation soit stable.</td></tr><tr><td>5</td><td>On lit la tension et on la note avec son unité. On recommence 3 fois.</td><td>Répéter permet de repérer une erreur et de faire une moyenne.</td></tr></tbody></table></div>
+    
+
+<blockquote>Réflexe brevet n° 8 : dans un test, je ne change qu’une seule chose à la fois (ici, le rotor). Tout le reste (distance, vitesse du ventilateur) reste identique.</blockquote>
+    
+
+<p>Rappel de la séance 6 : prévoir, tester, comparer.</p>
+    
+
+<ol><li>Lis le protocole du document 1.</li><li>Lis le réflexe n° 8 : une seule chose change.</li><li>Pour chaque règle, demande-toi ce qui se passerait sans elle.</li></ol>
+    
+
+<p>Pourquoi un protocole ? Tous les groupes mesurent de la même façon : on peut alors comparer leurs résultats.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>D’après le document 1, pourquoi le ventilateur reste-t-il toujours à 20 cm ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Pourquoi attend-on 10 secondes avant de lire la tension ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-tableau"><span>Pour t’entraîner — Dans le protocole, que fait-on de chaque élément ?</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th></tr></thead><tbody><tr><td>La tension produite</td><td></td></tr><tr><td>Le rotor</td><td></td></tr><tr><td>La vitesse du ventilateur</td><td></td></tr><tr><td>La distance du ventilateur (20 cm)</td><td></td></tr></tbody></table></div></li><li><span>Sur quelle position règle-t-on le multimètre pour mesurer la tension ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 2 — Mesurer (poste maquette)</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu connais le protocole. C’est le moment de mesurer au poste maquette, groupe par groupe.</p>
+    
+
+<p>Ta mission : Tu vas mesurer au poste maquette la tension produite par un rotor, puis exploiter des mesures d’exemple (document 2). On attend tes mesures avec leur unité, une moyenne et une explication.</p>
+    
+
+<p>Chaque groupe passe au poste maquette pour mesurer un rotor. Pendant ce temps, les autres groupes travaillent sur les questions. Les résultats de toute la classe sont écrits au tableau.</p>
+    
+
+<div class="cours-table-wrapper"><table class="cours-table"><caption>Document 2 — Exemple de mesures d’une autre classe (valeurs inventées pour l’exercice)</caption><thead><tr><th scope="col">Rotor</th><th scope="col">Mesure 1</th><th scope="col">Mesure 2</th><th scope="col">Mesure 3</th></tr></thead><tbody><tr><td>3 pales</td><td>1,8 V</td><td>1,9 V</td><td>1,7 V</td></tr><tr><td>4 pales</td><td>2,2 V</td><td>2,4 V</td><td>2,3 V</td></tr><tr><td>5 pales</td><td>2,1 V</td><td>2,0 V</td><td>2,2 V</td></tr></tbody></table></div>
+    
+
+<p>Rappel du réflexe brevet n° 5 : écris l’unité.</p>
+    
+
+<ol><li>Au poste maquette, suis le protocole et note tes trois mesures. Seul le professeur branche l’alimentation 230 V.</li><li>Pour la moyenne, additionne les trois valeurs et divise par 3.</li><li>Cherche pourquoi les mesures ne sont pas identiques.</li></ol>
+    
+
+<p>Pourquoi trois mesures ? Une mesure peut être un peu fausse ; la moyenne de plusieurs est plus fiable.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Recopie les trois mesures obtenues dans ta classe pour le rotor que ton groupe (ou un autre groupe) a mesuré, avec leur unité.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-calcul"><span>D’après le document 2, quelle est la moyenne des trois mesures du rotor à 4 pales ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> V</span></li><li><span>Dans le document 2, les trois mesures d’un même rotor ne sont pas identiques. Propose une raison.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-calcul"><span>Pour t’entraîner — D’après le document 2, quelle est la moyenne du rotor à 3 pales ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> V</span></li><li class="course-paper-calcul"><span>D’après le document 2, quelle est la moyenne du rotor à 5 pales ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> V</span></li><li class="course-paper-calcul"><span>Pour le rotor à 4 pales, quel est l’écart entre la plus grande et la plus petite mesure ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> V</span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 3 — Conclure prudemment</h3>
+            
+<p>Pourquoi on change d’exercice ? Les mesures sont faites. Il reste à conclure, sans aller trop vite.</p>
+    
+
+<p>Ta mission : Tu vas conclure prudemment sur le rotor qui produit le plus, avec le document 2. On attend une réponse justifiée par des valeurs.</p>
+    
+
+<ol><li>Compare les moyennes des trois rotors.</li><li>Désigne le plus élevé.</li><li>Justifie avec les valeurs et leur unité.</li></ol>
+    
+
+<p>Pourquoi « prudemment » ? Les écarts sont petits : il faut des valeurs pour pouvoir conclure.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>D’après le document 2, quel rotor produit la tension la plus élevée ? Justifie avec des valeurs.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Défi (facultatif) — Défi</h3>
+            
+<p>Un élève propose de mesurer en même temps un nouveau rotor ET une vitesse de ventilateur plus forte.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Pourquoi sa mesure ne permettra-t-elle pas de savoir si le nouveau rotor est meilleur ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Conclusion de ton travail</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu as suivi un protocole, mesuré et comparé. Il reste à répondre au problème de départ.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Réponds au problème du jour : comment mesurer correctement la tension produite pour comparer plusieurs rotors ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>À retenir</h3>
+            
+<ul><li>Le multimètre en voltmètre mesure une tension en volts (V).</li><li>Un protocole rend les mesures fiables et comparables ; on répète et on fait la moyenne.</li><li>Réflexe brevet n° 8 : je ne change qu’une seule chose à la fois.</li></ul>
+    
+
+
+            
+        </section>
+        
+    </article>
+</section>
 
     <fieldset id="course-answers" class="course-answer-fields" disabled>
         <legend>Réponses aux activités</legend>
@@ -544,7 +668,7 @@
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-steps.js?v=20261029-steps-1"></script>
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-progress.js"></script>
-
+<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-paper-version.js?v=20261022-paper-tab-1"></script>
 
 
 <script type="module" src="/tifsec-test-eleves/assets/js/eleve/student-theme.js"></script>

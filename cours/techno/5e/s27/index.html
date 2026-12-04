@@ -47,7 +47,7 @@
     
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-activites.css?v=20261125-calcul">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-layout.css?v=20261029-mission-1">
-    
+    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-paper-version.css?v=20261204-tableau">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-sauvegarde.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/collaboration.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/student-evaluation.css">
@@ -101,7 +101,7 @@
     <div class="course-save-panel course-toolbar">
         <p id="course-identity" hidden></p>
         <p id="course-save-status" role="status" aria-live="polite">Préparation de la séance…</p>
-        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
+        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-paper-toggle">Version papier</button><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
     </div>
     <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="true">
         <div class="course-group-heading"><h2 id="course-group-heading" tabindex="-1">Travailler ensemble</h2><button type="button" id="course-group-close">Revenir au cours</button></div>
@@ -202,6 +202,121 @@
     <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">J’ai compris l’objectif : commencer la première mission <span aria-hidden="true">→</span></a></nav>
 </header>
 
+<section id="course-paper-version" class="course-paper-version" hidden aria-labelledby="course-paper-title">
+    <article class="course-paper-sheet">
+        <header><p class="course-paper-class">Technologie — 5e</p><p class="course-paper-kicker">Cours et exercices — version papier</p><h2 id="course-paper-title"><span class="course-paper-number">Séance 27</span> — Calc n° 2 : 3, 4 ou 5 pales ?</h2><p>Tu réponds directement sur cette feuille. Les questions « Pour t’entraîner » sont à faire si tu as fini.</p></header>
+        
+        <section class="course-paper-section">
+            <h3>Pourquoi cette séance ?</h3>
+            
+<p>Problématique : Comment un tableur aide-t-il à comparer les rotors avec des moyennes et un graphique ?</p>
+    
+
+<p>En séance 26, tu as mesuré la tension produite par les rotors.</p>
+    
+
+<p>Aujourd’hui, tu traites ces mesures avec Calc : moyennes, graphique, conclusion. Ton fichier reste sur l’ordinateur ; sur le site, tu écris tes formules et tes résultats.</p>
+    
+
+
+            
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 1 — Saisir et calculer les moyennes</h3>
+            
+<p>Ta mission : Tu vas saisir dans Calc les mesures des trois rotors (séance 26) et faire calculer les moyennes. On attend la formule de E3 et la moyenne du rotor à 5 pales.</p>
+    
+
+<p>Utilise les mesures du document 2 de la séance 26 (valeurs inventées), rappelées ici :</p>
+    
+
+<div class="cours-table-wrapper"><table class="cours-table"><caption>Ce que tu dois obtenir dans Calc</caption><thead><tr><th scope="col"></th><th scope="col">A</th><th scope="col">B</th><th scope="col">C</th><th scope="col">D</th><th scope="col">E</th></tr></thead><tbody><tr><td>1</td><td>Rotor</td><td>Mesure 1 (V)</td><td>Mesure 2 (V)</td><td>Mesure 3 (V)</td><td>Moyenne (V)</td></tr><tr><td>2</td><td>3 pales</td><td>18</td><td>19</td><td>17</td><td></td></tr><tr><td>3</td><td>4 pales</td><td>22</td><td>24</td><td>23</td><td></td></tr><tr><td>4</td><td>5 pales</td><td>21</td><td>20</td><td>22</td><td></td></tr></tbody></table></div>
+    
+
+<ol><li>Ouvre Calc et enregistre sous 5e_S27_tonprenom.ods.</li><li>Recopie le tableau (sans la colonne E pour l’instant).</li><li>En E2, écris =MOYENNE(B2:D2) puis Entrée.</li><li>Recopie la formule vers le bas jusqu’à E4 avec la poignée (comme en séance 16).</li></ol>
+    
+
+<p>Exemple expliqué : =MOYENNE(B2:D2) additionne B2, C2 et D2 puis divise par 3. Pour le rotor à 3 pales : (1,8 + 1,9 + 1,7) ÷ 3 = 1,8 V.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Dans ta feuille Calc des rotors, écris la formule que tu as mise en E3.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-calcul"><span>Quelle moyenne le tableur affiche-t-il pour le rotor à 5 pales ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> V</span></li><li class="course-paper-calcul"><span>Pour t’entraîner — Fichier des six rotors : quelle moyenne Calc affiche-t-il pour le rotor à 2 pales ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> V</span></li><li class="course-paper-calcul"><span>Fichier des six rotors : quelle moyenne pour le rotor à 6 pales ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> V</span></li><li><span>Tu recopies =MOYENNE(B2:D2) de E2 jusqu’en E7. Quelle formule contient E7 ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 2 — Le graphique</h3>
+            
+<p>Pourquoi on change d’exercice ? Les moyennes sont calculées. Un graphique les rend faciles à comparer.</p>
+    
+
+<p>Ta mission : Tu vas tracer dans Calc le graphique en barres des moyennes des rotors. On attend le choix du type de graphique, son titre et le nom de son axe.</p>
+    
+
+<ol><li>Sélectionne les cellules A1 à A4, puis, en maintenant Ctrl, les cellules E1 à E4.</li><li>Menu Insertion &gt; Diagramme, choisis « Colonne » (barres verticales).</li><li>Donne un titre : Tension moyenne selon le nombre de pales.</li><li>Nomme l’axe vertical : Tension (V).</li><li>Enregistre (Ctrl + S).</li></ol>
+    
+
+<p>Un graphique sans titre ni unité est inutilisable : le lecteur ne sait pas ce qu’il regarde (réflexe n° 5).</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Pourquoi choisir un graphique en barres pour comparer les rotors ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Écris le titre de ton graphique et le nom de son axe vertical.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 3 — Conclure</h3>
+            
+<p>Pourquoi on change d’exercice ? Le graphique est prêt. Il reste à conclure, chiffres à l’appui.</p>
+    
+
+<p>Ta mission : Tu vas conclure, avec ton graphique, sur le nombre de pales qui produit le plus. On attend une réponse justifiée par les moyennes et une comparaison avec tes mesures.</p>
+    
+
+<p>Rappel des réflexes n° 4 et 5 : « car » + des valeurs avec leur unité.</p>
+    
+
+<ol><li>Lis la plus haute barre de ton graphique.</li><li>Compare les moyennes : plus de pales, est-ce toujours plus ?</li><li>Compare avec les mesures de ta classe (séance 26).</li></ol>
+    
+
+<p>Pourquoi comparer avec nos mesures ? Si deux séries de mesures donnent le même classement, la conclusion est plus sûre.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>D’après ton graphique, quel rotor produit la tension moyenne la plus élevée ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Plus de pales, est-ce toujours mieux ? Justifie avec les moyennes.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Nos propres mesures de la séance 26 donnent-elles le même classement ? Compare.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-calcul"><span>Pour t’entraîner — Fichier des six rotors : combien de pales a le rotor dont la barre est la plus haute ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span></span></li><li class="course-paper-calcul"><span>Fichier des six rotors : combien de rotors ont une moyenne d’au moins 2 V ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Défi (facultatif) — Défi : les vraies éoliennes</h3>
+            
+<p>Les grandes éoliennes ont presque toutes 3 pales.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Cherche ou propose une raison pour laquelle on ne met pas plus de pales sur les grandes éoliennes.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Conclusion de ton travail</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu as calculé, représenté et conclu. Il reste à répondre au problème de départ.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Réponds au problème du jour : comment un tableur aide-t-il à comparer les rotors ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>À retenir</h3>
+            
+<ul><li>=MOYENNE(B2:D2) calcule une moyenne.</li><li>Un graphique en barres compare des catégories ; il a un titre et des axes avec unité.</li><li>Plus de pales n’est pas toujours mieux : il faut mesurer pour le savoir.</li></ul>
+    
+
+
+            
+        </section>
+        
+    </article>
+</section>
 
     <fieldset id="course-answers" class="course-answer-fields" disabled>
         <legend>Réponses aux activités</legend>
@@ -544,7 +659,7 @@
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-steps.js?v=20261029-steps-1"></script>
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-progress.js"></script>
-
+<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-paper-version.js?v=20261022-paper-tab-1"></script>
 
 
 <script type="module" src="/tifsec-test-eleves/assets/js/eleve/student-theme.js"></script>

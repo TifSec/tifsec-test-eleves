@@ -47,7 +47,7 @@
     
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-activites.css?v=20261125-calcul">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-layout.css?v=20261029-mission-1">
-    
+    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-paper-version.css?v=20261204-tableau">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-sauvegarde.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/collaboration.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/student-evaluation.css">
@@ -101,7 +101,7 @@
     <div class="course-save-panel course-toolbar">
         <p id="course-identity" hidden></p>
         <p id="course-save-status" role="status" aria-live="polite">Préparation de la séance…</p>
-        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
+        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-paper-toggle">Version papier</button><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
     </div>
     <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="true">
         <div class="course-group-heading"><h2 id="course-group-heading" tabindex="-1">Travailler ensemble</h2><button type="button" id="course-group-close">Revenir au cours</button></div>
@@ -200,6 +200,112 @@
     <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">J’ai compris l’objectif : commencer la première mission <span aria-hidden="true">→</span></a></nav>
 </header>
 
+<section id="course-paper-version" class="course-paper-version" hidden aria-labelledby="course-paper-title">
+    <article class="course-paper-sheet">
+        <header><p class="course-paper-class">Technologie — 4e</p><p class="course-paper-kicker">Cours et exercices — version papier</p><h2 id="course-paper-title"><span class="course-paper-number">Séance 30</span> — Penser comme un ordinateur</h2><p>Tu réponds directement sur cette feuille. Les questions « Pour t’entraîner » sont à faire si tu as fini.</p></header>
+        
+        <section class="course-paper-section">
+            <h3>Pourquoi cette séance ?</h3>
+            
+<p>Problématique : Pourquoi un ordinateur a-t-il besoin d’instructions précises, dans un ordre précis ?</p>
+    
+
+<p>En 5e, tu as programmé un jeu Arcade avec des blocs.</p>
+    
+
+<p>Avant de programmer en 4e, tu apprends à écrire un algorithme. Aujourd’hui, sans ordinateur : un élève joue le robot.</p>
+    
+
+
+            
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 1 — Le robot humain (activité débranchée)</h3>
+            
+<p>Ta mission : Tu vas jouer au « robot humain » sur une grille de 5 × 5 cases tracée par le professeur : le robot ne connaît que trois instructions. On attend les quatre instructions qui mènent le robot à une case donnée.</p>
+    
+
+<ol><li>Le professeur trace une grille de 5 × 5 cases.</li><li>Un élève « robot » ne connaît que : AVANCER, TOURNER À DROITE, TOURNER À GAUCHE.</li><li>Un autre élève lui dicte les instructions pour atteindre une case.</li><li>Observe ce qui se passe quand une instruction manque.</li></ol>
+    
+
+<p>Pourquoi un robot humain ? Il montre qu’une machine fait exactement ce qu’on lui dit, ni plus ni moins.</p>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-tableau"><span>Le robot part en bas à gauche, regard vers le haut. Écris les 4 instructions pour aller 2 cases au-dessus et 1 à droite.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">N°</th><th scope="col">Instruction</th></tr></thead><tbody><tr><td>1</td><td></td></tr><tr><td>2</td><td></td></tr><tr><td>3</td><td></td></tr><tr><td>4</td><td></td></tr></tbody></table></div></li><li><span>Pour t’entraîner — Le robot part de A1, regard vers le haut. Il exécute : AVANCER, AVANCER, AVANCER, TOURNER À DROITE, AVANCER, AVANCER. Sur quelle case arrive-t-il ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Le robot part de A1, regard vers le haut. Il exécute : TOURNER À DROITE, AVANCER, AVANCER, TOURNER À GAUCHE, AVANCER. Sur quelle case arrive-t-il ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-calcul"><span>Le robot part de A1, regard vers le haut. Quel est le plus petit nombre d’instructions pour atteindre E5 ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 2 — Des instructions floues</h3>
+            
+<p>Pourquoi on change d’exercice ? Le robot n’exécute que des instructions précises.</p>
+    
+
+<p>Ta mission : Tu vas comprendre pourquoi une machine ne peut pas exécuter une instruction floue comme « Va vers la porte ». On attend une explication et le bon ordre d’une suite d’actions.</p>
+    
+
+<ol><li>Lis l’instruction « Va vers la porte ».</li><li>Demande-toi si le robot la connaît.</li><li>Réécris-la avec les instructions du robot (en imaginant la grille).</li></ol>
+    
+
+<p>Pourquoi être précis ? Un ordinateur ne devine jamais : une instruction floue ne peut pas être exécutée.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Pourquoi le robot ne peut-il pas exécuter « Va vers la porte » ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Dans quel ordre faire un sandwich ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Pour t’entraîner — Remets dans l’ordre l’algorithme « se brosser les dents ». Numérote les étapes dans le bon ordre : Prendre la brosse à dents ; Brosser les dents ; Rincer la brosse ; Mettre du dentifrice.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-tableau"><span>Ces instructions peuvent-elles être exécutées par le robot ? Réponds par « Oui » ou « Non, trop floue » et justifie.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th><th scope="col">Pourquoi ?</th></tr></thead><tbody><tr><td>Évite l’obstacle</td><td></td><td></td></tr><tr><td>Va un peu plus loin</td><td></td><td></td></tr><tr><td>AVANCER</td><td></td><td></td></tr><tr><td>TOURNER À GAUCHE</td><td></td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 3 — La boucle</h3>
+            
+<p>Pourquoi on change d’exercice ? Écrire des instructions répétées est long. Il y a plus court.</p>
+    
+
+<p>Ta mission : Tu vas raccourcir une suite d’instructions répétées avec une boucle RÉPÉTER. On attend l’algorithme avec la boucle et la figure que dessine le robot.</p>
+    
+
+<ol><li>Lis la suite d’instructions de la question.</li><li>Repère le groupe d’instructions qui se répète.</li><li>Réécris-la avec RÉPÉTER … FOIS.</li></ol>
+    
+
+<p>Pourquoi une boucle ? Elle évite de recopier : plus court, et moins d’erreurs.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Réécris avec une boucle : AVANCER, TOURNER À DROITE (4 fois de suite). Que dessine le robot ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-calcul"><span>Pour t’entraîner — RÉPÉTER 4 FOIS : AVANCER, AVANCER, TOURNER À DROITE. Combien d’instructions AVANCER le robot exécute-t-il en tout ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span></span></li><li><span>Le robot part de A1, regard vers le haut, et exécute : RÉPÉTER 4 FOIS : AVANCER, TOURNER À DROITE. Où est-il à la fin ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Défi (facultatif) — Pour aller plus loin</h3>
+            
+<p>On ajoute l’instruction SI MUR DEVANT ALORS TOURNER À DROITE.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Écris un algorithme qui fait suivre les murs au robot.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Conclusion de ton travail</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu penses comme un ordinateur. Il reste à répondre au problème de départ.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Réponds au problème du jour : pourquoi un ordinateur a-t-il besoin d’instructions précises, dans un ordre précis ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>À retenir</h3>
+            
+<ul><li>Algorithme : instructions précises, dans l’ordre.</li><li>Boucle : RÉPÉTER n FOIS.</li></ul>
+    
+
+
+            
+        </section>
+        
+    </article>
+</section>
 
     <fieldset id="course-answers" class="course-answer-fields" disabled>
         <legend>Réponses aux activités</legend>
@@ -562,7 +668,7 @@
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-steps.js?v=20261029-steps-1"></script>
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-progress.js"></script>
-
+<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-paper-version.js?v=20261022-paper-tab-1"></script>
 
 
 <script type="module" src="/tifsec-test-eleves/assets/js/eleve/student-theme.js"></script>

@@ -47,7 +47,7 @@
     
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-activites.css?v=20261125-calcul">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-layout.css?v=20261029-mission-1">
-    
+    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-paper-version.css?v=20261204-tableau">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-sauvegarde.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/collaboration.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/student-evaluation.css">
@@ -101,7 +101,7 @@
     <div class="course-save-panel course-toolbar">
         <p id="course-identity" hidden></p>
         <p id="course-save-status" role="status" aria-live="polite">Préparation de la séance…</p>
-        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
+        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-paper-toggle">Version papier</button><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
     </div>
     <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="true">
         <div class="course-group-heading"><h2 id="course-group-heading" tabindex="-1">Travailler ensemble</h2><button type="button" id="course-group-close">Revenir au cours</button></div>
@@ -200,6 +200,132 @@
     <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">J’ai compris l’objectif : commencer la première mission <span aria-hidden="true">→</span></a></nav>
 </header>
 
+<section id="course-paper-version" class="course-paper-version" hidden aria-labelledby="course-paper-title">
+    <article class="course-paper-sheet">
+        <header><p class="course-paper-class">Technologie — 3e</p><p class="course-paper-kicker">Cours et exercices — version papier</p><h2 id="course-paper-title"><span class="course-paper-number">Séance 30</span> — Des blocs au Python</h2><p>Tu réponds directement sur cette feuille. Les questions « Pour t’entraîner » sont à faire si tu as fini.</p></header>
+        
+        <section class="course-paper-section">
+            <h3>Pourquoi cette séance ?</h3>
+            
+<p>Problématique : Comment un programme en blocs s’écrit-il en Python ?</p>
+    
+
+<p>En séance 29, tu as créé une fonction en blocs.</p>
+    
+
+<p>Aujourd’hui, tu découvres que tes blocs s’écrivent aussi en Python, le langage de nombreux lycées et métiers.</p>
+    
+
+
+            
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 1 — Lire du Python</h3>
+            
+<p>Ta mission : Tu vas lire un court programme Python (ci-dessous), proche du jeu de la séance 29, et retrouver ses blocs. On attend le bloc qui correspond à chaque ligne.</p>
+    
+
+<pre class="cours-code"><code>score = 0
+
+def nouvelle_vague():
+    for i in range(3):
+        creer_ennemi()
+
+nouvelle_vague()
+if score &gt; 10:
+    game.splash(&quot;Bravo&quot;)</code></pre>
+    
+
+<p>Exemple expliqué : « for i in range(3): » répète 3 fois ce qui est décalé en dessous ; « def » crée une fonction.</p>
+    
+
+<ol><li>Lis le programme Python ci-dessous et l’exemple expliqué.</li><li>Pour chaque ligne qui finit par « : », cherche le bloc équivalent.</li><li>Repère les lignes décalées : elles sont « à l’intérieur ».</li></ol>
+    
+
+<p>Pourquoi Python ? C’est le langage étudié au lycée ; tu y retrouves exactement les mêmes idées que dans les blocs.</p>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-tableau"><span>Associe chaque ligne du programme Python à son bloc MakeCode.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Python</th><th scope="col">Bloc</th></tr></thead><tbody><tr><td>def nouvelle_vague():</td><td></td></tr><tr><td>for i in range(3):</td><td></td></tr><tr><td>if score &gt; 10:</td><td></td></tr></tbody></table></div></li><li class="course-paper-tableau"><span>Pour t’entraîner — Quel bloc MakeCode correspond à chaque ligne Python ?</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th></tr></thead><tbody><tr><td>if score &gt; 10:</td><td></td></tr><tr><td>def nouvelle_vague():</td><td></td></tr><tr><td>for i in range(3):</td><td></td></tr><tr><td>nouvelle_vague()</td><td></td></tr></tbody></table></div></li><li class="course-paper-calcul"><span>Le programme Python est exécuté une fois. Combien de fois creer_ennemi() est-elle exécutée ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span></span></li><li><span>Le score vaut 0 au début. Le message « Bravo » s’affiche-t-il ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 2 — L’indentation</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu sais associer Python et blocs. Regarde le rôle du décalage.</p>
+    
+
+<p>Ta mission : Tu vas comprendre le rôle de l’indentation (le décalage des lignes) en Python, sur le programme ci-dessus. On attend son rôle et l’effet d’une indentation oubliée.</p>
+    
+
+<ol><li>Regarde la ligne « creer_ennemi() » : elle est décalée de 4 espaces.</li><li>Demande-toi ce qui arriverait si elle ne l’était pas.</li><li>Réponds.</li></ol>
+    
+
+<p>Pourquoi le décalage compte-t-il ? En blocs, on voit qu’un bloc est « dans » une boucle ; en Python, c’est le décalage qui le dit.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Dans le programme Python ci-dessus, à quoi sert le décalage de la ligne « creer_ennemi() » ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Si on enlève le décalage de « creer_ennemi() », combien d’ennemis seront créés ? Pourquoi ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-tableau"><span>Pour t’entraîner — Combien d’ennemis sont créés ?</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th></tr></thead><tbody><tr><td>for i in range(4): puis creer_ennemi() décalé, puis creer_ennemi() non décalé</td><td></td></tr><tr><td>for i in range(5): puis creer_ennemi() décalé de 4 espaces</td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 3 — Modifier ton jeu en Python</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu comprends le décalage. Modifie maintenant ton propre jeu.</p>
+    
+
+<p>Ta mission : Tu vas modifier ton propre jeu de la séance 29 en Python, puis vérifier le changement dans les blocs. On attend la ligne modifiée et ce que tu observes.</p>
+    
+
+<ol><li>Ouvre ton jeu de la séance 29.</li><li>Clique sur l’onglet « Python » en haut.</li><li>Change le nombre d’ennemis de 3 à 5 dans range().</li><li>Reviens en blocs et vérifie que le bloc a changé.</li></ol>
+    
+
+<p>Pourquoi passer d’un mode à l’autre ? Tu vérifies que c’est bien le même programme, écrit de deux façons.</p>
+    
+
+<p>Ressource : MakeCode Arcade (gratuit, dans le navigateur) (https://arcade.makecode.com/)</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Dans ton jeu, quelle ligne Python as-tu modifiée, et qu’as-tu observé en revenant aux blocs ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Pour t’entraîner — Preuve de travail : dans ton jeu, en Python, quel mot apparaît au début de la ligne qui crée ta fonction ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>En passant de Python aux blocs après avoir écrit range(5), que montre le bloc « répéter » ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Défi (facultatif) — Pour aller plus loin</h3>
+            
+<p>Une erreur d’indentation empêche souvent le programme de fonctionner.</p>
+    
+
+<p>Ressource : MakeCode Arcade (gratuit, dans le navigateur) (https://arcade.makecode.com/)</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Supprime le décalage d’une ligne dans la boucle de ton jeu. Que se passe-t-il ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Conclusion de ton travail</h3>
+            
+<p>Pourquoi on change d’exercice ? Il reste à répondre au problème de départ.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Réponds au problème du jour : comment un programme en blocs s’écrit-il en Python ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>À retenir</h3>
+            
+<ul><li>Blocs et Python : même programme, écriture différente.</li><li>Python : def, for, if, « : » et indentation.</li></ul>
+    
+
+
+            
+        </section>
+        
+    </article>
+</section>
 
     <fieldset id="course-answers" class="course-answer-fields" disabled>
         <legend>Réponses aux activités</legend>
@@ -569,7 +695,7 @@ if score &gt; 10:
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-steps.js?v=20261029-steps-1"></script>
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-progress.js"></script>
-
+<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-paper-version.js?v=20261022-paper-tab-1"></script>
 
 
 <script type="module" src="/tifsec-test-eleves/assets/js/eleve/student-theme.js"></script>

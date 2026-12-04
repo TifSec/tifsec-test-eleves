@@ -47,7 +47,7 @@
     
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-activites.css?v=20261125-calcul">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-layout.css?v=20261029-mission-1">
-    
+    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-paper-version.css?v=20261204-tableau">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-sauvegarde.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/collaboration.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/student-evaluation.css">
@@ -101,7 +101,7 @@
     <div class="course-save-panel course-toolbar">
         <p id="course-identity" hidden></p>
         <p id="course-save-status" role="status" aria-live="polite">Préparation de la séance…</p>
-        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
+        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-paper-toggle">Version papier</button><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
     </div>
     <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="true">
         <div class="course-group-heading"><h2 id="course-group-heading" tabindex="-1">Travailler ensemble</h2><button type="button" id="course-group-close">Revenir au cours</button></div>
@@ -202,6 +202,133 @@
     <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">J’ai compris l’objectif : commencer la première mission <span aria-hidden="true">→</span></a></nav>
 </header>
 
+<section id="course-paper-version" class="course-paper-version" hidden aria-labelledby="course-paper-title">
+    <article class="course-paper-sheet">
+        <header><p class="course-paper-class">Technologie — 5e</p><p class="course-paper-kicker">Cours et exercices — version papier</p><h2 id="course-paper-title"><span class="course-paper-number">Séance 43</span> — Un panneau qui suit la lumière, à quoi bon ?</h2><p>Tu réponds directement sur cette feuille. Les questions « Pour t’entraîner » sont à faire si tu as fini.</p></header>
+        
+        <section class="course-paper-section">
+            <h3>Pourquoi cette séance ?</h3>
+            
+<p>Problématique : Pourquoi faire suivre la lumière à un panneau solaire, et quelle amélioration allons-nous apporter à notre tracker ?</p>
+    
+
+<p>En séance 9, tu as vu que la lampe solaire de jardin charge moins bien si son panneau est mal orienté. En séance 28, tu as choisi un panneau solaire pour la cuve.</p>
+    
+
+<p>Notre tracker solaire règle ce problème : il tourne vers la lumière. Pendant 6 séances, ton groupe va le rendre encore plus malin, en modifiant son programme. Le tracker est déjà monté : on améliore son comportement.</p>
+    
+
+
+            
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 1 — Pourquoi suivre la lumière ?</h3>
+            
+<p>Ta mission : Tu vas découvrir pourquoi le tracker fait suivre la lumière à son panneau, avec la démonstration et le document 1. On attend quand le tracker apporte le plus et une explication.</p>
+    
+
+<p>Démonstration : le professeur éclaire le tracker avec une lampe de poche et la déplace lentement. La tête du tracker tourne pour faire face à la lampe.</p>
+    
+
+<p>Un panneau reçoit le plus de lumière quand il est face à elle. S’il est de biais, la même lumière est étalée sur sa surface : il en reçoit moins.</p>
+    
+
+<div class="cours-table-wrapper"><table class="cours-table"><caption>Document 1 — Comparaison simplifiée</caption><thead><tr><th scope="col">Position du soleil</th><th scope="col">Panneau fixe (face au sud)</th><th scope="col">Panneau sur tracker</th></tr></thead><tbody><tr><td>Matin (à l’est)</td><td>Reçoit peu</td><td>Reçoit beaucoup</td></tr><tr><td>Midi (au sud)</td><td>Reçoit beaucoup</td><td>Reçoit beaucoup</td></tr><tr><td>Soir (à l’ouest)</td><td>Reçoit peu</td><td>Reçoit beaucoup</td></tr></tbody></table></div>
+    
+
+<ol><li>Observe la démonstration : la tête du tracker suit la lampe.</li><li>Lis le document 1.</li><li>Explique pourquoi un panneau face à la lumière produit plus.</li></ol>
+    
+
+<p>Pourquoi suivre la lumière ? La même lumière, reçue de face, est concentrée sur le panneau : il produit plus.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>D’après le document 1, quand le tracker apporte-t-il le plus par rapport à un panneau fixe ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Explique pourquoi un panneau orienté vers la lumière produit plus qu’un panneau de biais.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-tableau"><span>Pour t’entraîner — D’après le document 1, qui reçoit le plus de lumière ?</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th></tr></thead><tbody><tr><td>À midi</td><td></td></tr><tr><td>Le soir</td><td></td></tr><tr><td>Le matin</td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 2 — Choisir notre amélioration</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu as compris l’intérêt du tracker. Il fonctionne déjà, mais on peut le rendre plus malin.</p>
+    
+
+<p>Ta mission : Tu vas choisir avec ton groupe une amélioration du tracker parmi celles du document 2. On attend ton choix expliqué avec « car » et une explication sur l’amélioration C.</p>
+    
+
+<p>Le tracker fonctionne déjà : au démarrage, il cherche l’endroit le plus lumineux ; ensuite, il tourne vers le capteur le plus éclairé. Chaque groupe choisit une amélioration de son comportement :</p>
+    
+
+<div class="cours-table-wrapper"><table class="cours-table"><caption>Document 2 — Trois améliorations possibles</caption><thead><tr><th scope="col">Amélioration</th><th scope="col">Ce que le tracker fera de plus</th><th scope="col">Pourquoi c’est utile</th></tr></thead><tbody><tr><td>A — Mode nuit</td><td>Quand il fait très sombre, il se remet face à l’est (angle 20°).</td><td>Au lever du soleil, il est déjà bien orienté.</td></tr><tr><td>B — Afficher la direction</td><td>Il affiche une flèche sur les LED de la carte selon qu’il regarde à gauche ou à droite.</td><td>L’utilisateur voit tout de suite où il regarde.</td></tr><tr><td>C — Réagir moins souvent</td><td>Il ne bouge que si l’écart de lumière est plus grand, ou il attend plus longtemps entre deux mouvements.</td><td>Le moteur s’use moins et consomme moins.</td></tr></tbody></table></div>
+    
+
+<ol><li>Lis les trois améliorations du document 2.</li><li>Choisis-en une avec ton groupe.</li><li>Explique son utilité avec « car ».</li></ol>
+    
+
+<p>Pourquoi améliorer ? Le tracker marche déjà : votre amélioration doit le rendre plus utile ou plus économe.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Quelle amélioration ton groupe choisit-il ? Explique pourquoi elle est utile, avec « car ».</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Pour l’amélioration C, pourquoi faire bouger le tracker moins souvent économise-t-il de l’énergie ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-tableau"><span>Pour t’entraîner — Quelle amélioration du document 2 correspond à chaque description ?</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th></tr></thead><tbody><tr><td>Une flèche s’affiche sur les LED</td><td></td></tr><tr><td>Il économise l’énergie du servomoteur</td><td></td></tr><tr><td>Il se remet face à l’est quand il fait très sombre</td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 3 — Le planning du projet</h3>
+            
+<p>Pourquoi on change d’exercice ? Ton choix est fait. Un projet se mène avec un planning : le voici.</p>
+    
+
+<p>Ta mission : Tu vas lire le planning du projet tracker (document 3). On attend l’étape qui précède le test réel et l’intérêt du simulateur.</p>
+    
+
+<div class="cours-table-wrapper"><table class="cours-table"><caption>Document 3 — Planning fourni</caption><thead><tr><th scope="col">Séance</th><th scope="col">Tâche</th><th scope="col">Production</th></tr></thead><tbody><tr><td>43</td><td>Comprendre le besoin, choisir l’amélioration</td><td>Choix justifié</td></tr><tr><td>44</td><td>Comprendre comment est fait le tracker</td><td>Description des constituants et du programme</td></tr><tr><td>45</td><td>Programmer l’amélioration dans le simulateur</td><td>Programme modifié</td></tr><tr><td>46</td><td>Tester sur le vrai tracker</td><td>Résultats de tests</td></tr><tr><td>47</td><td>Préparer la revue de projet</td><td>Diaporama (Impress)</td></tr><tr><td>48</td><td>Revue de projet</td><td>Présentation orale</td></tr></tbody></table></div>
+    
+
+<p>La revue de projet est une présentation où l’on explique ce qu’on a voulu faire, ce qu’on a fait et ce qu’on a prouvé par des tests.</p>
+    
+
+<ol><li>Lis le planning séance par séance.</li><li>Repère l’étape juste avant le test sur le vrai tracker.</li><li>Explique pourquoi on passe par le simulateur.</li></ol>
+    
+
+<p>Pourquoi un planning ? Il montre où l’on va : chaque séance prépare la suivante.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>D’après le planning, que fait-on avant de tester sur le vrai tracker ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Pourquoi teste-t-on d’abord dans le simulateur avant d’envoyer le programme sur le vrai tracker ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-tableau"><span>Pour t’entraîner — D’après le planning, à quelle séance fait-on chaque tâche ?</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th></tr></thead><tbody><tr><td>Comprendre comment est fait le tracker</td><td></td></tr><tr><td>Programmer l’amélioration dans le simulateur</td><td></td></tr><tr><td>Tester sur le vrai tracker</td><td></td></tr><tr><td>Présenter la revue de projet</td><td></td></tr><tr><td>Préparer le diaporama</td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Défi (facultatif) — Défi</h3>
+            
+<p>Les grandes centrales solaires utilisent parfois des trackers.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Donne un inconvénient d’un tracker par rapport à un panneau fixe dans une grande centrale.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Conclusion de ton travail</h3>
+            
+<p>Pourquoi on change d’exercice ? Le projet est lancé. Il reste à répondre au problème de départ.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Réponds au problème du jour : pourquoi faire suivre la lumière à un panneau, et quelle amélioration allons-nous apporter à notre tracker ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>À retenir</h3>
+            
+<ul><li>Un tracker oriente le panneau vers la lumière : il capte plus d’énergie le matin et le soir.</li><li>Un projet : un besoin, un planning, des tests, une revue de projet.</li></ul>
+    
+
+
+            
+        </section>
+        
+    </article>
+</section>
 
     <fieldset id="course-answers" class="course-answer-fields" disabled>
         <legend>Réponses aux activités</legend>
@@ -535,7 +662,7 @@
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-steps.js?v=20261029-steps-1"></script>
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-progress.js"></script>
-
+<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-paper-version.js?v=20261022-paper-tab-1"></script>
 
 
 <script type="module" src="/tifsec-test-eleves/assets/js/eleve/student-theme.js"></script>

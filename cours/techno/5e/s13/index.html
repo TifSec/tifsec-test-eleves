@@ -47,7 +47,7 @@
     
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-activites.css?v=20261125-calcul">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-layout.css?v=20261029-mission-1">
-    
+    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-paper-version.css?v=20261204-tableau">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-sauvegarde.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/collaboration.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/student-evaluation.css">
@@ -101,7 +101,7 @@
     <div class="course-save-panel course-toolbar">
         <p id="course-identity" hidden></p>
         <p id="course-save-status" role="status" aria-live="polite">Préparation de la séance…</p>
-        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
+        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-paper-toggle">Version papier</button><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
     </div>
     <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="true">
         <div class="course-group-heading"><h2 id="course-group-heading" tabindex="-1">Travailler ensemble</h2><button type="button" id="course-group-close">Revenir au cours</button></div>
@@ -204,6 +204,144 @@
     <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">J’ai compris l’objectif : commencer la première mission <span aria-hidden="true">→</span></a></nav>
 </header>
 
+<section id="course-paper-version" class="course-paper-version" hidden aria-labelledby="course-paper-title">
+    <article class="course-paper-sheet">
+        <header><p class="course-paper-class">Technologie — 5e</p><p class="course-paper-kicker">Cours et exercices — version papier</p><h2 id="course-paper-title"><span class="course-paper-number">Séance 13</span> — Où sont rangés mes fichiers, et qui peut les voir ?</h2><p>Tu réponds directement sur cette feuille. Les questions « Pour t’entraîner » sont à faire si tu as fini.</p></header>
+        
+        <section class="course-paper-section">
+            <h3>Pourquoi cette séance ?</h3>
+            
+<p>Problématique : Comment ranger ses fichiers pour les retrouver, et qui a le droit de les lire ou de les modifier ?</p>
+    
+
+<p>En séance 11, tu as enregistré ta fiche dans ton dossier personnel sous le nom 5e_S11_tonprenom.odt.</p>
+    
+
+<p>Bien ranger ses fichiers, c’est pouvoir les retrouver. Savoir qui peut les lire, c’est protéger ses informations. Aujourd’hui, tu apprends les deux.</p>
+    
+
+
+            
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 1 — L’arborescence : un arbre de dossiers</h3>
+            
+<p>Ta mission : Tu vas découvrir comment sont rangés les fichiers dans un ordinateur, à partir de l’arborescence de Léa. On attend le chemin complet d’un fichier et l’intérêt de bien ranger.</p>
+    
+
+<p>Un dossier peut contenir des fichiers et d’autres dossiers. Cet ensemble ressemble à un arbre à l’envers : c’est l’arborescence.</p>
+    
+
+<pre class="cours-code"><code>Documents
+└── Technologie
+    ├── Séquence 1
+    │   └── 5e_S11_lea.odt
+    └── Photos
+        └── lampe_led.png</code></pre>
+    
+
+<p>Exemple expliqué : le chemin du fichier de Léa est Documents &gt; Technologie &gt; Séquence 1 &gt; 5e_S11_lea.odt. On part du dossier le plus grand et on descend jusqu’au fichier.</p>
+    
+
+<ol><li>Lis l’exemple : le chemin du fichier de Léa.</li><li>Pars du dossier « Documents » et descends jusqu’au fichier lampe_led.png.</li><li>Écris chaque dossier séparé par « &gt; ».</li></ol>
+    
+
+<p>Pourquoi un chemin ? Il dit exactement où se trouve un fichier, comme une adresse.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Écris le chemin complet du fichier lampe_led.png, comme dans l’exemple.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Pourquoi ranger ses fichiers dans des dossiers bien nommés ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Pour t’entraîner — Remets dans l’ordre le chemin du fichier « exposé.odt », rangé dans Documents, puis Technologie, puis Séquence 2. Numérote les étapes dans le bon ordre : Séquence 2 ; Documents ; exposé.odt ; Technologie.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Quel chemin est correct ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 2 — L’extension dit le type de fichier</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu sais où sont rangés les fichiers. Leur nom donne aussi un indice sur leur contenu : l’extension.</p>
+    
+
+<p>Ta mission : Tu vas apprendre à reconnaître le type d’un fichier grâce à son extension (les lettres après le point). On attend le type de chaque fichier du tableau.</p>
+    
+
+<p>La fin du nom d’un fichier, après le point, s’appelle l’extension. Elle indique le type de fichier et le logiciel qui l’ouvre.</p>
+    
+
+<div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Extension</th><th scope="col">Type de fichier</th><th scope="col">Exemple de logiciel</th></tr></thead><tbody><tr><td>.odt ou .docx</td><td>Texte</td><td>Writer, Word</td></tr><tr><td>.ods ou .xlsx</td><td>Tableur</td><td>Calc, Excel</td></tr><tr><td>.png ou .jpg</td><td>Image</td><td>Visionneuse de photos</td></tr><tr><td>.mp3</td><td>Son</td><td>Lecteur de musique</td></tr><tr><td>.mp4</td><td>Vidéo</td><td>Lecteur vidéo</td></tr><tr><td>.csv</td><td>Données en tableau (texte simple)</td><td>Calc, Excel</td></tr></tbody></table></div>
+    
+
+<ol><li>Lis le tableau des extensions.</li><li>Pour chaque fichier, repère les lettres après le dernier point.</li><li>Écris le type qui correspond.</li></ol>
+    
+
+<p>Pourquoi l’extension ? L’ordinateur s’en sert pour choisir le logiciel qui ouvre le fichier.</p>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-tableau"><span>Écris le type de chaque fichier : texte, tableur, image, son ou vidéo.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Fichier</th><th scope="col">Type</th></tr></thead><tbody><tr><td>vacances.jpg</td><td></td></tr><tr><td>releves_pluie.ods</td><td></td></tr><tr><td>expose.odt</td><td></td></tr><tr><td>chanson.mp3</td><td></td></tr></tbody></table></div></li><li class="course-paper-tableau"><span>Pour t’entraîner — Quel est le type de chaque fichier ?</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th></tr></thead><tbody><tr><td>notes.ods</td><td></td></tr><tr><td>vacances.mp4</td><td></td></tr><tr><td>schema.jpg</td><td></td></tr><tr><td>meteo.csv</td><td></td></tr><tr><td>chanson.mp3</td><td></td></tr><tr><td>exposé.docx</td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 3 — Qui peut lire, qui peut modifier ?</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu sais où sont les fichiers. Mais une information ne doit pas être lue ou modifiée par n’importe qui : il existe des droits.</p>
+    
+
+<p>Ta mission : Tu vas étudier qui peut lire ou modifier les informations de notre site de cours, à partir du document 1. On attend des réponses tirées du document et la bonne réaction face à une demande de mot de passe.</p>
+    
+
+<p>Lire un fichier, c’est le voir. Écrire (modifier), c’est le changer. On donne ces droits seulement aux personnes qui en ont besoin.</p>
+    
+
+<p>Notre site de cours est un système d’information : il range et partage des informations entre élèves et professeur.</p>
+    
+
+<div class="cours-table-wrapper"><table class="cours-table"><caption>Document 1 — Qui fait quoi sur notre site de cours</caption><thead><tr><th scope="col">Information sur le site</th><th scope="col">Qui peut la lire ?</th><th scope="col">Qui peut la modifier ?</th></tr></thead><tbody><tr><td>Le cours d’une séance</td><td>Les élèves de la classe et le professeur</td><td>Le professeur (il écrit le cours)</td></tr><tr><td>Ta copie (tes réponses)</td><td>Toi, les membres de ton groupe et ton professeur</td><td>Toi et ton groupe, tant que la copie n’est pas terminée</td></tr><tr><td>Le corrigé de la séance</td><td>Seulement le professeur</td><td>Le professeur</td></tr></tbody></table></div>
+    
+
+<p>Rappel du réflexe brevet n° 2 : commence par « D’après le document 1… ».</p>
+    
+
+<ol><li>Lis la différence entre lire et modifier.</li><li>Lis le document 1 : qui fait quoi sur le site.</li><li>Commence tes réponses par « D’après le document 1… ».</li></ol>
+    
+
+<p>Pourquoi des droits ? Chacun ne voit et ne modifie que ce dont il a besoin : c’est ce qui protège tes copies et tes notes.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>D’après le document 1, qui peut lire le corrigé d’une séance ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>D’après le document 1, explique pourquoi un élève ne peut pas modifier la copie d’un autre élève.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Ton voisin te demande ton mot de passe pour « juste vérifier une réponse ». Que réponds-tu ? Explique pourquoi.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-tableau"><span>Pour t’entraîner — D’après le document 1, qui peut faire chaque action ?</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th></tr></thead><tbody><tr><td>Lire ta copie</td><td></td></tr><tr><td>Lire le corrigé</td><td></td></tr><tr><td>Modifier le cours</td><td></td></tr><tr><td>Lire le cours d’une séance</td><td></td></tr></tbody></table></div></li><li class="course-paper-tableau"><span>Ces mots de passe sont-ils bien protégés ? Réponds par « Bien protégé » ou « Mal protégé » et justifie.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th><th scope="col">Pourquoi ?</th></tr></thead><tbody><tr><td>Je ne le donne à personne, même pour « vérifier »</td><td></td><td></td></tr><tr><td>Je le prête à mon meilleur ami</td><td></td><td></td></tr><tr><td>Je le garde pour moi</td><td></td><td></td></tr><tr><td>Je l’écris sur un papier collé à l’écran</td><td></td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Défi (facultatif) — Range ton dossier</h3>
+            
+<p>Le professeur peut te laisser ranger ton dossier personnel.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Propose une arborescence pour ranger tes fichiers de technologie de l’année (au moins trois dossiers). Écris-la avec des « &gt; ».</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Conclusion de ton travail</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu as appris à ranger, à reconnaître les types de fichiers et à connaître les droits. Il reste à répondre au problème de départ.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Réponds au problème du jour : comment ranger ses fichiers pour les retrouver, et qui a le droit de les lire ou de les modifier ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>À retenir</h3>
+            
+<ul><li>Arborescence : des dossiers qui contiennent des fichiers et d’autres dossiers ; un chemin part du plus grand dossier.</li><li>L’extension indique le type de fichier.</li><li>Droits de lecture (voir) et d’écriture (modifier) : seulement pour ceux qui en ont besoin. Un mot de passe ne se prête pas.</li></ul>
+    
+
+
+            
+        </section>
+        
+    </article>
+</section>
 
     <fieldset id="course-answers" class="course-answer-fields" disabled>
         <legend>Réponses aux activités</legend>
@@ -630,7 +768,7 @@
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-steps.js?v=20261029-steps-1"></script>
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-progress.js"></script>
-
+<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-paper-version.js?v=20261022-paper-tab-1"></script>
 
 
 <script type="module" src="/tifsec-test-eleves/assets/js/eleve/student-theme.js"></script>

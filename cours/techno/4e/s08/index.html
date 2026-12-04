@@ -47,7 +47,7 @@
     
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-activites.css?v=20261125-calcul">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-layout.css?v=20261029-mission-1">
-    
+    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-paper-version.css?v=20261204-tableau">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-sauvegarde.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/collaboration.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/student-evaluation.css">
@@ -101,7 +101,7 @@
     <div class="course-save-panel course-toolbar">
         <p id="course-identity" hidden></p>
         <p id="course-save-status" role="status" aria-live="polite">Préparation de la séance…</p>
-        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
+        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-paper-toggle">Version papier</button><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
     </div>
     <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="true">
         <div class="course-group-heading"><h2 id="course-group-heading" tabindex="-1">Travailler ensemble</h2><button type="button" id="course-group-close">Revenir au cours</button></div>
@@ -202,6 +202,151 @@
     <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">J’ai compris l’objectif : commencer la première mission <span aria-hidden="true">→</span></a></nav>
 </header>
 
+<section id="course-paper-version" class="course-paper-version" hidden aria-labelledby="course-paper-title">
+    <article class="course-paper-sheet">
+        <header><p class="course-paper-class">Technologie — 4e</p><p class="course-paper-kicker">Cours et exercices — version papier</p><h2 id="course-paper-title"><span class="course-paper-number">Séance 8</span> — Comment protéger un compte ?</h2><p>Tu réponds directement sur cette feuille.</p></header>
+        
+        <section class="course-paper-section">
+            <h3>Pourquoi cette séance ?</h3>
+            
+<p>Problématique : Comment un site sait-il que c’est bien moi, et comment protéger mes comptes ?</p>
+    
+
+<p>En 5e, tu as vu qui peut lire ou modifier une information (droits) et que ton compte du site de cours protège tes réponses.</p>
+    
+
+<p>En 4e, tu vas plus loin : comment le site vérifie qui tu es, et comment ajouter une deuxième protection.</p>
+    
+
+
+            
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 1 — Identifier ou authentifier ?</h3>
+            
+<p>Ta mission : Tu vas apprendre la différence entre s’identifier et s’authentifier, à partir de l’exemple du site de cours. On attend, pour chaque élément du tableau, le bon mot.</p>
+    
+
+<p>Exemple expliqué : sur le site de cours, ton adresse e-mail t’identifie (elle dit qui tu prétends être) ; ton mot de passe t’authentifie (il prouve que c’est bien toi).</p>
+    
+
+<ol><li>Lis l’exemple expliqué.</li><li>Pour chaque élément du tableau, demande-toi : dit-il qui je suis, ou le prouve-t-il ?</li><li>Écris « identification » ou « authentification ».</li></ol>
+    
+
+<p>Pourquoi deux étapes ? Tout le monde peut connaître ton identifiant ; seule la preuve (mot de passe, code) montre que c’est vraiment toi.</p>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-tableau"><span>Pour chaque élément, écris « identification » ou « authentification ».</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Élément</th><th scope="col">Rôle</th></tr></thead><tbody><tr><td>Nom d’utilisateur</td><td></td></tr><tr><td>Mot de passe</td><td></td></tr><tr><td>Code reçu par SMS</td><td></td></tr><tr><td>Empreinte digitale</td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 2 — Un mot de passe solide</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu sais comment le site te reconnaît. Le mot de passe reste la première protection.</p>
+    
+
+<p>Ta mission : Tu vas comparer la solidité de mots de passe (document 1) et apprendre la méthode des phrases. On attend le mot de passe le plus solide et un exemple inventé (jamais ton vrai mot de passe).</p>
+    
+
+<p>Méthode des phrases : « Mon chat Tigrou a 3 ans et adore le lait ! » → « McTa3aeall! »</p>
+    
+
+<div class="cours-table-wrapper"><table class="cours-table"><caption>Document 1</caption><thead><tr><th scope="col">Mot de passe</th><th scope="col">Longueur</th><th scope="col">Types de caractères</th></tr></thead><tbody><tr><td>soleil</td><td>6</td><td>minuscules</td></tr><tr><td>Soleil2012</td><td>10</td><td>minuscules, majuscule, chiffres</td></tr><tr><td>McTa3aeall!</td><td>11</td><td>minuscules, majuscules, chiffre, symbole</td></tr></tbody></table></div>
+    
+
+<ol><li>Lis la méthode des phrases.</li><li>Invente une phrase que tu retiendras (pas un vrai mot de passe !).</li><li>Garde la première lettre de chaque mot, les chiffres et la ponctuation.</li><li>Compare avec le document 1.</li></ol>
+    
+
+<p>Pourquoi une phrase ? Elle donne un mot de passe long et varié, mais facile à retenir : on n’a pas besoin de l’écrire sur un papier.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>D’après le document 1, quel mot de passe est le plus solide ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Écris ta phrase inventée et le mot de passe obtenu avec la méthode.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 3 — La double authentification</h3>
+            
+<p>Pourquoi on change d’exercice ? Un mot de passe peut être volé. Il existe une deuxième protection.</p>
+    
+
+<p>Ta mission : Tu vas comprendre la double authentification à partir du principe expliqué ci-dessous. On attend une explication de la protection qu’elle apporte et la bonne réaction face à une demande de code.</p>
+    
+
+<p>Avec la double authentification, après le mot de passe, le site envoie un code sur ton téléphone, valable quelques minutes.</p>
+    
+
+<ol><li>Lis le principe ci-dessous.</li><li>Imagine qu’un pirate connaît ton mot de passe : que lui manque-t-il ?</li><li>Réponds aux deux questions.</li></ol>
+    
+
+<p>Pourquoi deux preuves ? Même si l’une est volée, le pirate n’a pas l’autre : ton compte reste protégé.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Un pirate a volé ton mot de passe. Explique pourquoi la double authentification l’empêche d’entrer.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Quelqu’un t’appelle en disant travailler pour le site et te demande le code reçu par SMS. Que fais-tu ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 4 — Je m’entraîne</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu as compris la méthode. Applique-la seul sur un cas nouveau.</p>
+    
+
+<p>Ta mission : Tu vas appliquer seul ce que tu as appris sur un cas nouveau : un faux message reçu par Léa (document 1, inventé). On attend trois indices de l’hameçonnage et ce que Léa doit faire.</p>
+    
+
+<h4>Document 1 — Un message reçu par Léa (inventé)</h4>
+    
+
+<blockquote>De : support-ent@ent-colleges-gratuit.com
+Objet : URGENT ! Ton compte sera supprimé dans 1 heure
+Bonjour, ton compte ENT a un problème. Clique vite ici et écris ton identifiant et ton mot de passe pour le garder : http://ent-connexion-verif.biz</blockquote>
+    
+
+<ol><li>Lis le message reçu par Léa (document 1).</li><li>Cherche trois indices : l’expéditeur, le lien, le ton du message.</li><li>Dis ce que Léa doit faire.</li></ol>
+    
+
+<p>Pourquoi s’entraîner sur ce message ? L’hameçonnage est le piège le plus courant pour voler un mot de passe : même le meilleur mot de passe ne protège pas si on le donne.</p>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-tableau"><span>D’après le document 1, relève trois indices qui montrent que ce message est un piège.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Indice</th><th scope="col">Ce que je relève</th></tr></thead><tbody><tr><td>Expéditeur</td><td></td></tr><tr><td>Lien</td><td></td></tr><tr><td>Ton du message</td><td></td></tr></tbody></table></div></li><li><span>Que doit faire Léa ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Défi (facultatif) — Pour aller plus loin</h3>
+            
+<p>Un gestionnaire de mots de passe retient tous tes mots de passe derrière un seul mot de passe maître.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Quel est l’avantage et le risque d’un gestionnaire de mots de passe ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Conclusion de ton travail</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu as compris comment un compte est protégé. Il reste à répondre au problème de départ.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Réponds au problème du jour : comment un site sait-il que c’est bien toi, et comment protéger tes comptes ? Cite au moins trois protections.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>À retenir</h3>
+            
+<ul><li>Identifier (qui je suis) ≠ authentifier (je le prouve).</li><li>Double authentification : deux preuves ; on ne donne jamais un code reçu.</li></ul>
+    
+
+
+            
+        </section>
+        
+    </article>
+</section>
 
     <fieldset id="course-answers" class="course-answer-fields" disabled>
         <legend>Réponses aux activités</legend>
@@ -723,7 +868,7 @@ Bonjour, ton compte ENT a un problème. Clique vite ici et écris ton identifian
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-steps.js?v=20261029-steps-1"></script>
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-progress.js"></script>
-
+<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-paper-version.js?v=20261022-paper-tab-1"></script>
 
 
 <script type="module" src="/tifsec-test-eleves/assets/js/eleve/student-theme.js"></script>

@@ -47,7 +47,7 @@
     
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-activites.css?v=20261125-calcul">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-layout.css?v=20261029-mission-1">
-    
+    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-paper-version.css?v=20261204-tableau">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-sauvegarde.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/collaboration.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/student-evaluation.css">
@@ -101,7 +101,7 @@
     <div class="course-save-panel course-toolbar">
         <p id="course-identity" hidden></p>
         <p id="course-save-status" role="status" aria-live="polite">Préparation de la séance…</p>
-        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
+        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-paper-toggle">Version papier</button><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
     </div>
     <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="true">
         <div class="course-group-heading"><h2 id="course-group-heading" tabindex="-1">Travailler ensemble</h2><button type="button" id="course-group-close">Revenir au cours</button></div>
@@ -200,6 +200,121 @@
     <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">J’ai compris l’objectif : commencer la première mission <span aria-hidden="true">→</span></a></nav>
 </header>
 
+<section id="course-paper-version" class="course-paper-version" hidden aria-labelledby="course-paper-title">
+    <article class="course-paper-sheet">
+        <header><p class="course-paper-class">Technologie — 4e</p><p class="course-paper-kicker">Cours et exercices — version papier</p><h2 id="course-paper-title"><span class="course-paper-number">Séance 34</span> — Pourquoi mon jeu bugue-t-il ?</h2><p>Tu réponds directement sur cette feuille. Les questions « Pour t’entraîner » sont à faire si tu as fini.</p></header>
+        
+        <section class="course-paper-section">
+            <h3>Pourquoi cette séance ?</h3>
+            
+<p>Problématique : Comment trouver et corriger un bug dans un programme ?</p>
+    
+
+<p>En séances 31 à 33, tu as programmé ton jeu.</p>
+    
+
+<p>Aujourd’hui, tu chasses les bugs. C’est le bilan de la séquence.</p>
+    
+
+
+            
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 1 — La méthode</h3>
+            
+<p>Ta mission : Tu vas apprendre une méthode pour trouver un bug, à partir de trois bugs fréquents du jeu « Récolte » (document 1). On attend ce que tu vérifies en premier et pourquoi on ne change qu’une chose à la fois.</p>
+    
+
+<div class="cours-table-wrapper"><table class="cours-table"><caption>Document 1</caption><thead><tr><th scope="col">Bug</th><th scope="col">Cause probable</th></tr></thead><tbody><tr><td>Le score augmente de 2</td><td>Deux blocs de chevauchement identiques</td></tr><tr><td>Les fruits ne tombent pas</td><td>vy à 0 ou bloc « à chaque » absent</td></tr><tr><td>Le panier sort de l’écran</td><td>« rester à l’écran » non activé</td></tr></tbody></table></div>
+    
+
+<ul><li>1. Reproduire le bug.</li><li>2. Trouver le bloc concerné.</li><li>3. Faire une hypothèse.</li><li>4. Modifier une seule chose.</li><li>5. Retester.</li></ul>
+    
+
+<ol><li>Lis le document 1 : trois bugs fréquents.</li><li>Lis la méthode en 5 étapes.</li><li>Applique-la au premier bug.</li></ol>
+    
+
+<p>Pourquoi une méthode ? Corriger au hasard crée souvent de nouveaux bugs.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Le score augmente de 2 par fruit. Que vérifies-tu en premier ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Pourquoi ne modifier qu’une seule chose avant de retester ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Pour t’entraîner — Remets dans l’ordre la méthode pour déboguer. Numérote les étapes dans le bon ordre : Modifier une seule chose ; Reproduire le bug ; Faire une hypothèse ; Trouver le bloc concerné ; Retester.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-tableau"><span>D’après le document 1, quelle est la cause probable de chaque bug ?</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th></tr></thead><tbody><tr><td>Le score augmente de 2</td><td></td></tr><tr><td>Le panier sort de l’écran</td><td></td></tr><tr><td>Les fruits ne tombent pas</td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 2 — Faire tester</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu connais la méthode. Un autre regard aide.</p>
+    
+
+<p>Ta mission : Tu vas faire tester ton jeu « Récolte » par un camarade, puis corriger les bugs qu’il a trouvés. On attend deux bugs réels et leur correction.</p>
+    
+
+<ol><li>Échange ton poste avec un camarade pendant 5 minutes.</li><li>Il joue et note les bugs.</li><li>Reprends ton poste et corrige avec la méthode.</li></ol>
+    
+
+<p>Pourquoi un testeur ? Le programmeur sait comment son jeu « devrait » marcher : il ne pense pas à jouer autrement.</p>
+    
+
+<p>Ressource : MakeCode Arcade (gratuit, dans le navigateur) (https://arcade.makecode.com/)</p>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-tableau"><span>Note deux bugs trouvés par ton testeur dans ton jeu « Récolte », et leur correction.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Bug observé</th><th scope="col">Correction</th></tr></thead><tbody><tr><td></td><td></td></tr><tr><td></td><td></td></tr></tbody></table></div></li><li class="course-paper-tableau"><span>Pour t’entraîner — Nouveaux bugs : quelle est la cause probable ?</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th></tr></thead><tbody><tr><td>Les fruits tombent tous au même endroit</td><td></td></tr><tr><td>Le panier monte et descend</td><td></td></tr><tr><td>On ne perd jamais de vie</td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 3 — Vérifier la correction</h3>
+            
+<p>Pourquoi on change d’exercice ? Les bugs sont corrigés. Vérifie.</p>
+    
+
+<p>Ta mission : Tu vas vérifier que tes corrections n’ont rien cassé d’autre dans ton jeu. On attend la description de ta vérification.</p>
+    
+
+<ol><li>Rejoue la situation qui provoquait le bug.</li><li>Vérifie que le bug a disparu.</li><li>Vérifie que le reste du jeu marche encore.</li></ol>
+    
+
+<p>Pourquoi revérifier tout le jeu ? Une correction peut casser autre chose : c’est pour ça qu’on reteste.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Comment as-tu vérifié que ta correction n’a rien cassé d’autre ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Pour t’entraîner — Tu as corrigé le bug « score + 2 ». Que fais-tu ensuite ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Défi (facultatif) — Pour aller plus loin</h3>
+            
+<p>Certains bugs n’arrivent que rarement.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Pourquoi un bug rare est-il difficile à corriger ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Conclusion de ton travail</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu as débogué ton jeu. Il reste à répondre au problème de départ.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Réponds au problème du jour : comment trouver et corriger un bug ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>À retenir</h3>
+            
+<ul><li>Déboguer : reproduire, isoler, hypothèse, une modification, retester.</li></ul>
+    
+
+
+            
+        </section>
+        
+    </article>
+</section>
 
     <fieldset id="course-answers" class="course-answer-fields" disabled>
         <legend>Réponses aux activités</legend>
@@ -539,7 +654,7 @@
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-steps.js?v=20261029-steps-1"></script>
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-progress.js"></script>
-
+<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-paper-version.js?v=20261022-paper-tab-1"></script>
 
 
 <script type="module" src="/tifsec-test-eleves/assets/js/eleve/student-theme.js"></script>

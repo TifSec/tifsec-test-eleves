@@ -47,7 +47,7 @@
     
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-activites.css?v=20261125-calcul">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-layout.css?v=20261029-mission-1">
-    
+    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-paper-version.css?v=20261204-tableau">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-sauvegarde.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/collaboration.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/student-evaluation.css">
@@ -101,7 +101,7 @@
     <div class="course-save-panel course-toolbar">
         <p id="course-identity" hidden></p>
         <p id="course-save-status" role="status" aria-live="polite">Préparation de la séance…</p>
-        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
+        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-paper-toggle">Version papier</button><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
     </div>
     <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="true">
         <div class="course-group-heading"><h2 id="course-group-heading" tabindex="-1">Travailler ensemble</h2><button type="button" id="course-group-close">Revenir au cours</button></div>
@@ -200,6 +200,149 @@
     <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">J’ai compris l’objectif : commencer la première mission <span aria-hidden="true">→</span></a></nav>
 </header>
 
+<section id="course-paper-version" class="course-paper-version" hidden aria-labelledby="course-paper-title">
+    <article class="course-paper-sheet">
+        <header><p class="course-paper-class">Technologie — 5e</p><p class="course-paper-kicker">Cours et exercices — version papier</p><h2 id="course-paper-title"><span class="course-paper-number">Séance 44</span> — Comment est fait le tracker ?</h2><p>Tu réponds directement sur cette feuille. Les questions « Pour t’entraîner » sont à faire si tu as fini.</p></header>
+        
+        <section class="course-paper-section">
+            <h3>Pourquoi cette séance ?</h3>
+            
+<p>Problématique : Quels constituants permettent au tracker de suivre la lumière, et comment son programme les utilise-t-il ?</p>
+    
+
+<p>En séance 43, ton groupe a choisi une amélioration.</p>
+    
+
+<p>Pour modifier le tracker, il faut d’abord comprendre comment il est fait et comment son programme fonctionne : c’est le travail du jour.</p>
+    
+
+
+            
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 1 — Les constituants (poste maquette)</h3>
+            
+<p>Ta mission : Tu vas observer le tracker (au poste maquette ou avec le document 1) et trouver la fonction de chacun de ses constituants. On attend une fonction par constituant.</p>
+    
+
+<p>Chaque groupe passe au poste maquette pour observer le tracker (sans rien débrancher). Les autres travaillent avec le document 1.</p>
+    
+
+<div class="cours-table-wrapper"><table class="cours-table"><caption>Document 1 — Les constituants du tracker</caption><thead><tr><th scope="col">Constituant</th><th scope="col">Rôle</th></tr></thead><tbody><tr><td>Capteur de lumière gauche (Grove)</td><td>Mesure la lumière à gauche.</td></tr><tr><td>Capteur de lumière droit (Grove)</td><td>Mesure la lumière à droite.</td></tr><tr><td>Carte micro:bit V1 et son shield Grove</td><td>Lit les capteurs, exécute le programme et commande le servomoteur.</td></tr><tr><td>Servomoteur (Grove)</td><td>Fait tourner la tête à un angle précis (de 20° à 160°).</td></tr><tr><td>Petit panneau solaire (de lampe de jardin)</td><td>Produit de l’électricité à partir de la lumière.</td></tr><tr><td>Socle et tête imprimés en 3D</td><td>Supportent et protègent les constituants.</td></tr></tbody></table></div>
+    
+
+<ol><li>Observe le tracker sans rien débrancher (ou lis le document 1).</li><li>Pour chaque constituant, demande-toi : capte-t-il, décide-t-il, agit-il, ou convertit-il l’énergie ?</li><li>Écris sa fonction.</li></ol>
+    
+
+<p>Pourquoi les fonctions ? Pour modifier le programme, il faut savoir quel constituant fait quoi.</p>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-tableau"><span>Pour chaque constituant du tracker (document 1), écris sa fonction : acquérir, traiter, communiquer (agir) ou convertir l’énergie.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Constituant</th><th scope="col">Fonction</th></tr></thead><tbody><tr><td>Capteurs de lumière</td><td></td></tr><tr><td>Carte micro:bit</td><td></td></tr><tr><td>Servomoteur</td><td></td></tr><tr><td>Panneau solaire</td><td></td></tr></tbody></table></div></li><li class="course-paper-tableau"><span>Pour t’entraîner — Quelle fonction pour chaque constituant du tracker ?</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th></tr></thead><tbody><tr><td>Carte micro:bit</td><td></td></tr><tr><td>Capteur de lumière gauche</td><td></td></tr><tr><td>Petit panneau solaire</td><td></td></tr><tr><td>Servomoteur</td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 2 — Lire le programme</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu connais les constituants. Regarde maintenant comment le programme les utilise.</p>
+    
+
+<p>Ta mission : Tu vas lire le programme du tracker (version simplifiée) et prévoir ce qu’il fait dans deux situations. On attend deux prévisions précises.</p>
+    
+
+<p>Voici le programme du tracker, en version simplifiée en français (le vrai programme est en blocs, dans MakeCode).</p>
+    
+
+<pre class="cours-code"><code>au démarrage
+    angle = 90 ; tourner le servomoteur à 90°
+    appeler chercherSoleil
+
+toujours
+    gauche = lumière lue par le capteur de gauche
+    droite = lumière lue par le capteur de droite
+    luminosité = gauche + droite
+    si luminosité &lt; 0,7 × meilleure luminosité alors
+        appeler chercherSoleil          (la lumière a beaucoup baissé : on recherche)
+    sinon
+        si gauche &gt; droite + 30 alors angle = angle − 1
+        sinon si droite &gt; gauche + 30 alors angle = angle + 1
+        garder angle entre 20° et 160°
+        tourner le servomoteur à angle
+    pause 100 ms
+
+fonction chercherSoleil
+    balayer de 20° à 160° par pas de 5° et retenir l’angle le plus éclairé
+    tourner le servomoteur vers cet angle</code></pre>
+    
+
+<p>Rappel du réflexe n° 9 : bloc par bloc. Rappel de la séance 32 : une condition « si … alors ».</p>
+    
+
+<ol><li>Lis le programme bloc par bloc (réflexe n° 9).</li><li>Repère la condition sur l’écart de 30.</li><li>Applique-la aux valeurs des questions.</li></ol>
+    
+
+<p>Pourquoi un écart de 30 ? Sans lui, le tracker bougerait sans arrêt pour de toutes petites différences de lumière.</p>
+    
+
+<p>Ressource : MakeCode micro:bit (gratuit, dans le navigateur) (https://makecode.microbit.org/)</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Que fait le tracker si le capteur de gauche reçoit beaucoup plus de lumière que celui de droite (écart supérieur à 30) ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Le capteur gauche lit 500 et le capteur droit lit 510. Que fait le tracker ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-tableau"><span>Pour t’entraîner — Que fait le tracker ?</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th></tr></thead><tbody><tr><td>Gauche 400, droite 450</td><td></td></tr><tr><td>Gauche 600, droite 500</td><td></td></tr><tr><td>Gauche 300, droite 320</td><td></td></tr></tbody></table></div></li><li class="course-paper-calcul"><span>Preuve de travail : dans le vrai programme, sur quelle broche est branché le capteur de lumière gauche ? (écris seulement le chiffre après P)</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span></span></li><li class="course-paper-calcul"><span>Preuve de travail : quel est le plus petit angle que le tracker peut prendre ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> °</span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 3 — Fonction et amélioration</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu sais comment le tracker suit la lumière. Prépare maintenant ton amélioration.</p>
+    
+
+<p>Ta mission : Tu vas repérer dans le programme du tracker la fonction chercherSoleil et l’endroit que ton groupe modifiera pour son amélioration. On attend le rôle de la fonction et l’endroit précis à modifier.</p>
+    
+
+<ol><li>Repère la ligne « appeler chercherSoleil » et la définition de la fonction.</li><li>Relis l’amélioration choisie par ton groupe (séance 43).</li><li>Cherche le bloc du programme qui concerne ton amélioration.</li></ol>
+    
+
+<p>Pourquoi repérer avant de modifier ? Dans un programme qui marche, on ne touche qu’à l’endroit nécessaire, pour ne rien casser.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>À quoi sert la fonction chercherSoleil, et quand est-elle appelée ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Repère, dans le programme, l’endroit que ton groupe devra modifier pour son amélioration (A, B ou C). Explique.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-calcul"><span>Pour t’entraîner — La fonction chercherSoleil teste les angles de 20° à 160°, de 5° en 5°. Combien d’angles teste-t-elle ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span></span></li><li class="course-paper-tableau"><span>Où modifier le programme pour chaque amélioration ?</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th></tr></thead><tbody><tr><td>B — Afficher la direction</td><td></td></tr><tr><td>A — Mode nuit</td><td></td></tr><tr><td>C — Bouger moins souvent</td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Défi (facultatif) — Défi</h3>
+            
+<p>Le capteur de lumière donne une valeur de 0 (noir) à 1023 (très lumineux).</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Pour le mode nuit (amélioration A), quelle valeur de luminosité (gauche + droite) choisirais-tu comme seuil « il fait nuit » ? Comment le vérifier ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Conclusion de ton travail</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu as compris le tracker. Il reste à répondre au problème de départ.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Réponds au problème du jour : quels constituants permettent au tracker de suivre la lumière, et comment son programme les utilise-t-il ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>À retenir</h3>
+            
+<ul><li>Capteurs de lumière (acquérir) → carte micro:bit (traiter) → servomoteur (agir).</li><li>Le programme compare gauche et droite ; une fonction cherche l’angle le plus lumineux.</li></ul>
+    
+
+
+            
+        </section>
+        
+    </article>
+</section>
 
     <fieldset id="course-answers" class="course-answer-fields" disabled>
         <legend>Réponses aux activités</legend>
@@ -617,7 +760,7 @@ fonction chercherSoleil
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-steps.js?v=20261029-steps-1"></script>
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-progress.js"></script>
-
+<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-paper-version.js?v=20261022-paper-tab-1"></script>
 
 
 <script type="module" src="/tifsec-test-eleves/assets/js/eleve/student-theme.js"></script>

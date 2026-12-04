@@ -47,7 +47,7 @@
     
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-activites.css?v=20261125-calcul">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-layout.css?v=20261029-mission-1">
-    
+    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-paper-version.css?v=20261204-tableau">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-sauvegarde.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/collaboration.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/student-evaluation.css">
@@ -101,7 +101,7 @@
     <div class="course-save-panel course-toolbar">
         <p id="course-identity" hidden></p>
         <p id="course-save-status" role="status" aria-live="polite">Préparation de la séance…</p>
-        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
+        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-paper-toggle">Version papier</button><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
     </div>
     <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="true">
         <div class="course-group-heading"><h2 id="course-group-heading" tabindex="-1">Travailler ensemble</h2><button type="button" id="course-group-close">Revenir au cours</button></div>
@@ -198,6 +198,121 @@
     <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">J’ai compris l’objectif : commencer la première mission <span aria-hidden="true">→</span></a></nav>
 </header>
 
+<section id="course-paper-version" class="course-paper-version" hidden aria-labelledby="course-paper-title">
+    <article class="course-paper-sheet">
+        <header><p class="course-paper-class">Technologie — 3e</p><p class="course-paper-kicker">Cours et exercices — version papier</p><h2 id="course-paper-title"><span class="course-paper-number">Séance 31</span> — Un mini-jeu sur l’eau</h2><p>Tu réponds directement sur cette feuille. Les questions « Pour t’entraîner » sont à faire si tu as fini.</p></header>
+        
+        <section class="course-paper-section">
+            <h3>Pourquoi cette séance ?</h3>
+            
+<p>Problématique : Comment concevoir un mini-jeu qui sensibilise à l’économie de l’eau ?</p>
+    
+
+<p>En séances 29 et 30, tu as utilisé des fonctions et découvert Python.</p>
+    
+
+<p>Aujourd’hui, tu conçois un mini-jeu sur l’eau : c’est le bilan de la séquence.</p>
+    
+
+
+            
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 1 — Concevoir</h3>
+            
+<p>Ta mission : Tu vas concevoir un mini-jeu qui sensibilise à l’économie de l’eau, à partir de l’idée ci-dessous ou de la tienne. On attend un algorithme avec au moins un événement, une condition et une fonction.</p>
+    
+
+<p>Idée : le joueur ferme des robinets qui fuient ; chaque robinet fermé fait gagner des litres économisés ; une fonction « nouvelleFuite » crée une fuite au hasard.</p>
+    
+
+<ol><li>Lis l’idée de jeu proposée (ou invente la tienne sur le même thème).</li><li>Écris les règles : ce que fait le joueur, ce qui fait gagner, ce qui fait perdre.</li><li>Transforme-les en algorithme avec au moins un événement (QUAND), une condition (SI) et une fonction.</li></ol>
+    
+
+<p>Pourquoi l’algorithme d’abord ? En séance 31 de 4e, tu as vu que programmer devient une simple traduction quand les règles sont écrites.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Écris l’algorithme de ton mini-jeu sur l’économie de l’eau (au moins un événement, une condition et une fonction).</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-tableau"><span>Pour t’entraîner — Dans le jeu des robinets, chaque élément est-il un événement, une condition ou une fonction ?</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th></tr></thead><tbody><tr><td>nouvelleFuite : créer une fuite au hasard</td><td></td></tr><tr><td>SI 5 fuites sont ouvertes en même temps</td><td></td></tr><tr><td>QUAND le joueur touche un robinet qui fuit</td><td></td></tr></tbody></table></div></li><li class="course-paper-calcul"><span>Un robinet qui fuit perd 0,5 L par minute. Le joueur le ferme au bout de 4 minutes. Combien de litres ont été perdus ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> L</span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 2 — Programmer</h3>
+            
+<p>Pourquoi on change d’exercice ? L’algorithme est prêt. Programme-le.</p>
+    
+
+<p>Ta mission : Tu vas programmer ton mini-jeu dans MakeCode Arcade, en traduisant ton algorithme partie par partie. On attend la description de la fonction de ton jeu.</p>
+    
+
+<ol><li>Ouvre MakeCode Arcade, nouveau projet 3e_S31_tonprenom.</li><li>Programme ton algorithme partie par partie.</li><li>Teste après chaque partie.</li></ol>
+    
+
+<p>Pourquoi tester après chaque partie ? Si un bug apparaît, tu sais qu’il vient de ce que tu viens d’ajouter.</p>
+    
+
+<p>Ressource : MakeCode Arcade (gratuit, dans le navigateur) (https://arcade.makecode.com/)</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Décris la fonction de ton mini-jeu : son nom, ce qu’elle fait et quand elle est appelée.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-calcul"><span>Pour t’entraîner — La fonction nouvelleFuite est appelée toutes les 3 secondes. Combien de fuites apparaissent en une minute ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 3 — Faire tester et corriger</h3>
+            
+<p>Pourquoi on change d’exercice ? Ton jeu fonctionne. Fais-le tester.</p>
+    
+
+<p>Ta mission : Tu vas faire tester ton mini-jeu par un camarade, puis corriger un bug avec la méthode de débogage de 4e. On attend un bug précis et sa correction.</p>
+    
+
+<ol><li>Échange ton poste avec un camarade pendant 5 minutes.</li><li>Il joue et note les bugs ou ce qui n’est pas clair.</li><li>Reprends ton poste et corrige avec la méthode de 4e : reproduire, isoler, modifier une chose, retester.</li></ol>
+    
+
+<p>Pourquoi un testeur ? Il joue autrement que toi et trouve ce que tu ne vois plus.</p>
+    
+
+<p>Ressource : MakeCode Arcade (gratuit, dans le navigateur) (https://arcade.makecode.com/)</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Décris un bug trouvé par ton testeur dans ton mini-jeu et la correction que tu as faite.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Pour t’entraîner — Remets dans l’ordre la méthode de débogage. Numérote les étapes dans le bon ordre : Isoler le bloc concerné ; Reproduire le bug ; Modifier une seule chose ; Retester.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Défi (facultatif) — Pour aller plus loin</h3>
+            
+<p>Le message de sensibilisation compte autant que le jeu.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Quel message ton jeu affiche-t-il à la fin, et pourquoi ce message ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Conclusion de ton travail</h3>
+            
+<p>Pourquoi on change d’exercice ? Il reste à répondre au problème de départ.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Réponds au problème du jour : comment as-tu conçu ton mini-jeu sur l’eau ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>À retenir</h3>
+            
+<ul><li>Concevoir : algorithme → programme avec fonctions → tests → corrections.</li></ul>
+    
+
+
+            
+        </section>
+        
+    </article>
+</section>
 
     <fieldset id="course-answers" class="course-answer-fields" disabled>
         <legend>Réponses aux activités</legend>
@@ -475,7 +590,7 @@
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-steps.js?v=20261029-steps-1"></script>
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-progress.js"></script>
-
+<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-paper-version.js?v=20261022-paper-tab-1"></script>
 
 
 <script type="module" src="/tifsec-test-eleves/assets/js/eleve/student-theme.js"></script>

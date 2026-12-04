@@ -47,7 +47,7 @@
     
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-activites.css?v=20261125-calcul">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-layout.css?v=20261029-mission-1">
-    
+    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-paper-version.css?v=20261204-tableau">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-sauvegarde.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/collaboration.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/student-evaluation.css">
@@ -101,7 +101,7 @@
     <div class="course-save-panel course-toolbar">
         <p id="course-identity" hidden></p>
         <p id="course-save-status" role="status" aria-live="polite">Préparation de la séance…</p>
-        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
+        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-paper-toggle">Version papier</button><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
     </div>
     <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="true">
         <div class="course-group-heading"><h2 id="course-group-heading" tabindex="-1">Travailler ensemble</h2><button type="button" id="course-group-close">Revenir au cours</button></div>
@@ -204,6 +204,136 @@
     <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">J’ai compris l’objectif : commencer la première mission <span aria-hidden="true">→</span></a></nav>
 </header>
 
+<section id="course-paper-version" class="course-paper-version" hidden aria-labelledby="course-paper-title">
+    <article class="course-paper-sheet">
+        <header><p class="course-paper-class">Technologie — 5e</p><p class="course-paper-kicker">Cours et exercices — version papier</p><h2 id="course-paper-title"><span class="course-paper-number">Séance 9</span> — Une même fonction, plusieurs solutions ?</h2><p>Tu réponds directement sur cette feuille.</p></header>
+        
+        <section class="course-paper-section">
+            <h3>Pourquoi cette séance ?</h3>
+            
+<p>Problématique : Pour éclairer, pourquoi existe-t-il plusieurs solutions techniques, et comment les comparer ?</p>
+    
+
+<p>Depuis des milliers d’années, les humains ont besoin de s’éclairer la nuit.</p>
+    
+
+<p>Pour cette même fonction, ils ont inventé plusieurs solutions : la bougie, l’ampoule, la LED, la lampe solaire de jardin. Aujourd’hui, tu vas les comparer pour comprendre pourquoi on en change.</p>
+    
+
+
+            
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 1 — Fonction et solutions</h3>
+            
+<p>Ta mission : Tu vas distinguer une fonction technique (ce que fait l’objet) d’une solution technique (comment il le fait), avec l’exemple de l’éclairage. On attend la fonction de trois solutions d’un vélo.</p>
+    
+
+<p>La fonction technique est ce que l’objet doit faire. La solution technique est la façon de le faire.</p>
+    
+
+<div class="cours-table-wrapper"><table class="cours-table"><caption>Exemple expliqué : éclairer</caption><thead><tr><th scope="col">Fonction technique</th><th scope="col">Solution technique</th><th scope="col">Comment ça marche ?</th></tr></thead><tbody><tr><td>Produire de la lumière</td><td>La bougie</td><td>Une mèche brûle et fait une flamme.</td></tr><tr><td>Produire de la lumière</td><td>L’ampoule à filament</td><td>Un fil très fin chauffe et devient lumineux.</td></tr><tr><td>Produire de la lumière</td><td>La LED</td><td>Un petit composant électronique produit de la lumière sans presque chauffer.</td></tr><tr><td>Produire de la lumière</td><td>La lampe solaire de jardin</td><td>Un petit panneau solaire charge une batterie le jour ; une LED éclaire la nuit.</td></tr></tbody></table></div>
+    
+
+<ol><li>Lis l’exemple : une seule fonction, quatre solutions.</li><li>Pour chaque pièce du vélo, demande-toi ce qu’elle permet de faire.</li><li>Écris la fonction en commençant par un verbe.</li></ol>
+    
+
+<p>Pourquoi distinguer fonction et solution ? Pour une même fonction, on peut choisir entre plusieurs solutions : c’est là que se font les choix de conception.</p>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-tableau"><span>Pour chaque solution technique, écris la fonction technique qu’elle réalise.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Solution technique</th><th scope="col">Fonction technique</th></tr></thead><tbody><tr><td>Les roues d’un vélo</td><td></td></tr><tr><td>Les freins d’un vélo</td><td></td></tr><tr><td>La sonnette d’un vélo</td><td></td></tr></tbody></table></div></li><li><span>La LED et l’ampoule à filament…</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 2 — Comparer avec des données</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu sais qu’il existe plusieurs solutions pour éclairer. Pour savoir laquelle choisir, il faut des faits : c’est le rôle d’un tableau de données.</p>
+    
+
+<p>Ta mission : Tu vas comparer trois lampes qui éclairent autant, avec les données du document 1. On attend une lecture de tableau, un calcul et une justification avec le réflexe n° 4.</p>
+    
+
+<p>Pour choisir une solution, on la compare à d’autres avec des critères. Lis bien le tableau : une ligne croise une colonne.</p>
+    
+
+<div class="cours-table-wrapper"><table class="cours-table"><caption>Document 1 — Trois lampes qui éclairent autant (valeurs moyennes arrondies)</caption><thead><tr><th scope="col">Solution</th><th scope="col">Puissance consommée pour la même lumière</th><th scope="col">Durée de vie</th><th scope="col">Chaleur produite</th></tr></thead><tbody><tr><td>Ampoule à filament</td><td>60 W</td><td>1 000 heures</td><td>Très chaude</td></tr><tr><td>Lampe fluocompacte</td><td>12 W</td><td>8 000 heures</td><td>Tiède</td></tr><tr><td>LED</td><td>8 W</td><td>25 000 heures</td><td>Peu chaude</td></tr></tbody></table></div>
+    
+
+<blockquote>Réflexe brevet n° 4 : pour justifier, j’écris « car » puis un fait précis tiré du document, avec sa valeur.</blockquote>
+    
+
+<p>Exemple : « La LED dure plus longtemps car, d’après le document 1, elle dure 25 000 heures contre 1 000 heures pour l’ampoule à filament. »</p>
+    
+
+<ol><li>Lis le document 1 : chaque ligne est une lampe, chaque colonne un critère.</li><li>Pour le calcul, divise une durée de vie par l’autre.</li><li>Pour justifier, écris « car » puis deux valeurs du document.</li></ol>
+    
+
+<p>Pourquoi des données ? Sans chiffres, on ne peut pas prouver qu’une lampe est meilleure qu’une autre.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>D’après le document 1, quelle lampe consomme le moins d’énergie ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-calcul"><span>D’après le document 1, combien de fois la LED dure-t-elle plus longtemps que l’ampoule à filament ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> fois</span></li><li><span>Pourquoi a-t-on presque remplacé les ampoules à filament par des LED ? Justifie avec deux faits du document 1 (réflexe n° 4).</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 3 — Et la lampe solaire de jardin ?</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu as comparé trois lampes électriques. Une quatrième solution n’a même pas besoin de prise : la lampe solaire de jardin.</p>
+    
+
+<p>Ta mission : Tu vas étudier une quatrième solution pour éclairer : la lampe solaire de jardin, décrite ci-dessus. On attend un avantage et une limite par rapport à une lampe branchée.</p>
+    
+
+<p>La lampe solaire de jardin n’a pas besoin d’être branchée : son panneau solaire charge une batterie pendant la journée, puis une LED éclaire la nuit.</p>
+    
+
+<p>Mais si son panneau est à l’ombre ou mal orienté, la batterie se charge mal. Garde cette idée : on y reviendra en fin d’année avec le tracker solaire.</p>
+    
+
+<ol><li>Lis comment fonctionne la lampe solaire de jardin.</li><li>Cherche ce qu’elle évite (fil, facture).</li><li>Cherche ce qui peut l’empêcher de bien éclairer.</li></ol>
+    
+
+<p>Pourquoi chercher une limite ? Toute solution a un point faible ; le connaître aide à bien l’installer (en plein soleil, par exemple).</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Explique un avantage et une limite de la lampe solaire de jardin par rapport à une lampe branchée sur le secteur.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Défi (facultatif) — Inventer une solution</h3>
+            
+<p>Une autre solution pour éclairer existe : la lampe à dynamo, qu’on recharge en tournant une manivelle.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Dans quelle situation la lampe à dynamo est-elle la meilleure solution ? Explique.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Conclusion de ton travail</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu as découvert plusieurs solutions et appris à les comparer avec des données. Il reste à répondre au problème de départ.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Réponds au problème du jour : pour éclairer, pourquoi existe-t-il plusieurs solutions techniques, et comment les comparer ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>À retenir</h3>
+            
+<ul><li>Fonction technique : ce que l’objet doit faire. Solution technique : comment il le fait.</li><li>Une même fonction peut avoir plusieurs solutions ; on les compare avec des critères et des données.</li><li>Réflexe brevet n° 4 : je justifie avec « car » et un fait précis du document.</li></ul>
+    
+
+
+            
+        </section>
+        
+    </article>
+</section>
 
     <fieldset id="course-answers" class="course-answer-fields" disabled>
         <legend>Réponses aux activités</legend>
@@ -610,7 +740,7 @@
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-steps.js?v=20261029-steps-1"></script>
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-progress.js"></script>
-
+<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-paper-version.js?v=20261022-paper-tab-1"></script>
 
 
 <script type="module" src="/tifsec-test-eleves/assets/js/eleve/student-theme.js"></script>

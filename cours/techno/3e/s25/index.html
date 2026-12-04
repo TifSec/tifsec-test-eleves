@@ -47,7 +47,7 @@
     
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-activites.css?v=20261125-calcul">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-layout.css?v=20261029-mission-1">
-    
+    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-paper-version.css?v=20261204-tableau">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-sauvegarde.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/collaboration.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/student-evaluation.css">
@@ -101,7 +101,7 @@
     <div class="course-save-panel course-toolbar">
         <p id="course-identity" hidden></p>
         <p id="course-save-status" role="status" aria-live="polite">Préparation de la séance…</p>
-        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
+        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-paper-toggle">Version papier</button><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
     </div>
     <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="true">
         <div class="course-group-heading"><h2 id="course-group-heading" tabindex="-1">Travailler ensemble</h2><button type="button" id="course-group-close">Revenir au cours</button></div>
@@ -198,6 +198,112 @@
     <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">J’ai compris l’objectif : commencer la première mission <span aria-hidden="true">→</span></a></nav>
 </header>
 
+<section id="course-paper-version" class="course-paper-version" hidden aria-labelledby="course-paper-title">
+    <article class="course-paper-sheet">
+        <header><p class="course-paper-class">Technologie — 3e</p><p class="course-paper-kicker">Cours et exercices — version papier</p><h2 id="course-paper-title"><span class="course-paper-number">Séance 25</span> — Quels capteurs pour notre cuve ?</h2><p>Tu réponds directement sur cette feuille. Les questions « Pour t’entraîner » sont à faire si tu as fini.</p></header>
+        
+        <section class="course-paper-section">
+            <h3>Pourquoi cette séance ?</h3>
+            
+<p>Problématique : Quelle chaîne d’information permettra à la cuve de surveiller l’eau et d’alerter ?</p>
+    
+
+<p>En séance 22, tu as vu ce qu’est un objet connecté. En séance 23, tu as fait la chaîne d’énergie.</p>
+    
+
+<p>Aujourd’hui : la chaîne d’information de la cuve.</p>
+    
+
+
+            
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 1 — Quelles données ?</h3>
+            
+<p>Ta mission : Tu vas choisir les capteurs de la cuve à partir des données qu’elle doit acquérir, en t’appuyant sur ceux de nos maquettes. On attend le capteur de chaque donnée.</p>
+    
+
+<ol><li>Relis le cahier des charges : ce que la cuve doit surveiller.</li><li>Pour chaque donnée, rappelle-toi les capteurs vus sur nos maquettes (ultrasons du monte-charge, boutons…).</li><li>Choisis le capteur.</li></ol>
+    
+
+<p>Pourquoi partir des données ? On ne choisit pas un capteur « parce qu’il existe » : on le choisit pour une information dont on a besoin.</p>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-tableau"><span>Pour chaque donnée que la cuve doit acquérir, choisis le capteur.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Donnée à acquérir</th><th scope="col">Capteur</th></tr></thead><tbody><tr><td>Hauteur d’eau</td><td></td></tr><tr><td>Il pleut ou non</td><td></td></tr><tr><td>L’utilisateur demande l’affichage</td><td></td></tr></tbody></table></div></li><li class="course-paper-tableau"><span>Pour t’entraîner — Quel capteur pour chaque donnée ?</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th></tr></thead><tbody><tr><td>L’agent demande d’afficher le volume</td><td></td></tr><tr><td>Savoir s’il pleut</td><td></td></tr><tr><td>Le niveau d’eau</td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 2 — La chaîne complète</h3>
+            
+<p>Pourquoi on change d’exercice ? Les capteurs sont choisis. Construis toute la chaîne.</p>
+    
+
+<p>Ta mission : Tu vas construire la chaîne d’information complète de la cuve, de ses capteurs jusqu’à l’alerte radio. On attend chaque constituant dans la bonne colonne.</p>
+    
+
+<ol><li>Range les capteurs dans « Acquérir ».</li><li>Écris la carte dans « Traiter ».</li><li>Liste dans « Communiquer » tout ce qui informe : écran, LED, buzzer, radio.</li></ol>
+    
+
+<p>Pourquoi la radio dans « communiquer » ? Elle ne mesure rien et ne décide rien : elle transmet l’information à une autre carte.</p>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-tableau"><span>Construis la chaîne d’information de la cuve du collège.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Acquérir</th><th scope="col">Traiter</th><th scope="col">Communiquer</th></tr></thead><tbody><tr><td></td><td></td><td></td></tr></tbody></table></div></li><li><span>Pourquoi la radio fait-elle partie de « communiquer » dans la chaîne d’information de la cuve ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-tableau"><span>Pour t’entraîner — Range chaque constituant dans la chaîne d’information de la cuve.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th></tr></thead><tbody><tr><td>Écran</td><td></td></tr><tr><td>Radio</td><td></td></tr><tr><td>Carte micro:bit</td><td></td></tr><tr><td>Capteur à ultrasons</td><td></td></tr><tr><td>Capteur de pluie</td><td></td></tr><tr><td>Buzzer</td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 3 — Données et décisions</h3>
+            
+<p>Pourquoi on change d’exercice ? Que fera la carte de ces données ?</p>
+    
+
+<p>Ta mission : Tu vas imaginer les décisions que la carte de la cuve prendra à partir des données de ses capteurs. On attend deux décisions écrites avec SI … ALORS.</p>
+    
+
+<ol><li>Imagine ce que la carte doit faire de chaque donnée.</li><li>Écris chaque décision sous la forme SI … ALORS ….</li><li>Pense à la sécurité de la pompe (cuve vide).</li></ol>
+    
+
+<p>Pourquoi des décisions ? Ce sont elles qui rendent la cuve « intelligente » : elles deviendront l’algorithme de la séance 35.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Donne deux décisions que la carte de la cuve devra prendre à partir des données de ses capteurs (SI … ALORS …).</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-tableau"><span>Pour t’entraîner — Quelle décision pour chaque situation ?</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th></tr></thead><tbody><tr><td>Niveau supérieur à 90 %</td><td></td></tr><tr><td>Il pleut et la cuve est pleine</td><td></td></tr><tr><td>Niveau inférieur à 10 %</td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Défi (facultatif) — Pour aller plus loin</h3>
+            
+<p>Un capteur d’eau trouble pourrait utiliser l’IA de la séance 5.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Quel constituant faudrait-il ajouter à la cuve ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Conclusion de ton travail</h3>
+            
+<p>Pourquoi on change d’exercice ? Il reste à répondre au problème de départ.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Réponds au problème du jour : quelle chaîne d’information permettra à la cuve de surveiller l’eau et d’alerter ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>À retenir</h3>
+            
+<ul><li>Cuve : acquérir (ultrasons, pluie, bouton) → traiter (micro:bit) → communiquer (écran, LED, buzzer, radio).</li></ul>
+    
+
+
+            
+        </section>
+        
+    </article>
+</section>
 
     <fieldset id="course-answers" class="course-answer-fields" disabled>
         <legend>Réponses aux activités</legend>
@@ -582,7 +688,7 @@
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-steps.js?v=20261029-steps-1"></script>
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-progress.js"></script>
-
+<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-paper-version.js?v=20261022-paper-tab-1"></script>
 
 
 <script type="module" src="/tifsec-test-eleves/assets/js/eleve/student-theme.js"></script>

@@ -47,7 +47,7 @@
     
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-activites.css?v=20261125-calcul">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-layout.css?v=20261029-mission-1">
-    
+    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-paper-version.css?v=20261204-tableau">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-sauvegarde.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/collaboration.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/student-evaluation.css">
@@ -101,7 +101,7 @@
     <div class="course-save-panel course-toolbar">
         <p id="course-identity" hidden></p>
         <p id="course-save-status" role="status" aria-live="polite">Préparation de la séance…</p>
-        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
+        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-paper-toggle">Version papier</button><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
     </div>
     <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="true">
         <div class="course-group-heading"><h2 id="course-group-heading" tabindex="-1">Travailler ensemble</h2><button type="button" id="course-group-close">Revenir au cours</button></div>
@@ -202,6 +202,124 @@
     <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">J’ai compris l’objectif : commencer la première mission <span aria-hidden="true">→</span></a></nav>
 </header>
 
+<section id="course-paper-version" class="course-paper-version" hidden aria-labelledby="course-paper-title">
+    <article class="course-paper-sheet">
+        <header><p class="course-paper-class">Technologie — 5e</p><p class="course-paper-kicker">Cours et exercices — version papier</p><h2 id="course-paper-title"><span class="course-paper-number">Séance 45</span> — Programmer notre amélioration</h2><p>Tu réponds directement sur cette feuille. Les questions « Pour t’entraîner » sont à faire si tu as fini.</p></header>
+        
+        <section class="course-paper-section">
+            <h3>Pourquoi cette séance ?</h3>
+            
+<p>Problématique : Comment modifier le programme du tracker pour réaliser notre amélioration, et la tester dans le simulateur ?</p>
+    
+
+<p>En séance 44, tu as repéré l’endroit du programme à modifier.</p>
+    
+
+<p>Aujourd’hui, tu programmes ton amélioration dans le simulateur. Tous les groupes travaillent en même temps ; le vrai tracker attendra la séance 46. Le guidage est plus léger : à toi de proposer ta démarche, une aide est disponible pour chaque amélioration.</p>
+    
+
+
+            
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 1 — Ouvrir le programme</h3>
+            
+<p>Ta mission : Tu vas ouvrir une copie du programme du tracker dans MakeCode et découvrir son simulateur. On attend la raison de travailler sur une copie.</p>
+    
+
+<ol><li>Ouvre le lien du programme du tracker donné par le professeur (ou importe le fichier tracker_solaire.js dans MakeCode, onglet JavaScript, puis reviens sur Blocs).</li><li>Renomme le projet : 5e_S45_groupe.</li><li>Repère les blocs « au démarrage », « toujours » et la fonction chercherSoleil.</li></ol>
+    
+
+<p>Dans le simulateur, clique sur les broches P1 et P2 pour régler la lumière simulée des capteurs gauche et droit. Le servomoteur est sur P0 : son angle s’affiche.</p>
+    
+
+<p>Ressource : MakeCode micro:bit (gratuit, dans le navigateur) (https://makecode.microbit.org/)</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Pourquoi travailler sur une copie du programme et pas sur l’original ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-tableau"><span>Pour t’entraîner — Dans le simulateur, quelle broche règle chaque élément ?</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th></tr></thead><tbody><tr><td>Angle du servomoteur</td><td></td></tr><tr><td>Lumière du capteur droit</td><td></td></tr><tr><td>Lumière du capteur gauche</td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 2 — Programmer</h3>
+            
+<p>Pourquoi on change d’exercice ? Le programme est ouvert. À toi de faire ta modification, avec l’aide si besoin.</p>
+    
+
+<p>Ta mission : Tu vas programmer l’amélioration choisie par ton groupe, avec l’aide du document 1. On attend la description précise de ta modification et ce qu’elle fait.</p>
+    
+
+<div class="cours-table-wrapper"><table class="cours-table"><caption>Document 1 — Aide pour chaque amélioration</caption><thead><tr><th scope="col">Amélioration</th><th scope="col">Aide : ce qu’il faut ajouter ou changer</th></tr></thead><tbody><tr><td>A — Mode nuit</td><td>Dans « toujours », au début du « sinon » : si luminosité &lt; 100 alors angle = 20 (et tourner le servomoteur à angle).</td></tr><tr><td>B — Afficher la direction</td><td>Après « tourner le servomoteur à angle » : si angle &lt; 90 alors afficher une flèche vers la gauche, sinon une flèche vers la droite.</td></tr><tr><td>C — Réagir moins souvent</td><td>Remplacer 30 par 80 dans les deux comparaisons, ou remplacer la pause de 100 ms par 1 000 ms.</td></tr></tbody></table></div>
+    
+
+<p>Rappel du réflexe n° 8 : fais une modification, teste, puis passe à la suivante.</p>
+    
+
+<ol><li>Lis l’aide du document 1 pour ton amélioration.</li><li>Fais une seule modification, puis teste.</li><li>Note quels blocs tu as ajoutés ou changés, et où.</li></ol>
+    
+
+<p>Pourquoi une modification à la fois ? Si quelque chose ne marche plus, tu sais tout de suite pourquoi.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Décris précisément la modification que ton groupe a faite (quels blocs ajoutés ou changés, et où).</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Explique en une phrase, avec « si … alors … » ou avec les nombres, ce que fait ta modification.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-tableau"><span>Pour t’entraîner — Quelle modification pour chaque amélioration (document 1) ?</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th></tr></thead><tbody><tr><td>C — Réagir moins souvent</td><td></td></tr><tr><td>B — Afficher la direction</td><td></td></tr><tr><td>A — Mode nuit</td><td></td></tr></tbody></table></div></li><li class="course-paper-calcul"><span>Amélioration C : la pause passe de 100 ms à 1 000 ms. Combien de fois moins souvent le tracker vérifie-t-il la lumière ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 3 — Tester dans le simulateur</h3>
+            
+<p>Pourquoi on change d’exercice ? Ta modification est faite. Il faut maintenant prouver qu’elle fonctionne.</p>
+    
+
+<p>Ta mission : Tu vas tester ton amélioration dans le simulateur avec deux tests : un où elle doit agir, un où elle ne doit pas agir. On attend tes deux tests et leurs résultats.</p>
+    
+
+<p>Prépare deux tests : un où l’amélioration doit agir, un où elle ne doit pas agir. Exemple pour A : P1 et P2 à 20 (nuit) → angle 20 ; P1 et P2 à 600 (jour) → le tracker suit la lumière normalement.</p>
+    
+
+<ol><li>Lis l’exemple de tests pour l’amélioration A.</li><li>Écris tes deux tests avant de les faire.</li><li>Fais-les dans le simulateur et note les résultats.</li></ol>
+    
+
+<p>Pourquoi deux tests ? L’amélioration doit marcher quand il faut, et ne rien changer le reste du temps.</p>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-tableau"><span>Écris tes deux tests et leurs résultats dans le simulateur.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Test (valeurs de P1 et P2)</th><th scope="col">Résultat attendu</th><th scope="col">Résultat observé</th></tr></thead><tbody><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr></tbody></table></div></li><li><span>Le simulateur montre que ton programme fonctionne. Est-ce suffisant pour être sûr qu’il marchera sur le vrai tracker ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-tableau"><span>Pour t’entraîner — Amélioration A (si luminosité &lt; 100 alors angle = 20). La luminosité est gauche + droite. Que fait le tracker ? Réponds par « Se met à 20° » ou « Suit la lumière normalement » et justifie.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th><th scope="col">Pourquoi ?</th></tr></thead><tbody><tr><td>P1 = 60, P2 = 50</td><td></td><td></td></tr><tr><td>P1 = 60, P2 = 30</td><td></td><td></td></tr><tr><td>P1 = 20, P2 = 20</td><td></td><td></td></tr><tr><td>P1 = 600, P2 = 600</td><td></td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Défi (facultatif) — Défi</h3>
+            
+<p>On peut combiner deux améliorations.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Ajoute une deuxième amélioration et explique comment tu as vérifié qu’elle ne gêne pas la première.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Conclusion de ton travail</h3>
+            
+<p>Pourquoi on change d’exercice ? Ton amélioration est programmée et testée dans le simulateur. Il reste à répondre au problème de départ.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Réponds au problème du jour : comment avez-vous modifié le programme du tracker, et comment l’avez-vous testé ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>À retenir</h3>
+            
+<ul><li>On modifie une copie du programme et on garde l’original.</li><li>On teste chaque modification : un cas où elle agit, un cas où elle n’agit pas.</li><li>Une entrée simulée n’est pas une mesure réelle : il faudra tester sur le vrai tracker.</li></ul>
+    
+
+
+            
+        </section>
+        
+    </article>
+</section>
 
     <fieldset id="course-answers" class="course-answer-fields" disabled>
         <legend>Réponses aux activités</legend>
@@ -574,7 +692,7 @@
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-steps.js?v=20261029-steps-1"></script>
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-progress.js"></script>
-
+<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-paper-version.js?v=20261022-paper-tab-1"></script>
 
 
 <script type="module" src="/tifsec-test-eleves/assets/js/eleve/student-theme.js"></script>

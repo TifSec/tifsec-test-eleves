@@ -47,7 +47,7 @@
     
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-activites.css?v=20261125-calcul">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-layout.css?v=20261029-mission-1">
-    
+    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-paper-version.css?v=20261204-tableau">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-sauvegarde.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/collaboration.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/student-evaluation.css">
@@ -101,7 +101,7 @@
     <div class="course-save-panel course-toolbar">
         <p id="course-identity" hidden></p>
         <p id="course-save-status" role="status" aria-live="polite">Préparation de la séance…</p>
-        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
+        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-paper-toggle">Version papier</button><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
     </div>
     <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="true">
         <div class="course-group-heading"><h2 id="course-group-heading" tabindex="-1">Travailler ensemble</h2><button type="button" id="course-group-close">Revenir au cours</button></div>
@@ -198,6 +198,130 @@
     <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">J’ai compris l’objectif : commencer la première mission <span aria-hidden="true">→</span></a></nav>
 </header>
 
+<section id="course-paper-version" class="course-paper-version" hidden aria-labelledby="course-paper-title">
+    <article class="course-paper-sheet">
+        <header><p class="course-paper-class">Technologie — 4e</p><p class="course-paper-kicker">Cours et exercices — version papier</p><h2 id="course-paper-title"><span class="course-paper-number">Séance 40</span> — Bilan et entraînement au brevet n° 4 : une barrière de parking</h2><p>Tu réponds directement sur cette feuille. Les questions « Pour t’entraîner » sont à faire si tu as fini.</p></header>
+        
+        <section class="course-paper-section">
+            <h3>Pourquoi cette séance ?</h3>
+            
+<p>Problématique : Suis-je capable d’analyser une chaîne d’information, un algorithme et de compléter un programme ?</p>
+    
+
+<p>Depuis la séance 35, tu as analysé et complété le programme du monte-charge.</p>
+    
+
+<p>Aujourd’hui, un dossier de type brevet sur la barrière du parking du collège (situation inventée).</p>
+    
+
+
+            
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 1 — La chaîne d’information de la barrière</h3>
+            
+<p>Ta mission : Tu vas t’entraîner au brevet sur un dossier : la barrière du parking du collège (document 1, situation inventée). On attend la fonction de chaque constituant de la barrière dans la chaîne d’information (acquérir, traiter, communiquer).</p>
+    
+
+<h4>Document 1 — La barrière du parking (situation inventée)</h4>
+    
+
+<blockquote>Un lecteur de badge lit la carte du professeur. Si le badge est autorisé, la carte programmable commande le moteur qui lève la barrière, et un feu passe au vert. Un capteur infrarouge détecte la voiture sous la barrière : tant qu’une voiture est détectée, la barrière reste levée. Puis elle se baisse et le feu repasse au rouge.</blockquote>
+    
+
+<ol><li>Lis tout le document 1 une première fois, sans répondre.</li><li>Relis-le en soulignant mentalement chaque constituant.</li><li>Pour chacun, demande-toi : récupère-t-il une information, décide-t-il, ou informe-t-il l’utilisateur ?</li></ol>
+    
+
+<p>Pourquoi lire deux fois ? La première lecture donne le fonctionnement général ; la seconde sert à chercher les réponses.</p>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-tableau"><span>D’après le document 1, écris la fonction de chaque constituant de la barrière dans la chaîne d’information.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Constituant</th><th scope="col">Fonction</th></tr></thead><tbody><tr><td>Lecteur de badge</td><td></td></tr><tr><td>Capteur infrarouge</td><td></td></tr><tr><td>Carte programmable</td><td></td></tr><tr><td>Feu</td><td></td></tr></tbody></table></div></li><li class="course-paper-tableau"><span>Pour t’entraîner — D’après le document 1, quelle fonction pour chaque constituant ?</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th></tr></thead><tbody><tr><td>Feu</td><td></td></tr><tr><td>Carte programmable</td><td></td></tr><tr><td>Moteur</td><td></td></tr><tr><td>Capteur infrarouge</td><td></td></tr><tr><td>Lecteur de badge</td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 2 — Compléter le programme</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu connais la chaîne d’information. Passe au programme.</p>
+    
+
+<p>Ta mission : Tu vas compléter le programme de la barrière (document 2) à partir de son fonctionnement décrit dans le document 1, avec le réflexe R13. On attend les deux trous complétés et l’explication de la sécurité apportée par la boucle « tant que ».</p>
+    
+
+<h4>Document 2 — Programme incomplet de la barrière</h4>
+    
+
+<pre class="cours-code"><code>toujours
+    si badge autorisé alors
+        lever la barrière ; feu vert
+        attendre 3 s
+        tant que ……………… 
+            attendre 0,5 s
+        baisser la barrière ; ………………</code></pre>
+    
+
+<ol><li>Lis le programme incomplet (document 2).</li><li>Relis dans le document 1 ce que doit faire la barrière quand une voiture est dessous.</li><li>Compare ligne par ligne (R13) et complète les trous.</li></ol>
+    
+
+<p>Pourquoi revenir au document 1 ? C’est lui qui dit ce que le programme doit faire : la réponse est dans le texte.</p>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-tableau"><span>Complète les deux trous du programme de la barrière (document 2).</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Trou</th><th scope="col">À écrire</th></tr></thead><tbody><tr><td>Condition du « tant que »</td><td></td></tr><tr><td>Dernière action</td><td></td></tr></tbody></table></div></li><li><span>Pourquoi la boucle « tant que » du programme de la barrière est-elle une sécurité ? Justifie avec « car ».</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-tableau"><span>Pour t’entraîner — Complète les trous du programme (document 2).</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th></tr></thead><tbody><tr><td>baisser la barrière ; …</td><td></td></tr><tr><td>tant que …</td><td></td></tr></tbody></table></div></li><li class="course-paper-calcul"><span>Une voiture reste 4 secondes sous la barrière après les 3 s d’attente. Avec « attendre 0,5 s », combien de fois la boucle « tant que » tourne-t-elle ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 3 — Écrire l’algorithme et relire</h3>
+            
+<p>Pourquoi on change d’exercice ? Le programme est complet. Écris l’algorithme, puis relis-toi.</p>
+    
+
+<p>Ta mission : Tu vas écrire l’algorithme complet de la barrière en langage naturel (R12), puis relire tout ton dossier (R16). On attend un algorithme avec TOUJOURS, SI … ALORS, TANT QUE, et une amélioration précise d’une de tes réponses.</p>
+    
+
+<ol><li>Écris l’algorithme complet de la barrière avec TOUJOURS, SI … ALORS, TANT QUE (R12).</li><li>Relis toutes tes réponses du dossier (R16) : ai-je répondu à la question ? justifié ? utilisé les documents ?</li><li>Améliore une réponse.</li></ol>
+    
+
+<p>Pourquoi écrire l’algorithme à la fin ? Tu as compris le fonctionnement et le programme : il ne reste qu’à le dire en français.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Écris l’algorithme complet de la barrière du parking en langage naturel.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>En relisant ton dossier sur la barrière, quelle réponse as-tu améliorée ? Qu’as-tu changé ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Pour t’entraîner — Remets dans l’ordre ce que fait la barrière. Numérote les étapes dans le bon ordre : Attendre 3 s ; Attendre tant qu’une voiture est détectée ; Lire le badge ; Baisser la barrière et passer le feu au rouge ; Lever la barrière et passer le feu au vert.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Défi (facultatif) — Pour aller plus loin</h3>
+            
+<p>Le badge peut être refusé.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Ajoute un « sinon » à l’algorithme de la barrière pour ce cas.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Conclusion de ton travail</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu as traité un dossier complet. Fais le point.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Quel réflexe (R9, R12, R13, R16) t’a le plus aidé dans le dossier de la barrière ? Donne un exemple précis de ta copie.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>À retenir</h3>
+            
+<ul><li>Chaîne d’information : acquérir, traiter, communiquer.</li><li>Compléter un programme : comparer à ce qu’il doit faire (R13) ; algorithme en langage naturel (R12).</li></ul>
+    
+
+
+            
+        </section>
+        
+    </article>
+</section>
 
     <fieldset id="course-answers" class="course-answer-fields" disabled>
         <legend>Réponses aux activités</legend>
@@ -642,7 +766,7 @@
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-steps.js?v=20261029-steps-1"></script>
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-progress.js"></script>
-
+<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-paper-version.js?v=20261022-paper-tab-1"></script>
 
 
 <script type="module" src="/tifsec-test-eleves/assets/js/eleve/student-theme.js"></script>

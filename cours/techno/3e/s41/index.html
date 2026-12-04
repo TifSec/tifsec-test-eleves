@@ -47,7 +47,7 @@
     
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-activites.css?v=20261125-calcul">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-layout.css?v=20261029-mission-1">
-    
+    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-paper-version.css?v=20261204-tableau">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-sauvegarde.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/collaboration.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/student-evaluation.css">
@@ -101,7 +101,7 @@
     <div class="course-save-panel course-toolbar">
         <p id="course-identity" hidden></p>
         <p id="course-save-status" role="status" aria-live="polite">Préparation de la séance…</p>
-        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
+        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-paper-toggle">Version papier</button><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
     </div>
     <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="true">
         <div class="course-group-heading"><h2 id="course-group-heading" tabindex="-1">Travailler ensemble</h2><button type="button" id="course-group-close">Revenir au cours</button></div>
@@ -200,6 +200,121 @@
     <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">J’ai compris l’objectif : commencer la première mission <span aria-hidden="true">→</span></a></nav>
 </header>
 
+<section id="course-paper-version" class="course-paper-version" hidden aria-labelledby="course-paper-title">
+    <article class="course-paper-sheet">
+        <header><p class="course-paper-class">Technologie — 3e</p><p class="course-paper-kicker">Cours et exercices — version papier</p><h2 id="course-paper-title"><span class="course-paper-number">Séance 41</span> — Choisir les constituants et câbler la cuve en simulation</h2><p>Tu réponds directement sur cette feuille. Les questions « Pour t’entraîner » sont à faire si tu as fini.</p></header>
+        
+        <section class="course-paper-section">
+            <h3>Pourquoi cette séance ?</h3>
+            
+<p>Problématique : Quels constituants choisir et comment les relier pour réaliser le prototype numérique de la cuve ?</p>
+    
+
+<p>En séance 25, tu as défini la chaîne d’information ; en séance 27, tu as modélisé le couvercle.</p>
+    
+
+<p>Aujourd’hui, tu assembles le prototype numérique.</p>
+    
+
+
+            
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 1 — Choisir les constituants</h3>
+            
+<p>Ta mission : Tu vas vérifier les constituants choisis par la classe pour le prototype de la cuve et leurs broches (document 1). On attend le rôle de la résistance de la LED et la raison du choix du bouton A.</p>
+    
+
+<div class="cours-table-wrapper"><table class="cours-table"><caption>Document 1 — Proposition de la classe</caption><thead><tr><th scope="col">Fonction</th><th scope="col">Constituant choisi</th><th scope="col">Broche</th></tr></thead><tbody><tr><td>Mesurer le niveau</td><td>Capteur à ultrasons</td><td>P1 (trig) et P2 (echo)</td></tr><tr><td>Alerter visuellement</td><td>LED rouge + résistance 220 Ω</td><td>P0</td></tr><tr><td>Alerter par le son</td><td>Buzzer</td><td>P8</td></tr><tr><td>Demander l’affichage</td><td>Bouton A de la carte</td><td>—</td></tr></tbody></table></div>
+    
+
+<ol><li>Lis la proposition de la classe (document 1).</li><li>Pour chaque constituant, vérifie qu’il remplit une fonction du cahier des charges.</li><li>Repère pourquoi la LED a une résistance.</li></ol>
+    
+
+<p>Pourquoi justifier chaque constituant ? Un constituant sans fonction coûte de l’argent et de l’énergie pour rien.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>D’après le document 1, pourquoi met-on une résistance en série avec la LED rouge de la cuve ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Pourquoi la classe utilise-t-elle le bouton A de la carte plutôt qu’un bouton externe ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-tableau"><span>Pour t’entraîner — D’après le document 1, quelle fonction du cahier des charges remplit chaque constituant ?</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th></tr></thead><tbody><tr><td>Bouton A</td><td></td></tr><tr><td>Buzzer</td><td></td></tr><tr><td>LED rouge</td><td></td></tr><tr><td>Capteur à ultrasons</td><td></td></tr></tbody></table></div></li><li><span>Que se passe-t-il si on branche la LED sans résistance sur P0 ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 2 — Câbler</h3>
+            
+<p>Pourquoi on change d’exercice ? Les constituants sont choisis. Câble-les.</p>
+    
+
+<p>Ta mission : Tu vas câbler le prototype numérique de la cuve dans Tinkercad Circuits, en suivant le document 1. On attend la broche de chaque constituant.</p>
+    
+
+<ol><li>Ouvre Tinkercad Circuits, nouveau circuit 3e_S41_groupe.</li><li>Place la micro:bit, le capteur à ultrasons, la LED, la résistance et le buzzer.</li><li>Relie chaque constituant à sa broche (document 1).</li><li>Relie toutes les masses (GND) entre elles.</li></ol>
+    
+
+<p>Pourquoi une masse commune ? Une tension se mesure toujours entre deux points : sans masse commune, les constituants ne « parlent » pas la même langue.</p>
+    
+
+<p>Ressource : Tinkercad Circuits — simulation de circuits avec micro:bit (https://www.tinkercad.com/learn/circuits)</p>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-tableau"><span>Note le câblage de ton circuit Tinkercad pour la cuve.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Constituant</th><th scope="col">Broche reliée</th></tr></thead><tbody><tr><td>LED (avec sa résistance)</td><td></td></tr><tr><td>Buzzer</td><td></td></tr><tr><td>Capteur à ultrasons (echo)</td><td></td></tr></tbody></table></div></li><li class="course-paper-tableau"><span>Pour t’entraîner — D’après le document 1, sur quelle broche brancher chaque constituant ?</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th></tr></thead><tbody><tr><td>Ultrasons — echo</td><td></td></tr><tr><td>Buzzer</td><td></td></tr><tr><td>LED rouge (avec sa résistance)</td><td></td></tr><tr><td>Ultrasons — trig</td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 3 — Simuler</h3>
+            
+<p>Pourquoi on change d’exercice ? Le circuit est câblé. Vérifie-le en simulation.</p>
+    
+
+<p>Ta mission : Tu vas vérifier ton câblage par une simulation avec un programme simple. On attend ce que fait la LED et ta conclusion sur le câblage.</p>
+    
+
+<ol><li>Écris un programme simple : allumer la LED si la distance est inférieure à 20 cm.</li><li>Lance la simulation.</li><li>Déplace l’objet devant le capteur et observe la LED.</li></ol>
+    
+
+<p>Pourquoi un programme simple ? Il vérifie seulement le câblage : s’il marche, on pourra charger le vrai programme sans doute sur les fils.</p>
+    
+
+<p>Ressource : Tinkercad Circuits — simulation de circuits avec micro:bit (https://www.tinkercad.com/learn/circuits)</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Décris le résultat de la simulation de ton circuit : que fait la LED quand l’objet s’approche du capteur ? Le câblage est-il bon ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-tableau"><span>Pour t’entraîner — Avec le programme « allumer la LED si distance &lt; 20 cm », que fait la LED ? Réponds par « Allumée » ou « Éteinte » et justifie.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th><th scope="col">Pourquoi ?</th></tr></thead><tbody><tr><td>Objet à 45 cm</td><td></td><td></td></tr><tr><td>Objet à 19 cm</td><td></td><td></td></tr><tr><td>Objet à 20 cm</td><td></td><td></td></tr><tr><td>Objet à 10 cm</td><td></td><td></td></tr></tbody></table></div></li><li><span>Dans ta simulation, la LED ne s’allume jamais, même à 5 cm. Quelle est la cause la plus probable ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Défi (facultatif) — Pour aller plus loin</h3>
+            
+<p>Toutes les masses doivent être reliées.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Que se passe-t-il si le capteur n’a pas la même masse que la carte ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Conclusion de ton travail</h3>
+            
+<p>Pourquoi on change d’exercice ? Il reste à répondre au problème de départ.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Réponds au problème du jour : quels constituants choisir et comment les relier pour le prototype numérique de la cuve ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>À retenir</h3>
+            
+<ul><li>Choisir des constituants selon le cahier des charges ; câbler aux bonnes broches ; simuler.</li></ul>
+    
+
+
+            
+        </section>
+        
+    </article>
+</section>
 
     <fieldset id="course-answers" class="course-answer-fields" disabled>
         <legend>Réponses aux activités</legend>
@@ -558,7 +673,7 @@
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-steps.js?v=20261029-steps-1"></script>
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-progress.js"></script>
-
+<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-paper-version.js?v=20261022-paper-tab-1"></script>
 
 
 <script type="module" src="/tifsec-test-eleves/assets/js/eleve/student-theme.js"></script>

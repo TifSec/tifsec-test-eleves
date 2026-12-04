@@ -47,7 +47,7 @@
     
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-activites.css?v=20261125-calcul">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-layout.css?v=20261029-mission-1">
-    
+    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-paper-version.css?v=20261204-tableau">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-sauvegarde.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/collaboration.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/student-evaluation.css">
@@ -101,7 +101,7 @@
     <div class="course-save-panel course-toolbar">
         <p id="course-identity" hidden></p>
         <p id="course-save-status" role="status" aria-live="polite">Préparation de la séance…</p>
-        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
+        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-paper-toggle">Version papier</button><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
     </div>
     <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="true">
         <div class="course-group-heading"><h2 id="course-group-heading" tabindex="-1">Travailler ensemble</h2><button type="button" id="course-group-close">Revenir au cours</button></div>
@@ -200,6 +200,115 @@
     <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">J’ai compris l’objectif : commencer la première mission <span aria-hidden="true">→</span></a></nav>
 </header>
 
+<section id="course-paper-version" class="course-paper-version" hidden aria-labelledby="course-paper-title">
+    <article class="course-paper-sheet">
+        <header><p class="course-paper-class">Technologie — 3e</p><p class="course-paper-kicker">Cours et exercices — version papier</p><h2 id="course-paper-title"><span class="course-paper-number">Séance 35</span> — Que doit décider la cuve ?</h2><p>Tu réponds directement sur cette feuille. Les questions « Pour t’entraîner » sont à faire si tu as fini.</p></header>
+        
+        <section class="course-paper-section">
+            <h3>Pourquoi cette séance ?</h3>
+            
+<p>Problématique : Quelles données la cuve utilise-t-elle, et quel algorithme décidera de ses actions ?</p>
+    
+
+<p>En séances 25 et 26, tu as défini les capteurs et la mesure. En séance 29, tu as utilisé des fonctions.</p>
+    
+
+<p>Aujourd’hui, la classe conçoit l’algorithme de la cuve et répartit les fonctions.</p>
+    
+
+
+            
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 1 — Entrées et sorties</h3>
+            
+<p>Ta mission : Tu vas lister les données que la carte de la cuve reçoit (entrées) et ce qu’elle commande (sorties), à partir de sa chaîne d’information (séance 25). On attend les deux listes.</p>
+    
+
+<ol><li>Relis la chaîne d’information de la cuve (séance 25).</li><li>Les entrées sont ce que la carte reçoit (capteurs, bouton).</li><li>Les sorties sont ce que la carte commande (pompe, LED, écran, radio).</li></ol>
+    
+
+<p>Pourquoi entrées et sorties ? Un algorithme transforme des entrées en sorties : il faut d’abord savoir lesquelles.</p>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-tableau"><span>Écris les entrées et les sorties de la carte de la cuve.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Type</th><th scope="col">Données</th></tr></thead><tbody><tr><td>Entrées</td><td></td></tr><tr><td>Sorties</td><td></td></tr></tbody></table></div></li><li class="course-paper-tableau"><span>Pour t’entraîner — Pour la carte de la cuve, chaque élément est-il une entrée ou une sortie ? Réponds par « Entrée » ou « Sortie » et justifie.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th><th scope="col">Pourquoi ?</th></tr></thead><tbody><tr><td>Message radio d’alerte</td><td></td><td></td></tr><tr><td>Distance mesurée par les ultrasons</td><td></td><td></td></tr><tr><td>Texte affiché sur l’écran</td><td></td><td></td></tr><tr><td>Appui sur le bouton</td><td></td><td></td></tr><tr><td>Capteur de pluie</td><td></td><td></td></tr><tr><td>Commande de la pompe</td><td></td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 2 — L’algorithme principal</h3>
+            
+<p>Pourquoi on change d’exercice ? Les données sont connues. Conçois les règles.</p>
+    
+
+<p>Ta mission : Tu vas écrire l’algorithme principal de la cuve à partir des règles décidées par la classe (ci-dessous), en appelant des fonctions. On attend un algorithme qui traite les quatre règles.</p>
+    
+
+<p>Règles décidées par la classe : alerte « pleine » au-dessus de 90 % ; pompe interdite sous 10 % ; affichage du volume quand on appuie sur le bouton ; envoi radio de l’alerte vers la salle.</p>
+    
+
+<ol><li>Lis les règles décidées par la classe.</li><li>Écris l’algorithme principal avec TOUJOURS, SI … ALORS, QUAND.</li><li>Remplace chaque action détaillée par l’appel d’une fonction (mesurerNiveau, declencherAlerte…).</li></ol>
+    
+
+<p>Pourquoi appeler des fonctions ? L’algorithme principal reste court et lisible ; chaque groupe programmera une fonction.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Écris l’algorithme principal de la cuve en langage naturel, en appelant des fonctions.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-tableau"><span>Pour t’entraîner — Que fait l’algorithme de la cuve dans chaque situation ?</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th></tr></thead><tbody><tr><td>Niveau 95 %</td><td></td></tr><tr><td>Niveau 90 %</td><td></td></tr><tr><td>Niveau 50 %</td><td></td></tr><tr><td>Niveau 5 %</td><td></td></tr></tbody></table></div></li><li><span>Pourquoi remplacer les actions détaillées par des appels de fonctions ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 3 — Répartir les fonctions</h3>
+            
+<p>Pourquoi on change d’exercice ? L’algorithme est écrit. Répartissez le travail.</p>
+    
+
+<p>Ta mission : Tu vas répartir avec la classe les fonctions de l’algorithme de la cuve entre les groupes. On attend la répartition notée.</p>
+    
+
+<ol><li>Liste les fonctions appelées dans ton algorithme.</li><li>Avec la classe, attribue chaque fonction à un groupe.</li><li>Note la tienne.</li></ol>
+    
+
+<p>Pourquoi répartir ? Comme dans une entreprise, chaque équipe programme une partie ; il faudra ensuite les assembler (séance 42).</p>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-tableau"><span>Note quel groupe programme chaque fonction de la cuve.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Fonction</th><th scope="col">Groupe</th></tr></thead><tbody><tr><td>mesurerNiveau</td><td></td></tr><tr><td>declencherAlerte</td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Défi (facultatif) — Pour aller plus loin</h3>
+            
+<p>Deux règles peuvent se contredire.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>La cuve est pleine et la pompe doit être bloquée : y a-t-il une contradiction dans les règles ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Conclusion de ton travail</h3>
+            
+<p>Pourquoi on change d’exercice ? Il reste à répondre au problème de départ.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Réponds au problème du jour : quelles données la cuve utilise-t-elle, et quel algorithme décidera de ses actions ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>À retenir</h3>
+            
+<ul><li>Concevoir un algorithme : entrées, sorties, règles, fonctions.</li></ul>
+    
+
+
+            
+        </section>
+        
+    </article>
+</section>
 
     <fieldset id="course-answers" class="course-answer-fields" disabled>
         <legend>Réponses aux activités</legend>
@@ -563,7 +672,7 @@
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-steps.js?v=20261029-steps-1"></script>
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-progress.js"></script>
-
+<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-paper-version.js?v=20261022-paper-tab-1"></script>
 
 
 <script type="module" src="/tifsec-test-eleves/assets/js/eleve/student-theme.js"></script>

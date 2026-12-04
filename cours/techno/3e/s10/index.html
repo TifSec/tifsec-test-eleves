@@ -47,7 +47,7 @@
     
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-activites.css?v=20261125-calcul">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-layout.css?v=20261029-mission-1">
-    
+    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-paper-version.css?v=20261204-tableau">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-sauvegarde.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/collaboration.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/student-evaluation.css">
@@ -101,7 +101,7 @@
     <div class="course-save-panel course-toolbar">
         <p id="course-identity" hidden></p>
         <p id="course-save-status" role="status" aria-live="polite">Préparation de la séance…</p>
-        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
+        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-paper-toggle">Version papier</button><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
     </div>
     <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="true">
         <div class="course-group-heading"><h2 id="course-group-heading" tabindex="-1">Travailler ensemble</h2><button type="button" id="course-group-close">Revenir au cours</button></div>
@@ -200,6 +200,118 @@
     <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">J’ai compris l’objectif : commencer la première mission <span aria-hidden="true">→</span></a></nav>
 </header>
 
+<section id="course-paper-version" class="course-paper-version" hidden aria-labelledby="course-paper-title">
+    <article class="course-paper-sheet">
+        <header><p class="course-paper-class">Technologie — 3e</p><p class="course-paper-kicker">Cours et exercices — version papier</p><h2 id="course-paper-title"><span class="course-paper-number">Séance 10</span> — Quel chemin suit mon message ?</h2><p>Tu réponds directement sur cette feuille.</p></header>
+        
+        <section class="course-paper-section">
+            <h3>Pourquoi cette séance ?</h3>
+            
+<p>Problématique : Par où passe un message envoyé à un ami à l’autre bout de la France ?</p>
+    
+
+<p>En séances 8 et 9, tu as vu comment une photo ou un texte devient une suite de 0 et de 1. En 4e, tu as étudié le réseau local du collège.</p>
+    
+
+<p>En 3e, tu sors du collège : comment un message traverse-t-il Internet ?</p>
+    
+
+
+            
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 1 — Le chemin</h3>
+            
+<p>Ta mission : Tu vas suivre le trajet d’une photo envoyée par Léa à Tom sur une messagerie, à partir de l’exemple expliqué. On attend les étapes du trajet remises dans l’ordre.</p>
+    
+
+<p>Exemple expliqué : Léa envoie une photo depuis son téléphone en Wi-Fi. Photo → box de Léa → réseau de son fournisseur → routeurs d’Internet → serveur de l’application de messagerie → réseau mobile de Tom → téléphone de Tom.</p>
+    
+
+<ol><li>Lis l’exemple expliqué : la photo de Léa.</li><li>Repère chaque équipement traversé, dans l’ordre.</li><li>Numérote les étapes du tableau de 1 à 5.</li></ol>
+    
+
+<p>Pourquoi passer par un serveur ? Le message n’est pas envoyé directement au téléphone de Tom : le serveur de l’application le garde et le transmet quand Tom est connecté.</p>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-tableau"><span>Remets dans l’ordre (1 à 5) le trajet d’un message envoyé par messagerie.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Étape</th><th scope="col">Numéro</th></tr></thead><tbody><tr><td>Serveur de l’application</td><td></td></tr><tr><td>Téléphone de l’expéditeur</td><td></td></tr><tr><td>Téléphone du destinataire</td><td></td></tr><tr><td>Box ou antenne de l’expéditeur</td><td></td></tr><tr><td>Routeurs d’Internet</td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 2 — Les paquets</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu connais le chemin. Le message voyage-t-il en un seul morceau ?</p>
+    
+
+<p>Ta mission : Tu vas comprendre pourquoi un message est découpé en paquets numérotés, à partir du texte ci-dessous. On attend le rôle du numéro et ce qui se passe quand un paquet se perd.</p>
+    
+
+<p>Une photo de 3 Mo est découpée en environ 2 000 paquets. Chaque paquet contient une partie de la photo, l’adresse de destination et son numéro.</p>
+    
+
+<ol><li>Lis le texte sur les paquets.</li><li>Imagine 2 000 morceaux qui prennent des routes différentes.</li><li>Demande-toi comment les remettre dans l’ordre, et que faire si un morceau se perd.</li></ol>
+    
+
+<p>Pourquoi découper ? Un gros fichier découpé passe par plusieurs chemins en même temps, et une erreur oblige à renvoyer un seul petit morceau, pas tout.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>La photo de Léa est découpée en paquets. Pourquoi chaque paquet porte-t-il un numéro ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Un paquet de la photo se perd en route. Que se passe-t-il ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 3 — Un réseau de réseaux</h3>
+            
+<p>Pourquoi on change d’exercice ? Tous ces réseaux sont reliés.</p>
+    
+
+<p>Ta mission : Tu vas expliquer l’expression « réseau de réseaux » en t’appuyant sur le réseau du collège étudié en 4e. On attend une explication avec le rôle des routeurs et l’exemple du collège.</p>
+    
+
+<ol><li>Rappelle-toi le réseau du collège (4e) : ordinateurs, commutateur, routeur.</li><li>Imagine des milliers de réseaux comme lui.</li><li>Explique ce qui les relie.</li></ol>
+    
+
+<p>Pourquoi « réseau de réseaux » ? Personne ne possède Internet en entier : chaque réseau garde son organisation et se relie aux autres par des routeurs.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Pourquoi dit-on qu’Internet est un « réseau de réseaux » ? Appuie-toi sur le réseau du collège vu en 4e.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Défi (facultatif) — Pour aller plus loin</h3>
+            
+<p>Plus de 95 % des communications entre continents passent par des câbles sous-marins.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Pourquoi pas par satellite ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Conclusion de ton travail</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu as suivi un message. Il reste à répondre au problème de départ.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Réponds au problème du jour : par où passe un message envoyé à un ami loin de chez toi ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>À retenir</h3>
+            
+<ul><li>Internet : réseau de réseaux reliés par des routeurs.</li><li>Les messages sont découpés en paquets numérotés.</li></ul>
+    
+
+
+            
+        </section>
+        
+    </article>
+</section>
 
     <fieldset id="course-answers" class="course-answer-fields" disabled>
         <legend>Réponses aux activités</legend>
@@ -585,7 +697,7 @@
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-steps.js?v=20261029-steps-1"></script>
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-progress.js"></script>
-
+<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-paper-version.js?v=20261022-paper-tab-1"></script>
 
 
 <script type="module" src="/tifsec-test-eleves/assets/js/eleve/student-theme.js"></script>

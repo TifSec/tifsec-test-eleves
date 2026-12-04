@@ -47,7 +47,7 @@
     
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-activites.css?v=20261125-calcul">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-layout.css?v=20261029-mission-1">
-    
+    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-paper-version.css?v=20261204-tableau">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-sauvegarde.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/collaboration.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/student-evaluation.css">
@@ -101,7 +101,7 @@
     <div class="course-save-panel course-toolbar">
         <p id="course-identity" hidden></p>
         <p id="course-save-status" role="status" aria-live="polite">Préparation de la séance…</p>
-        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
+        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-paper-toggle">Version papier</button><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
     </div>
     <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="true">
         <div class="course-group-heading"><h2 id="course-group-heading" tabindex="-1">Travailler ensemble</h2><button type="button" id="course-group-close">Revenir au cours</button></div>
@@ -200,6 +200,118 @@
     <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">J’ai compris l’objectif : commencer la première mission <span aria-hidden="true">→</span></a></nav>
 </header>
 
+<section id="course-paper-version" class="course-paper-version" hidden aria-labelledby="course-paper-title">
+    <article class="course-paper-sheet">
+        <header><p class="course-paper-class">Technologie — 3e</p><p class="course-paper-kicker">Cours et exercices — version papier</p><h2 id="course-paper-title"><span class="course-paper-number">Séance 5</span> — Comment une machine apprend-elle ?</h2><p>Tu réponds directement sur cette feuille.</p></header>
+        
+        <section class="course-paper-section">
+            <h3>Pourquoi cette séance ?</h3>
+            
+<p>Problématique : Comment une intelligence artificielle apprend-elle à reconnaître des images ?</p>
+    
+
+<p>En séance 3, tu as vu des innovations de rupture. L’intelligence artificielle en est une.</p>
+    
+
+<p>Aujourd’hui, tu entraînes toi-même une IA à reconnaître de l’eau claire et de l’eau trouble, utile pour notre future cuve.</p>
+    
+
+
+            
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 1 — Entraîner</h3>
+            
+<p>Ta mission : Tu vas entraîner une intelligence artificielle à reconnaître de l’eau claire et de l’eau trouble, dans Teachable Machine, avec les photos fournies par le professeur. On attend un modèle entraîné et l’explication du rôle des exemples.</p>
+    
+
+<ol><li>Ouvre Teachable Machine &gt; Projet d’image standard.</li><li>Classe 1 : « eau claire » ; ajoute les 20 photos fournies par le professeur.</li><li>Classe 2 : « eau trouble » ; ajoute les 20 photos fournies.</li><li>Clique sur « Entraîner le modèle ».</li></ol>
+    
+
+<p>Pourquoi des exemples ? Comme un enfant à qui on montre beaucoup de chats et de chiens, la machine compare les exemples ; plus il y en a, et plus ils sont variés, mieux elle classe.</p>
+    
+
+<p>Ressource : Teachable Machine (Google) — apprentissage automatique dans le navigateur (https://teachablemachine.withgoogle.com/)</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Dans Teachable Machine, que donnes-tu à la machine pour qu’elle apprenne à reconnaître l’eau claire ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Pourquoi faut-il beaucoup de photos variées d’eau claire et d’eau trouble pour entraîner le modèle ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 2 — Tester</h3>
+            
+<p>Pourquoi on change d’exercice ? Le modèle est entraîné. Est-il fiable ?</p>
+    
+
+<p>Ta mission : Tu vas tester le modèle que tu as entraîné sur des photos qu’il n’a jamais vues. On attend un tableau des réponses du modèle, avec les pourcentages de confiance.</p>
+    
+
+<ol><li>Clique sur « Aperçu » et charge les 6 photos de test fournies (jamais vues pendant l’entraînement).</li><li>Pour chacune, note la réponse attendue et la réponse du modèle avec son pourcentage.</li><li>Compte les erreurs.</li></ol>
+    
+
+<p>Pourquoi des photos jamais vues ? Une IA doit marcher sur des cas nouveaux : la tester sur ses propres exemples ne prouverait rien.</p>
+    
+
+<p>Ressource : Teachable Machine (Google) — apprentissage automatique dans le navigateur (https://teachablemachine.withgoogle.com/)</p>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-tableau"><span>Teste ton modèle avec les photos de test et note les résultats.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Photo de test</th><th scope="col">Réponse attendue</th><th scope="col">Réponse du modèle (et %)</th></tr></thead><tbody><tr><td>1</td><td>claire</td><td></td></tr><tr><td>2</td><td>trouble</td><td></td></tr><tr><td>3</td><td>claire</td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 3 — Expliquer une erreur</h3>
+            
+<p>Pourquoi on change d’exercice ? Le modèle n’est pas parfait. Comprends pourquoi.</p>
+    
+
+<p>Ta mission : Tu vas expliquer une erreur ou une hésitation de ton modèle et proposer comment mieux l’entraîner. On attend une cause plausible et une amélioration.</p>
+    
+
+<ol><li>Choisis une photo où le modèle hésite ou se trompe (ou imagine-la).</li><li>Cherche ce qui la rend différente des photos d’entraînement : éclairage, verre, fond…</li><li>Propose une amélioration de l’entraînement.</li></ol>
+    
+
+<p>Pourquoi chercher la cause ? Une IA se trompe pour une raison : le plus souvent, ses exemples ne couvraient pas ce cas.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Ton modèle a hésité ou s’est trompé sur une photo. Propose une explication et une amélioration de l’entraînement.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Défi (facultatif) — Pour aller plus loin</h3>
+            
+<p>Teachable Machine affiche un pourcentage de confiance.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Que signifie « 60 % claire » pour une photo ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Conclusion de ton travail</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu as entraîné une IA. Il reste à répondre au problème de départ.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Réponds au problème du jour : comment une IA apprend-elle à reconnaître des images ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>À retenir</h3>
+            
+<ul><li>Apprentissage automatique : exemples classés → modèle → test sur des images nouvelles.</li><li>La machine repère des régularités ; elle ne comprend pas.</li></ul>
+    
+
+
+            
+        </section>
+        
+    </article>
+</section>
 
     <fieldset id="course-answers" class="course-answer-fields" disabled>
         <legend>Réponses aux activités</legend>
@@ -575,7 +687,7 @@
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-steps.js?v=20261029-steps-1"></script>
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-progress.js"></script>
-
+<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-paper-version.js?v=20261022-paper-tab-1"></script>
 
 
 <script type="module" src="/tifsec-test-eleves/assets/js/eleve/student-theme.js"></script>

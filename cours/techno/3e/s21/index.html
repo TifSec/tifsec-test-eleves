@@ -47,7 +47,7 @@
     
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-activites.css?v=20261125-calcul">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-layout.css?v=20261029-mission-1">
-    
+    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-paper-version.css?v=20261204-tableau">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-sauvegarde.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/collaboration.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/student-evaluation.css">
@@ -101,7 +101,7 @@
     <div class="course-save-panel course-toolbar">
         <p id="course-identity" hidden></p>
         <p id="course-save-status" role="status" aria-live="polite">Préparation de la séance…</p>
-        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
+        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-paper-toggle">Version papier</button><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
     </div>
     <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="true">
         <div class="course-group-heading"><h2 id="course-group-heading" tabindex="-1">Travailler ensemble</h2><button type="button" id="course-group-close">Revenir au cours</button></div>
@@ -200,6 +200,115 @@
     <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">J’ai compris l’objectif : commencer la première mission <span aria-hidden="true">→</span></a></nav>
 </header>
 
+<section id="course-paper-version" class="course-paper-version" hidden aria-labelledby="course-paper-title">
+    <article class="course-paper-sheet">
+        <header><p class="course-paper-class">Technologie — 3e</p><p class="course-paper-kicker">Cours et exercices — version papier</p><h2 id="course-paper-title"><span class="course-paper-number">Séance 21</span> — Organiser notre projet</h2><p>Tu réponds directement sur cette feuille. Les questions « Pour t’entraîner » sont à faire si tu as fini.</p></header>
+        
+        <section class="course-paper-section">
+            <h3>Pourquoi cette séance ?</h3>
+            
+<p>Problématique : Comment construire le planning du projet de la cuve ?</p>
+    
+
+<p>En 5e et en 4e, le planning t’était fourni.</p>
+    
+
+<p>En 3e, c’est toi qui l’élabores, dans Calc.</p>
+    
+
+
+            
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 1 — Les dépendances</h3>
+            
+<p>Ta mission : Tu vas analyser les tâches du projet de la cuve et leurs dépendances, à partir du document 1. On attend l’explication d’une dépendance et ce qu’elle permet d’organiser.</p>
+    
+
+<div class="cours-table-wrapper"><table class="cours-table"><caption>Document 1 — Tâches du projet (simplifié)</caption><thead><tr><th scope="col">Tâche</th><th scope="col">Durée (séances)</th><th scope="col">Doit attendre…</th></tr></thead><tbody><tr><td>Schéma de la chaîne d’énergie</td><td>1</td><td>—</td></tr><tr><td>Choix de la source d’énergie</td><td>1</td><td>Schéma d’énergie</td></tr><tr><td>Chaîne d’information</td><td>2</td><td>—</td></tr><tr><td>Algorithme</td><td>1</td><td>Chaîne d’information</td></tr><tr><td>Programme</td><td>2</td><td>Algorithme</td></tr><tr><td>Tests</td><td>1</td><td>Programme</td></tr></tbody></table></div>
+    
+
+<ol><li>Lis le document 1 : chaque tâche, sa durée, ce qu’elle doit attendre.</li><li>Repère les tâches qui n’attendent rien : elles peuvent commencer tout de suite.</li><li>Repère les tâches qui en attendent une autre.</li></ol>
+    
+
+<p>Pourquoi des dépendances ? On ne peut pas tester un programme qui n’existe pas : l’ordre de certaines tâches est imposé.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>D’après le document 1, pourquoi la tâche « Programme » ne peut-elle pas commencer avant « Algorithme » ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>D’après le document 1, deux tâches qui ne dépendent pas l’une de l’autre…</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-tableau"><span>Pour t’entraîner — D’après le document 1, chaque tâche peut-elle commencer tout de suite ? Réponds par « Tout de suite » ou « Doit attendre une autre tâche » et justifie.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th><th scope="col">Pourquoi ?</th></tr></thead><tbody><tr><td>Algorithme</td><td></td><td></td></tr><tr><td>Chaîne d’information</td><td></td><td></td></tr><tr><td>Tests</td><td></td><td></td></tr><tr><td>Schéma de la chaîne d’énergie</td><td></td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 2 — Le planning dans Calc</h3>
+            
+<p>Pourquoi on change d’exercice ? Les dépendances sont claires. Construis le planning.</p>
+    
+
+<p>Ta mission : Tu vas construire dans Calc le planning du projet de la cuve, avec une formule qui calcule la séance de fin de chaque tâche. On attend deux lignes cohérentes avec les dépendances du document 1.</p>
+    
+
+<ol><li>Ouvre Calc et enregistre sous 3e_planning_groupe.ods.</li><li>Colonnes : Tâche, Responsable, Début (n° de séance), Durée, Fin.</li><li>En E2, écris =C2+D2-1, puis recopie vers le bas.</li><li>Vérifie que chaque tâche commence après la fin de celle qu’elle attend.</li></ol>
+    
+
+<p>Pourquoi « début + durée − 1 » ? Une tâche d’une séance qui commence en séance 35 finit en séance 35, pas 36.</p>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-tableau"><span>Recopie deux lignes du planning du projet de la cuve que tu as construit dans Calc.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Tâche</th><th scope="col">Responsable</th><th scope="col">Début</th><th scope="col">Fin</th></tr></thead><tbody><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr></tbody></table></div></li><li class="course-paper-calcul"><span>Pour t’entraîner — Dans le fichier, quelle est la séance de fin de la tâche « Programme » ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span></span></li><li class="course-paper-calcul"><span>Quelle est la séance de fin de la tâche « Chaîne d’information » ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span></span></li><li><span>Preuve de travail : quelle tâche du fichier ne respecte pas sa dépendance ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 3 — Vérifier le planning</h3>
+            
+<p>Pourquoi on change d’exercice ? Le planning est écrit. Vérifie-le.</p>
+    
+
+<p>Ta mission : Tu vas vérifier que ton planning respecte les dépendances entre tâches. On attend une vérification chiffrée sur les tâches « Programme » et « Tests ».</p>
+    
+
+<ol><li>Relis ton planning ligne par ligne.</li><li>Pour chaque tâche qui en attend une autre, compare sa séance de début à la fin de la tâche attendue.</li><li>Corrige si une tâche commence trop tôt.</li></ol>
+    
+
+<p>Pourquoi vérifier ? Une erreur de planning se paie plus tard : un groupe se retrouve sans travail ou en retard.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Dans ton planning, la tâche « Tests » commence-t-elle bien après la fin de « Programme » ? Donne les numéros de séance.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-calcul"><span>Pour t’entraîner — Corrige le planning : à quelle séance doit commencer « Tests » au plus tôt ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Défi (facultatif) — Pour aller plus loin</h3>
+            
+<p>Le chemin le plus long dans les dépendances donne la durée minimale du projet.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>D’après le document 1, quelle est la durée minimale (en séances) de la partie information → tests ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Conclusion de ton travail</h3>
+            
+<p>Pourquoi on change d’exercice ? Le planning est prêt. Il reste à répondre au problème de départ.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Réponds au problème du jour : comment construire le planning du projet de la cuve ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>À retenir</h3>
+            
+<ul><li>Planning : tâches, durées, dépendances, responsables.</li><li>Fin = début + durée − 1.</li></ul>
+    
+
+
+            
+        </section>
+        
+    </article>
+</section>
 
     <fieldset id="course-answers" class="course-answer-fields" disabled>
         <legend>Réponses aux activités</legend>
@@ -559,7 +668,7 @@
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-steps.js?v=20261029-steps-1"></script>
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-progress.js"></script>
-
+<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-paper-version.js?v=20261022-paper-tab-1"></script>
 
 
 <script type="module" src="/tifsec-test-eleves/assets/js/eleve/student-theme.js"></script>

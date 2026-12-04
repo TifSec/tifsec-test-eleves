@@ -47,7 +47,7 @@
     
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-activites.css?v=20261125-calcul">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-layout.css?v=20261029-mission-1">
-    
+    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-paper-version.css?v=20261204-tableau">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-sauvegarde.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/collaboration.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/student-evaluation.css">
@@ -101,7 +101,7 @@
     <div class="course-save-panel course-toolbar">
         <p id="course-identity" hidden></p>
         <p id="course-save-status" role="status" aria-live="polite">Préparation de la séance…</p>
-        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
+        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-paper-toggle">Version papier</button><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
     </div>
     <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="true">
         <div class="course-group-heading"><h2 id="course-group-heading" tabindex="-1">Travailler ensemble</h2><button type="button" id="course-group-close">Revenir au cours</button></div>
@@ -200,6 +200,118 @@
     <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">J’ai compris l’objectif : commencer la première mission <span aria-hidden="true">→</span></a></nav>
 </header>
 
+<section id="course-paper-version" class="course-paper-version" hidden aria-labelledby="course-paper-title">
+    <article class="course-paper-sheet">
+        <header><p class="course-paper-class">Technologie — 4e</p><p class="course-paper-kicker">Cours et exercices — version papier</p><h2 id="course-paper-title"><span class="course-paper-number">Séance 45</span> — La liaison radio est-elle fiable ?</h2><p>Tu réponds directement sur cette feuille. Les questions « Pour t’entraîner » sont à faire si tu as fini.</p></header>
+        
+        <section class="course-paper-section">
+            <h3>Pourquoi cette séance ?</h3>
+            
+<p>Problématique : Comment proposer et mener un protocole pour vérifier la portée de la liaison radio ?</p>
+    
+
+<p>En séance 44, émetteur et récepteur ont fonctionné dans le simulateur.</p>
+    
+
+<p>Aujourd’hui, on teste en vrai avec le tracker et la deuxième carte. Le cahier des charges (séance 41) demandait une réception à au moins 10 m.</p>
+    
+
+
+            
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 1 — Proposer le protocole</h3>
+            
+<p>Ta mission : Tu vas écrire le protocole d’un essai qui vérifie si la liaison radio entre le tracker (émetteur) et la deuxième carte (récepteur) fonctionne jusqu’à 10 m, comme le demande le cahier des charges de la séance 41. Tu t’appuies sur le réflexe R15. On attend trois lignes précises : ce que tu changes, ce que tu mesures, ce que tu gardes identique.</p>
+    
+
+<blockquote>Réflexe brevet n° 15 : j’écris ce que je change, ce que je mesure, ce que je garde identique.</blockquote>
+    
+
+<ol><li>Relis le critère du cahier des charges : « réception à au moins 10 m ».</li><li>Choisis ce que tu fais varier : la distance entre le tracker et la carte réceptrice (ou un obstacle).</li><li>Choisis ce que tu mesures : le nombre de messages reçus quand le tracker en envoie 10.</li><li>Liste tout ce qui doit rester identique pour que l’essai soit juste.</li></ol>
+    
+
+<p>Pourquoi compter des messages sur 10 ? Un seul message reçu ne prouve rien : sur 10 envois, on voit si la liaison est fiable ou si elle « décroche ».</p>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-tableau"><span>Écris ton protocole pour vérifier que la carte réceptrice reçoit bien les mesures du tracker à 10 m ou plus.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Rubrique</th><th scope="col">Mon protocole</th></tr></thead><tbody><tr><td>Ce que je change</td><td></td></tr><tr><td>Ce que je mesure</td><td></td></tr><tr><td>Ce que je garde identique</td><td></td></tr></tbody></table></div></li><li class="course-paper-tableau"><span>Pour t’entraîner — Dans le protocole de portée, que fais-tu de chaque élément ?</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th></tr></thead><tbody><tr><td>Les piles du récepteur</td><td></td></tr><tr><td>Le groupe radio</td><td></td></tr><tr><td>La distance entre les cartes</td><td></td></tr><tr><td>Le nombre de messages reçus sur 10</td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 2 — Exploiter les mesures</h3>
+            
+<p>Pourquoi on change d’exercice ? La classe applique le protocole retenu.</p>
+    
+
+<p>Ta mission : Tu vas exploiter les résultats de l’essai de portée réalisé par la classe avec le tracker et la carte réceptrice (document 1). On attend un pourcentage calculé et une conclusion sur le critère « 10 m » du cahier des charges.</p>
+    
+
+<div class="cours-table-wrapper"><table class="cours-table"><caption>Document 1 — Exemple de résultats (à remplacer par ceux de la classe)</caption><thead><tr><th scope="col">Distance</th><th scope="col">2 m</th><th scope="col">5 m</th><th scope="col">10 m</th><th scope="col">15 m</th><th scope="col">10 m derrière un mur</th></tr></thead><tbody><tr><td>Messages reçus sur 10</td><td>10</td><td>10</td><td>9</td><td>6</td><td>3</td></tr></tbody></table></div>
+    
+
+<ol><li>Le professeur téléverse le programme d’un groupe sur le tracker et sur la carte libre ; la classe applique le protocole retenu.</li><li>Lis les résultats mis en commun (document 1).</li><li>Calcule le pourcentage de messages reçus à 10 m.</li><li>Regarde aussi le cas « derrière un mur ».</li></ol>
+    
+
+<p>Pourquoi un pourcentage ? Il permet de comparer facilement avec un critère, même si on n’envoie pas toujours 10 messages.</p>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-calcul"><span>D’après le document 1, quel pourcentage des messages envoyés par le tracker est reçu à 10 m ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> %</span></li><li><span>Le critère du cahier des charges « réception à au moins 10 m » est-il respecté ? Justifie avec le document 1, et parle du mur.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-calcul"><span>Pour t’entraîner — D’après le document 1, quel pourcentage de messages est reçu à 15 m ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> %</span></li><li class="course-paper-calcul"><span>Combien de points de pourcentage le mur fait-il perdre à 10 m (90 % sans mur) ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> points</span></li><li class="course-paper-tableau"><span>Le critère « au moins 9 messages sur 10 » est-il respecté ? Réponds par « Respecté » ou « Non respecté » et justifie.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th><th scope="col">Pourquoi ?</th></tr></thead><tbody><tr><td>15 m</td><td></td><td></td></tr><tr><td>10 m</td><td></td><td></td></tr><tr><td>2 m</td><td></td><td></td></tr><tr><td>10 m derrière un mur</td><td></td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 3 — Améliorer l’installation</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu connais la portée. Utilise-la pour bien installer le récepteur.</p>
+    
+
+<p>Ta mission : Tu vas utiliser les résultats de l’essai pour conseiller un emplacement à la carte réceptrice du tracker dans la salle. On attend un conseil justifié par les mesures et un moyen de le vérifier.</p>
+    
+
+<ol><li>Reprends ta conclusion de la mission 2.</li><li>Cherche où placer la carte réceptrice dans la salle pour éviter les obstacles.</li><li>Propose une amélioration et dis comment la vérifier.</li></ol>
+    
+
+<p>Pourquoi proposer une amélioration ? Un test ne sert pas qu’à juger : il aide à mieux installer l’objet.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>D’après tes résultats, où conseilles-tu d’installer la carte réceptrice du tracker dans la salle ? Comment vérifierais-tu que ton conseil fonctionne ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Après les tests, que faut-il faire sur le tracker du collège ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Pour t’entraîner — Où conseilles-tu de placer la carte réceptrice ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Défi (facultatif) — Pour aller plus loin</h3>
+            
+<p>Certains messages arrivent mais sont perdus si le récepteur est occupé.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Comment la carte réceptrice pourrait-elle signaler qu’elle n’a rien reçu depuis 10 s ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Conclusion de ton travail</h3>
+            
+<p>Pourquoi on change d’exercice ? La liaison est testée. Il reste à répondre au problème de départ.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Réponds au problème du jour : comment as-tu vérifié la fiabilité de la liaison radio du tracker, et qu’as-tu conclu ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>À retenir</h3>
+            
+<ul><li>Fiabilité : messages reçus / messages envoyés, selon distance et obstacles.</li><li>On vérifie un critère du cahier des charges par un test.</li></ul>
+    
+
+
+            
+        </section>
+        
+    </article>
+</section>
 
     <fieldset id="course-answers" class="course-answer-fields" disabled>
         <legend>Réponses aux activités</legend>
@@ -572,7 +684,7 @@
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-steps.js?v=20261029-steps-1"></script>
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-progress.js"></script>
-
+<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-paper-version.js?v=20261022-paper-tab-1"></script>
 
 
 <script type="module" src="/tifsec-test-eleves/assets/js/eleve/student-theme.js"></script>

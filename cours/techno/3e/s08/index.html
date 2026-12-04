@@ -47,7 +47,7 @@
     
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-activites.css?v=20261125-calcul">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-layout.css?v=20261029-mission-1">
-    
+    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-paper-version.css?v=20261204-tableau">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-sauvegarde.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/collaboration.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/student-evaluation.css">
@@ -101,7 +101,7 @@
     <div class="course-save-panel course-toolbar">
         <p id="course-identity" hidden></p>
         <p id="course-save-status" role="status" aria-live="polite">Préparation de la séance…</p>
-        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
+        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-paper-toggle">Version papier</button><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
     </div>
     <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="true">
         <div class="course-group-heading"><h2 id="course-group-heading" tabindex="-1">Travailler ensemble</h2><button type="button" id="course-group-close">Revenir au cours</button></div>
@@ -200,6 +200,118 @@
     <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">J’ai compris l’objectif : commencer la première mission <span aria-hidden="true">→</span></a></nav>
 </header>
 
+<section id="course-paper-version" class="course-paper-version" hidden aria-labelledby="course-paper-title">
+    <article class="course-paper-sheet">
+        <header><p class="course-paper-class">Technologie — 3e</p><p class="course-paper-kicker">Cours et exercices — version papier</p><h2 id="course-paper-title"><span class="course-paper-number">Séance 8</span> — Comment l’ordinateur écrit-il un mot ?</h2><p>Tu réponds directement sur cette feuille.</p></header>
+        
+        <section class="course-paper-section">
+            <h3>Pourquoi cette séance ?</h3>
+            
+<p>Problématique : Comment un ordinateur représente-t-il des nombres et des lettres avec seulement des 0 et des 1 ?</p>
+    
+
+<p>En 5e, tu as vu les octets et les tailles de fichiers. Avant de suivre tes données sur Internet, tu découvres comment elles sont codées.</p>
+    
+
+<p>Aujourd’hui, tu découvres comment les 0 et les 1 deviennent des nombres et des lettres.</p>
+    
+
+
+            
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 1 — Du binaire au décimal</h3>
+            
+<p>Ta mission : Tu vas apprendre à lire un nombre écrit en binaire (avec des 0 et des 1), à l’aide de l’exemple expliqué. On attend deux nombres binaires convertis en décimal.</p>
+    
+
+<div class="cours-table-wrapper"><table class="cours-table"><caption>Exemple expliqué : 00001010 = 8 + 2 = 10</caption><thead><tr><th scope="col">128</th><th scope="col">64</th><th scope="col">32</th><th scope="col">16</th><th scope="col">8</th><th scope="col">4</th><th scope="col">2</th><th scope="col">1</th></tr></thead><tbody><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td><td>1</td><td>0</td></tr></tbody></table></div>
+    
+
+<ol><li>Lis l’exemple expliqué : chaque case a une valeur (128, 64, … 1).</li><li>Pour un nombre binaire, repère les cases qui contiennent 1.</li><li>Additionne leurs valeurs.</li></ol>
+    
+
+<p>Pourquoi des 0 et des 1 ? Dans un ordinateur, un fil est soit sous tension, soit non : deux états seulement, qu’on note 1 et 0.</p>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-calcul"><span>Que vaut le nombre binaire 00000101 en décimal ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span></span></li><li class="course-paper-calcul"><span>Que vaut le nombre binaire 00001111 en décimal ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 2 — Du décimal au binaire</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu sais lire le binaire. Fais l’inverse.</p>
+    
+
+<p>Ta mission : Tu vas écrire un nombre décimal (12) en binaire, avec la méthode des plus grandes valeurs. On attend le nombre sur 8 bits et la méthode.</p>
+    
+
+<ol><li>Prends le nombre 12.</li><li>Cherche la plus grande valeur du tableau qui tient dans 12 (8) : mets 1 dans sa case.</li><li>Recommence avec le reste (12 − 8 = 4).</li><li>Mets 0 dans les autres cases.</li></ol>
+    
+
+<p>Pourquoi commencer par la plus grande valeur ? Comme pour rendre la monnaie : on prend d’abord les gros billets.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Écris le nombre 12 en binaire sur 8 bits et explique ta méthode.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 3 — Le code ASCII</h3>
+            
+<p>Pourquoi on change d’exercice ? Les nombres sont codés. Et les lettres ?</p>
+    
+
+<p>Ta mission : Tu vas coder et décoder des mots avec le code ASCII, à partir de l’extrait de table du document 1. On attend un mot codé et un message décodé.</p>
+    
+
+<div class="cours-table-wrapper"><table class="cours-table"><caption>Document 1 — Extrait de la table ASCII</caption><thead><tr><th scope="col">Caractère</th><th scope="col">A</th><th scope="col">B</th><th scope="col">C</th><th scope="col">E</th><th scope="col">O</th><th scope="col">T</th></tr></thead><tbody><tr><td>Code</td><td>65</td><td>66</td><td>67</td><td>69</td><td>79</td><td>84</td></tr></tbody></table></div>
+    
+
+<ol><li>Lis le document 1 : le code de quelques lettres.</li><li>Pour coder un mot, remplace chaque lettre par son code.</li><li>Pour décoder, fais l’inverse.</li></ol>
+    
+
+<p>Pourquoi un code commun ? Tous les ordinateurs utilisent la même table : un texte écrit sur l’un se lit sur l’autre.</p>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-tableau"><span>Code le mot « EAU » avec la table ASCII du document 1.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Lettre</th><th scope="col">Code</th></tr></thead><tbody><tr><td>E</td><td></td></tr><tr><td>A</td><td></td></tr><tr><td>U (code 85)</td><td></td></tr></tbody></table></div></li><li><span>Décode le message 84 79 84 79 avec le document 1.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Défi (facultatif) — Pour aller plus loin</h3>
+            
+<p>Un octet = 8 bits.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Combien de valeurs différentes un octet peut-il représenter ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Conclusion de ton travail</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu sais coder en binaire. Il reste à répondre au problème de départ.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Réponds au problème du jour : comment un ordinateur représente-t-il nombres et lettres avec des 0 et des 1 ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>À retenir</h3>
+            
+<ul><li>Binaire : positions 1, 2, 4, 8, 16, 32, 64, 128.</li><li>ASCII : un code par caractère (A = 65).</li></ul>
+    
+
+
+            
+        </section>
+        
+    </article>
+</section>
 
     <fieldset id="course-answers" class="course-answer-fields" disabled>
         <legend>Réponses aux activités</legend>
@@ -577,7 +689,7 @@
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-steps.js?v=20261029-steps-1"></script>
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-progress.js"></script>
-
+<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-paper-version.js?v=20261022-paper-tab-1"></script>
 
 
 <script type="module" src="/tifsec-test-eleves/assets/js/eleve/student-theme.js"></script>

@@ -47,7 +47,7 @@
     
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-activites.css?v=20261125-calcul">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-layout.css?v=20261029-mission-1">
-    
+    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-paper-version.css?v=20261204-tableau">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-sauvegarde.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/collaboration.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/student-evaluation.css">
@@ -101,7 +101,7 @@
     <div class="course-save-panel course-toolbar">
         <p id="course-identity" hidden></p>
         <p id="course-save-status" role="status" aria-live="polite">Préparation de la séance…</p>
-        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
+        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-paper-toggle">Version papier</button><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
     </div>
     <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="true">
         <div class="course-group-heading"><h2 id="course-group-heading" tabindex="-1">Travailler ensemble</h2><button type="button" id="course-group-close">Revenir au cours</button></div>
@@ -200,6 +200,121 @@
     <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">J’ai compris l’objectif : commencer la première mission <span aria-hidden="true">→</span></a></nav>
 </header>
 
+<section id="course-paper-version" class="course-paper-version" hidden aria-labelledby="course-paper-title">
+    <article class="course-paper-sheet">
+        <header><p class="course-paper-class">Technologie — 4e</p><p class="course-paper-kicker">Cours et exercices — version papier</p><h2 id="course-paper-title"><span class="course-paper-number">Séance 20</span> — Avec quel appareil mesurer ?</h2><p>Tu réponds directement sur cette feuille. Les questions « Pour t’entraîner » sont à faire si tu as fini.</p></header>
+        
+        <section class="course-paper-section">
+            <h3>Pourquoi cette séance ?</h3>
+            
+<p>Problématique : Quel appareil choisir pour mesurer une grandeur, et comment le brancher ?</p>
+    
+
+<p>En 5e, on te disait quel appareil utiliser. En séance 19, tu as identifié les énergies de l’éolienne.</p>
+    
+
+<p>Aujourd’hui, tu choisis toi-même les appareils de mesure.</p>
+    
+
+
+            
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 1 — Grandeur, appareil, unité</h3>
+            
+<p>Ta mission : Tu vas apprendre à choisir l’appareil de mesure qui convient (multimètre, chronomètre, compte-tours…) pour des mesures sur l’éolienne, à l’aide du document 1. On attend le bon appareil pour chaque mesure.</p>
+    
+
+<blockquote>Réflexe brevet n° 11 : je choisis l’appareil de mesure et j’écris l’unité qu’il donne.</blockquote>
+    
+
+<div class="cours-table-wrapper"><table class="cours-table"><caption>Document 1</caption><thead><tr><th scope="col">Grandeur</th><th scope="col">Appareil</th><th scope="col">Unité</th></tr></thead><tbody><tr><td>Tension</td><td>Multimètre en voltmètre</td><td>volt (V)</td></tr><tr><td>Intensité</td><td>Multimètre en ampèremètre</td><td>ampère (A)</td></tr><tr><td>Durée</td><td>Chronomètre</td><td>seconde (s)</td></tr><tr><td>Vitesse de rotation</td><td>Compte-tours</td><td>tour par minute (tr/min)</td></tr></tbody></table></div>
+    
+
+<ol><li>Lis le document 1.</li><li>Pour chaque mesure demandée, repère la grandeur (tension, durée, rotation…).</li><li>Choisis l’appareil qui mesure cette grandeur.</li></ol>
+    
+
+<p>Pourquoi ce réflexe ? Une mesure n’a de sens qu’avec le bon appareil et la bonne unité : au brevet, l’unité oubliée coûte des points.</p>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-tableau"><span>Pour chaque mesure à faire sur l’éolienne de la classe, choisis l’appareil dans le document 1.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Je veux mesurer…</th><th scope="col">Appareil</th></tr></thead><tbody><tr><td>la vitesse de rotation du rotor</td><td></td></tr><tr><td>la tension de la génératrice</td><td></td></tr><tr><td>le temps que met le rotor à s’arrêter</td><td></td></tr></tbody></table></div></li><li class="course-paper-tableau"><span>Pour t’entraîner — Quel appareil et quelle unité pour chaque mesure ?</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th></tr></thead><tbody><tr><td>Durée pour que le rotor s’arrête</td><td></td></tr><tr><td>Courant qui traverse la LED</td><td></td></tr><tr><td>Tension aux bornes de la génératrice</td><td></td></tr><tr><td>Vitesse du rotor</td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 2 — Brancher le multimètre</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu sais choisir l’appareil. Encore faut-il bien le brancher.</p>
+    
+
+<p>Ta mission : Tu vas apprendre à brancher le multimètre en voltmètre ou en ampèremètre, à partir de l’exemple expliqué. On attend le bon branchement et des résultats écrits avec leur unité.</p>
+    
+
+<p>Exemple expliqué : pour mesurer la tension de la génératrice, on pose les deux pointes du multimètre sur ses deux bornes, sans ouvrir le circuit : c’est la dérivation.</p>
+    
+
+<ol><li>Lis l’exemple expliqué (voltmètre).</li><li>Retiens : tension = aux bornes (dérivation) ; intensité = dans le circuit (série).</li><li>Réponds, puis écris chaque mesure avec son unité.</li></ol>
+    
+
+<p>Pourquoi deux branchements ? L’intensité est le courant qui traverse le circuit : il doit passer dans l’ampèremètre. La tension se mesure entre deux points.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Comment brancher un ampèremètre pour mesurer le courant de la LED ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-tableau"><span>Voici trois affichages lus sur les appareils de mesure de l’éolienne. Écris chaque résultat avec la bonne unité.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Affichage</th><th scope="col">Résultat</th></tr></thead><tbody><tr><td>Multimètre sur V : 1,8</td><td></td></tr><tr><td>Multimètre sur A : 0,02</td><td></td></tr><tr><td>Compte-tours : 900</td><td></td></tr></tbody></table></div></li><li class="course-paper-tableau"><span>Pour t’entraîner — Comment brancher le multimètre ? Réponds par « En dérivation (aux bornes) » ou « En série (dans le circuit) » et justifie.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th><th scope="col">Pourquoi ?</th></tr></thead><tbody><tr><td>Pour mesurer une intensité</td><td></td><td></td></tr><tr><td>Pour mesurer une tension</td><td></td><td></td></tr></tbody></table></div></li><li class="course-paper-calcul"><span>Le multimètre affiche 20 mA. Combien d’ampères cela fait-il ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> A</span></li><li class="course-paper-calcul"><span>Le compte-tours affiche 900 tr/min. Combien de tours le rotor fait-il en une seconde ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 3 — Choisir pour une vraie question</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu connais les appareils. Choisis-en un pour une vraie question.</p>
+    
+
+<p>Ta mission : Tu vas choisir l’appareil et la méthode pour répondre à une vraie question : l’éolienne tourne-t-elle plus vite avec 3 ou 5 pales ? On attend l’appareil, son utilisation et ce que tu gardes identique.</p>
+    
+
+<ol><li>Lis la question.</li><li>Choisis la grandeur à mesurer, puis l’appareil.</li><li>Explique comment l’utiliser et ce que tu gardes identique.</li></ol>
+    
+
+<p>Pourquoi garder le même vent ? Pour comparer les rotors, seule la forme doit changer (réflexe n° 8).</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>On veut savoir si l’éolienne tourne plus vite avec 3 ou 5 pales. Quel appareil choisis-tu, et comment l’utilises-tu ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-tableau"><span>Pour t’entraîner — Pour comparer le rotor à 3 pales et celui à 5 pales, que fais-tu de chaque élément ?</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th></tr></thead><tbody><tr><td>Le réglage du ventilateur</td><td></td></tr><tr><td>Le rotor</td><td></td></tr><tr><td>La vitesse de rotation</td><td></td></tr><tr><td>La distance ventilateur-rotor</td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Défi (facultatif) — Pour aller plus loin</h3>
+            
+<p>La puissance électrique se calcule : P = U × I.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Avec 1,8 V et 0,02 A, calcule la puissance.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Conclusion de ton travail</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu sais choisir et brancher. Il reste à répondre au problème de départ.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Réponds au problème du jour : quel appareil choisir pour chaque grandeur, et comment brancher le multimètre ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>À retenir</h3>
+            
+<ul><li>Voltmètre en dérivation (V), ampèremètre en série (A), chronomètre (s), compte-tours (tr/min).</li><li>Réflexe R11.</li></ul>
+    
+
+
+            
+        </section>
+        
+    </article>
+</section>
 
     <fieldset id="course-answers" class="course-answer-fields" disabled>
         <legend>Réponses aux activités</legend>
@@ -619,7 +734,7 @@
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-steps.js?v=20261029-steps-1"></script>
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-progress.js"></script>
-
+<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-paper-version.js?v=20261022-paper-tab-1"></script>
 
 
 <script type="module" src="/tifsec-test-eleves/assets/js/eleve/student-theme.js"></script>

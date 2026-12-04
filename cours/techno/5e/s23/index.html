@@ -47,7 +47,7 @@
     
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-activites.css?v=20261125-calcul">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-layout.css?v=20261029-mission-1">
-    
+    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-paper-version.css?v=20261204-tableau">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-sauvegarde.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/collaboration.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/student-evaluation.css">
@@ -101,7 +101,7 @@
     <div class="course-save-panel course-toolbar">
         <p id="course-identity" hidden></p>
         <p id="course-save-status" role="status" aria-live="polite">Préparation de la séance…</p>
-        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
+        <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-paper-toggle">Version papier</button><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
     </div>
     <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="true">
         <div class="course-group-heading"><h2 id="course-group-heading" tabindex="-1">Travailler ensemble</h2><button type="button" id="course-group-close">Revenir au cours</button></div>
@@ -200,6 +200,121 @@
     <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">J’ai compris l’objectif : commencer la première mission <span aria-hidden="true">→</span></a></nav>
 </header>
 
+<section id="course-paper-version" class="course-paper-version" hidden aria-labelledby="course-paper-title">
+    <article class="course-paper-sheet">
+        <header><p class="course-paper-class">Technologie — 5e</p><p class="course-paper-kicker">Cours et exercices — version papier</p><h2 id="course-paper-title"><span class="course-paper-number">Séance 23</span> — Comment le mouvement passe-t-il du moteur à la pièce qui bouge ?</h2><p>Tu réponds directement sur cette feuille. Les questions « Pour t’entraîner » sont à faire si tu as fini.</p></header>
+        
+        <section class="course-paper-section">
+            <h3>Pourquoi cette séance ?</h3>
+            
+<p>Problématique : Comment le lecteur CD transmet-il et transforme-t-il le mouvement de ses moteurs ?</p>
+    
+
+<p>En séance 20, tu as découvert qu’un vieux lecteur CD peut avoir une seconde vie. Aujourd’hui, tu l’ouvres pour regarder ses mécanismes.</p>
+    
+
+<p>Un lecteur CD a deux moteurs : l’un fait sortir le tiroir, l’autre fait tourner le disque. Comment leur mouvement arrive-t-il jusqu’à la pièce qui bouge ?</p>
+    
+
+
+            
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 1 — Transmettre une rotation</h3>
+            
+<p>Ta mission : Tu vas observer un lecteur CD ouvert et retrouver, avec les documents 1 et 2, le mécanisme de chaque liaison entre un moteur et la pièce qu’il fait bouger. On attend le mécanisme de chaque liaison et le sens de rotation dans un engrenage.</p>
+    
+
+<div class="cours-table-wrapper"><table class="cours-table"><caption>Document 1 — Ce que l’on observe dans un lecteur CD ouvert (débranché)</caption><thead><tr><th scope="col">Pièce du lecteur CD</th><th scope="col">Ce que l’on observe</th></tr></thead><tbody><tr><td>Moteur du tiroir</td><td>petit moteur électrique, avec une petite poulie sur son axe</td></tr><tr><td>Courroie</td><td>élastique qui relie la petite poulie du moteur à une grande poulie</td></tr><tr><td>Roues dentées</td><td>la grande poulie porte une petite roue dentée qui fait tourner une autre roue dentée</td></tr><tr><td>Crémaillère</td><td>barre dentée fixée sous le tiroir : la dernière roue dentée la pousse</td></tr><tr><td>Moteur du disque</td><td>le disque est posé directement sur l’axe de son moteur</td></tr></tbody></table></div>
+    
+
+<div class="cours-table-wrapper"><table class="cours-table"><caption>Document 2 — Mécanismes qui transmettent une rotation</caption><thead><tr><th scope="col">Mécanisme</th><th scope="col">Ce qu’il fait</th></tr></thead><tbody><tr><td>Poulies et courroie</td><td>transmet une rotation à distance ; les deux poulies tournent dans le même sens</td></tr><tr><td>Engrenage (roues dentées en contact)</td><td>transmet une rotation ; les deux roues tournent en sens inverse</td></tr><tr><td>Pignons et chaîne</td><td>transmet une rotation à distance, sans glisser (comme sur un vélo)</td></tr><tr><td>Entraînement direct</td><td>la pièce est fixée sur l’axe du moteur : pas de mécanisme</td></tr></tbody></table></div>
+    
+
+<ol><li>Au poste maquette, ouvre et ferme le tiroir à la main (lecteur débranché, capot retiré par le professeur) et suis le mouvement depuis le moteur.</li><li>Lis le document 1 (ce que l’on observe) et le document 2 (les mécanismes).</li><li>Pour chaque liaison du tableau, cherche le mécanisme du document 2 qui lui correspond.</li></ol>
+    
+
+<p>Pourquoi un mécanisme ? Le moteur n’est presque jamais placé juste sur la pièce qui bouge : il faut transporter son mouvement, parfois en changeant sa vitesse ou son sens.</p>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-tableau"><span>D’après les documents 1 et 2 et ton observation, écris le mécanisme de chaque liaison du lecteur CD.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Liaison dans le lecteur CD</th><th scope="col">Mécanisme</th></tr></thead><tbody><tr><td>Petite poulie du moteur → grande poulie</td><td></td></tr><tr><td>Petite roue dentée → roue dentée suivante</td><td></td></tr><tr><td>Moteur du disque → disque</td><td></td></tr></tbody></table></div></li><li><span>Dans le lecteur CD, deux roues dentées sont en contact. La première tourne dans le sens des aiguilles d’une montre. Comment tourne la deuxième ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-tableau"><span>Pour t’entraîner — Dans quel sens tourne la deuxième pièce ? Réponds par « Même sens » ou « Sens inverse » et justifie.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th><th scope="col">Pourquoi ?</th></tr></thead><tbody><tr><td>Deux roues dentées en contact</td><td></td><td></td></tr><tr><td>Deux poulies reliées par une courroie</td><td></td><td></td></tr><tr><td>Deux pignons reliés par une chaîne de vélo</td><td></td><td></td></tr></tbody></table></div></li><li class="course-paper-calcul"><span>Trois roues dentées sont en contact à la suite. La première tourne dans le sens des aiguilles d’une montre. Combien de roues tournent dans ce même sens (la première comprise) ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 2 — Plus vite ou plus fort ?</h3>
+            
+<p>Pourquoi on change d’exercice ? Tu sais reconnaître un mécanisme. Regarde maintenant ce qu’il change à la vitesse.</p>
+    
+
+<p>Ta mission : Tu vas calculer, avec l’exemple des poulies, combien de tours fait le moteur du tiroir pour un tour de la grande poulie, puis le vérifier sur le lecteur CD de la classe. On attend un nombre de tours et l’intérêt de ce choix du fabricant.</p>
+    
+
+<ol><li>Lis l’exemple : une poulie de 10 mm de diamètre entraîne une poulie de 30 mm.</li><li>La grande poulie est 30 ÷ 10 = 3 fois plus grande : la petite doit faire 3 tours pour que la grande en fasse 1.</li><li>Fais le même calcul avec les poulies du lecteur CD de la question.</li><li>Au poste maquette, mesure à la règle le diamètre des deux poulies du lecteur de la classe : trouves-tu le même rapport ?</li></ol>
+    
+
+<p>Pourquoi une petite poulie sur le moteur ? Le petit moteur tourne très vite mais avec peu de force ; la grande poulie ralentit le mouvement et donne plus de force pour pousser le tiroir.</p>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-calcul"><span>Dans un lecteur CD, la poulie du moteur a un diamètre de 6 mm et la grande poulie un diamètre de 24 mm. Combien de tours fait le moteur pour 1 tour de la grande poulie ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> tours</span></li><li><span>Pourquoi le fabricant a-t-il mis une petite poulie sur le moteur et une grande poulie ensuite ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-calcul"><span>Pour t’entraîner — Une poulie de 5 mm entraîne une poulie de 40 mm. Combien de tours fait la petite pour 1 tour de la grande ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span></span></li><li class="course-paper-calcul"><span>Le moteur fait 1 200 tours par minute. La grande poulie est 4 fois plus grande. Combien de tours par minute fait-elle ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> tr/min</span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Mission 3 — Transformer un mouvement</h3>
+            
+<p>Pourquoi on change d’exercice ? Le mouvement peut aussi changer de nature.</p>
+    
+
+<p>Ta mission : Tu vas reconnaître, sur le lecteur CD, les pièces qui tournent et celles qui avancent en ligne droite, puis expliquer comment sort le tiroir. On attend le mouvement de chaque pièce et une explication pour le tiroir.</p>
+    
+
+<div class="cours-table-wrapper"><table class="cours-table"><caption>Document 3 — Transformer un mouvement</caption><thead><tr><th scope="col">Mécanisme</th><th scope="col">Mouvement d’entrée</th><th scope="col">Mouvement de sortie</th><th scope="col">Exemple</th></tr></thead><tbody><tr><td>Pignon et crémaillère</td><td>rotation</td><td>translation (ligne droite)</td><td>tiroir du lecteur CD</td></tr><tr><td>Vis et écrou</td><td>rotation</td><td>translation</td><td>chariot du laser qui avance sous le disque</td></tr><tr><td>Poulie et câble (treuil)</td><td>rotation</td><td>translation</td><td>cabine du monte-charge</td></tr></tbody></table></div>
+    
+
+<ol><li>Lis le document 3.</li><li>Au poste maquette, ouvre et ferme le tiroir à la main : regarde la dernière roue dentée et la crémaillère sous le tiroir.</li><li>Repère aussi le chariot du laser sous le disque : comment avance-t-il ?</li><li>Rotation = tourner autour d’un axe ; translation = avancer en ligne droite.</li></ol>
+    
+
+<p>Pourquoi transformer ? Les moteurs tournent, mais le tiroir et le chariot du laser doivent avancer en ligne droite.</p>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-tableau"><span>D’après le document 3 et ton observation, écris le mouvement de chaque pièce du lecteur CD (rotation ou translation).</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Pièce du lecteur CD</th><th scope="col">Mouvement</th></tr></thead><tbody><tr><td>Tiroir</td><td></td></tr><tr><td>Disque</td><td></td></tr><tr><td>Chariot du laser</td><td></td></tr></tbody></table></div></li><li><span>Explique comment le tiroir du lecteur CD transforme la rotation de son moteur en sortie du tiroir. Utilise « car ».</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-tableau"><span>Pour t’entraîner — Rotation ou translation ? Réponds par « Rotation » ou « Translation » et justifie.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th><th scope="col">Pourquoi ?</th></tr></thead><tbody><tr><td>La poulie du moteur</td><td></td><td></td></tr><tr><td>Le tiroir qui sort</td><td></td><td></td></tr><tr><td>Le chariot du laser qui avance</td><td></td><td></td></tr><tr><td>Le disque qui tourne</td><td></td><td></td></tr></tbody></table></div></li><li class="course-paper-tableau"><span>Quel mécanisme transforme la rotation en translation ?</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Ta réponse</th></tr></thead><tbody><tr><td>Tiroir du lecteur CD</td><td></td></tr><tr><td>Cabine du monte-charge</td><td></td></tr><tr><td>Chariot du laser</td><td></td></tr></tbody></table></div></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Défi (facultatif) — Pour aller plus loin</h3>
+            
+<p>Dans le tiroir, trois roues dentées se suivent : A entraîne B, qui entraîne C.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Si A tourne dans le sens des aiguilles d’une montre, dans quel sens tourne C ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>Conclusion de ton travail</h3>
+            
+<p>Pourquoi on change d’exercice ? Il reste à répondre au problème de départ.</p>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Réponds au problème du jour : comment le lecteur CD transmet-il et transforme-t-il le mouvement de ses moteurs ? Donne deux exemples de mécanismes.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>À retenir</h3>
+            
+<ul><li>Transmettre une rotation : poulies et courroie (même sens), engrenage (sens inverse), pignons et chaîne.</li><li>Transformer : pignon et crémaillère, vis et écrou, poulie et câble → translation.</li><li>Petite poulie qui entraîne une grande : moins vite, plus de force.</li></ul>
+    
+
+
+            
+        </section>
+        
+    </article>
+</section>
 
     <fieldset id="course-answers" class="course-answer-fields" disabled>
         <legend>Réponses aux activités</legend>
@@ -656,7 +771,7 @@
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-steps.js?v=20261029-steps-1"></script>
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-progress.js"></script>
-
+<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-paper-version.js?v=20261022-paper-tab-1"></script>
 
 
 <script type="module" src="/tifsec-test-eleves/assets/js/eleve/student-theme.js"></script>
