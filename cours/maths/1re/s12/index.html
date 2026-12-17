@@ -47,7 +47,7 @@
     
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-activites.css?v=20261125-calcul">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-layout.css?v=20261029-mission-1">
-    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-paper-version.css?v=20261204-tableau2">
+    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-paper-version.css?v=20261217-traces">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-sauvegarde.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/collaboration.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/student-evaluation.css">
@@ -124,7 +124,7 @@
         <h2>Ma progression</h2><p id="course-progress-label" role="status">Chargement de la copie…</p>
         <progress id="course-progress" max="1" value="0" aria-labelledby="course-progress-label"></progress>
         <p class="course-progress-help">Réponses remplies, pas forcément justes.</p>
-        <details class="course-step-list" id="course-step-list" open><summary>Étapes de la séance</summary><nav><ol><li><a href="#course-intro">Comprendre l’objectif</a></li><li><a href="#a01">Partie 1 — Lire et compléter un tableau croisé</a></li><li><a href="#a02">Partie 2 — Fréquences sur l’effectif total</a></li><li><a href="#a03">Partie 3 — Fréquences conditionnelles</a></li><li><a href="#a04">Encore des exercices (si tu as fini) — facultatif</a></li><li><a href="#course-summary">À retenir</a></li></ol></nav></details>
+        <details class="course-step-list" id="course-step-list" open><summary>Étapes de la séance</summary><nav><ol><li><a href="#course-intro">Comprendre l’objectif</a></li><li><a href="#a01">Partie 1 — Lire et compléter un tableau croisé</a></li><li><a href="#a02">Partie 2 — Fréquences sur l’effectif total</a></li><li><a href="#a03">Partie 3 — Fréquences conditionnelles</a></li><li><a href="#a05">Partie 4 — Géométrie : le volume d’un cylindre</a></li><li><a href="#a04">Encore des exercices (si tu as fini) — facultatif</a></li><li><a href="#course-summary">À retenir</a></li></ol></nav></details>
     </aside>
 
 <div class="course-reading">
@@ -242,7 +242,7 @@
 <p>2. Pourquoi le double contrôle</p>
     
 
-<ul><li>On compte les mêmes 100 cavaliers, rangés par discipline ou par âge.</li><li>Les deux façons d’additionner doivent donc donner 100.</li></ul>
+<ul><li>On compte les mêmes cavaliers, rangés par discipline ou par âge.</li><li>Les deux façons d’additionner doivent donc donner le même total.</li></ul>
     
 
 <h4>Exemple fait ensemble en classe</h4>
@@ -260,7 +260,7 @@
 <div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Discipline</th><th scope="col">Moins de 18 ans</th><th scope="col">18 ans et plus</th><th scope="col">Total</th></tr></thead><tbody><tr><td>CSO</td><td>30</td><td>20</td><td></td></tr><tr><td>Dressage</td><td>10</td><td>15</td><td></td></tr><tr><td>Randonnée</td><td>5</td><td>20</td><td></td></tr><tr><td>Total</td><td></td><td></td><td></td></tr></tbody></table></div>
     
 
-<p>Tableau croisé des 100 cavaliers licenciés du club (données fictives). Les cases vides sont à calculer.</p>
+<p>Tableau croisé des cavaliers licenciés du club (données fictives). Les cases vides sont à calculer.</p>
     
 
 
@@ -303,7 +303,7 @@
 <p>2. Avec 100 cavaliers</p>
     
 
-<ul><li>Sur 100, le nombre de la case est directement le pourcentage : 30 cavaliers = 30 %.</li></ul>
+<ul><li>Sur 100, le nombre de la case est directement le pourcentage : 15 cavaliers = 15 %.</li></ul>
     
 
 <h4>Exemple fait ensemble en classe</h4>
@@ -355,7 +355,7 @@
 <p>1. Pourquoi changer de total</p>
     
 
-<ul><li>« Parmi les mineurs, quelle part fait du CSO ? » : on ne regarde que les 45 mineurs.</li><li>30 sur 45 ≈ 66,7 %, alors que sur tout le club c’était 30 %.</li></ul>
+<ul><li>Exemple dans un autre club : 12 mineurs, dont 9 en CSO. « Parmi les mineurs » : on ne regarde que ces 12 mineurs.</li><li>9 ÷ 12 = 0,75 : 75 % des mineurs de ce club font du CSO, quel que soit le nombre d’adultes.</li></ul>
     
 
 <p>2. Pourquoi c’est utile</p>
@@ -381,6 +381,22 @@
 
 
             <ol class="course-paper-questions"><li><span>Série A — Parmi les cavaliers de CSO, part des mineurs, en % ? (en %)</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Parmi les randonneurs, part des majeurs, en % ? (en %)</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Parmi les mineurs, part qui fait du CSO, en % ? (en %)</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Parmi les majeurs, part qui fait du CSO, en % ? (en %)</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Série B — Le CSO attire-t-il plus les mineurs ou les majeurs ? Choix : Les mineurs / Les majeurs.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>« Parmi les cavaliers de dressage, part des mineurs » : par quoi divise-t-on ? Choix : 45 / 25 / 100.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Parmi les mineurs, part qui fait de la randonnée, en % ? (en %)</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>IV. Géométrie : le volume d’un cylindre</h3>
+            
+<p>Volume d’un cylindre = π × rayon² × hauteur. 1 m³ = 1 000 L. Utiliser la touche π de la calculatrice.</p>
+    
+
+<p>Une cuve à eau cylindrique (dimensions intérieures) :</p>
+    
+
+<figure class="cours-document"><img src="/tifsec-test-eleves/assets/images/graphiques/maths-1re-s12-cuve.svg" alt="Cylindre de 1,2 m de diamètre et de 1,5 m de hauteur." loading="lazy" decoding="async"></figure>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-calcul"><span>Quel est le rayon de la cuve ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> m</span></li><li class="course-paper-calcul"><span>Quel est le volume de la cuve ? Arrondir au centième.</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> m³</span></li><li class="course-paper-calcul"><span>En partant de 1,70 m³, combien de litres contient la cuve ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> L</span></li></ol>
         </section>
         
         <section class="course-paper-section">
@@ -449,7 +465,7 @@
 <p>2. Pourquoi le double contrôle</p>
     
 
-<ul><li>On compte les mêmes 100 cavaliers, rangés par discipline ou par âge.</li><li>Les deux façons d’additionner doivent donc donner 100.</li></ul>
+<ul><li>On compte les mêmes cavaliers, rangés par discipline ou par âge.</li><li>Les deux façons d’additionner doivent donc donner le même total.</li></ul>
     
 
 <h4>Exemple fait ensemble en classe</h4>
@@ -467,7 +483,7 @@
 <div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Discipline</th><th scope="col">Moins de 18 ans</th><th scope="col">18 ans et plus</th><th scope="col">Total</th></tr></thead><tbody><tr><td>CSO</td><td>30</td><td>20</td><td></td></tr><tr><td>Dressage</td><td>10</td><td>15</td><td></td></tr><tr><td>Randonnée</td><td>5</td><td>20</td><td></td></tr><tr><td>Total</td><td></td><td></td><td></td></tr></tbody></table></div>
     
 
-<p>Tableau croisé des 100 cavaliers licenciés du club (données fictives). Les cases vides sont à calculer.</p>
+<p>Tableau croisé des cavaliers licenciés du club (données fictives). Les cases vides sont à calculer.</p>
     
 
 
@@ -688,7 +704,7 @@
 <p>2. Avec 100 cavaliers</p>
     
 
-<ul><li>Sur 100, le nombre de la case est directement le pourcentage : 30 cavaliers = 30 %.</li></ul>
+<ul><li>Sur 100, le nombre de la case est directement le pourcentage : 15 cavaliers = 15 %.</li></ul>
     
 
 <h4>Exemple fait ensemble en classe</h4>
@@ -894,7 +910,7 @@
 <p>1. Pourquoi changer de total</p>
     
 
-<ul><li>« Parmi les mineurs, quelle part fait du CSO ? » : on ne regarde que les 45 mineurs.</li><li>30 sur 45 ≈ 66,7 %, alors que sur tout le club c’était 30 %.</li></ul>
+<ul><li>Exemple dans un autre club : 12 mineurs, dont 9 en CSO. « Parmi les mineurs » : on ne regarde que ces 12 mineurs.</li><li>9 ÷ 12 = 0,75 : 75 % des mineurs de ce club font du CSO, quel que soit le nombre d’adultes.</li></ul>
     
 
 <p>2. Pourquoi c’est utile</p>
@@ -1076,6 +1092,107 @@
         
         <nav class="course-mission-controls" aria-label="Continuer dans la séance">
             <a class="course-mission-back" href="#a02">← Étape précédente</a>
+            <a class="course-mission-next" href="#a05">Passer à l’étape suivante <span aria-hidden="true">→</span></a>
+        </nav>
+    </article>
+    
+    <article class="cours-activite" id="a05" data-course-step>
+        <div class="course-mission-heading"><span class="course-mission-number">Mission 4</span><span class="course-step-counter" data-course-step-counter></span><span class="course-mission-status" data-course-mission-status data-state="todo" aria-live="polite">À commencer</span></div>
+        <h2>Partie 4 — Géométrie : le volume d’un cylindre</h2>
+        
+        <p class="course-transition"><strong>Pourquoi on change d’exercice ?</strong> Pour finir, un peu de géométrie : ces formules servent souvent à l’écurie, on les entretient à chaque séance.</p>
+        <div class="course-mission-goal"><strong>Ta mission</strong><p>Choisis la bonne formule, écris ton calcul, puis le résultat.</p></div>
+        
+        
+
+        
+<p>Volume d’un cylindre = π × rayon² × hauteur. 1 m³ = 1 000 L. Utiliser la touche π de la calculatrice.</p>
+    
+
+<p>Une cuve à eau cylindrique (dimensions intérieures) :</p>
+    
+
+<figure class="cours-document"><img src="/tifsec-test-eleves/assets/images/graphiques/maths-1re-s12-cuve.svg" alt="Cylindre de 1,2 m de diamètre et de 1,5 m de hauteur." loading="lazy" decoding="async"></figure>
+    
+
+
+        
+        
+        <div class="cours-question" data-question="q01">
+            <p class="course-learning-label">À toi d’essayer avec les questions</p>
+            
+            <h3 id="a05-q01-label">Question 1 — Quel est le rayon de la cuve ?</h3>
+            
+
+            
+            
+                
+                <div class="cours-calcul-box">
+                <label class="cours-calcul-label" for="a05-q01-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
+                <textarea class="cours-calcul" id="a05-q01-calcul" data-answer-id="a05_q01_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
+                </div>
+                <div class="cours-resultat-box">
+                <label class="cours-resultat-label" for="a05-q01">🎯 Résultat <span>un nombre seulement, en m</span></label>
+                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a05-q01" data-answer-id="a05_q01" data-required="true" aria-labelledby="a05-q01-label"><span class="cours-resultat-unite">m</span></span>
+                </div>
+
+                
+            <details><summary>Un coup de pouce</summary><p>Moitié du diamètre.</p></details>
+            
+            
+        </div>
+        
+        <div class="cours-question" data-question="q02">
+            
+            
+            <h3 id="a05-q02-label">Question 2 — Quel est le volume de la cuve ? Arrondir au centième.</h3>
+            
+
+            
+            
+                
+                <div class="cours-calcul-box">
+                <label class="cours-calcul-label" for="a05-q02-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
+                <textarea class="cours-calcul" id="a05-q02-calcul" data-answer-id="a05_q02_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
+                </div>
+                <div class="cours-resultat-box">
+                <label class="cours-resultat-label" for="a05-q02">🎯 Résultat <span>un nombre seulement, en m³</span></label>
+                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a05-q02" data-answer-id="a05_q02" data-required="true" aria-labelledby="a05-q02-label"><span class="cours-resultat-unite">m³</span></span>
+                </div>
+
+                
+            <details><summary>Un coup de pouce</summary><p>π × rayon × rayon × hauteur.</p></details>
+            
+            
+        </div>
+        
+        <div class="cours-question" data-question="q03">
+            
+            
+            <h3 id="a05-q03-label">Question 3 — En partant de 1,70 m³, combien de litres contient la cuve ?</h3>
+            
+
+            
+            
+                
+                <div class="cours-calcul-box">
+                <label class="cours-calcul-label" for="a05-q03-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
+                <textarea class="cours-calcul" id="a05-q03-calcul" data-answer-id="a05_q03_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
+                </div>
+                <div class="cours-resultat-box">
+                <label class="cours-resultat-label" for="a05-q03">🎯 Résultat <span>un nombre seulement, en L</span></label>
+                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a05-q03" data-answer-id="a05_q03" data-required="true" aria-labelledby="a05-q03-label"><span class="cours-resultat-unite">L</span></span>
+                </div>
+
+                
+            <details><summary>Un coup de pouce</summary><p>× 1 000.</p></details>
+            
+            
+        </div>
+        
+        
+        <nav class="course-mission-controls" aria-label="Continuer dans la séance">
+            <a class="course-mission-back" href="#a03">← Étape précédente</a>
             <a class="course-mission-next" href="#a04">Passer à l’étape suivante <span aria-hidden="true">→</span></a>
         </nav>
     </article>
@@ -1170,7 +1287,7 @@
         
         
         <nav class="course-mission-controls" aria-label="Continuer dans la séance">
-            <a class="course-mission-back" href="#a03">← Étape précédente</a>
+            <a class="course-mission-back" href="#a05">← Étape précédente</a>
             <a class="course-mission-next" href="#course-summary">Faire le point <span aria-hidden="true">→</span></a>
         </nav>
     </article>

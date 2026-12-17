@@ -47,7 +47,7 @@
     
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-activites.css?v=20261125-calcul">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-layout.css?v=20261029-mission-1">
-    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-paper-version.css?v=20261204-tableau2">
+    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-paper-version.css?v=20261217-traces">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-sauvegarde.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/collaboration.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/student-evaluation.css">
@@ -124,7 +124,7 @@
         <h2>Ma progression</h2><p id="course-progress-label" role="status">Chargement de la copie…</p>
         <progress id="course-progress" max="1" value="0" aria-labelledby="course-progress-label"></progress>
         <p class="course-progress-help">Réponses remplies, pas forcément justes.</p>
-        <details class="course-step-list" id="course-step-list" open><summary>Étapes de la séance</summary><nav><ol><li><a href="#course-intro">Comprendre l’objectif</a></li><li><a href="#a01">Partie 1 — Additionner les termes</a></li><li><a href="#a02">Partie 2 — La somme d’une suite arithmétique</a></li><li><a href="#a03">Partie 3 — La somme d’une suite géométrique</a></li><li><a href="#a04">Encore des exercices (si tu as fini) — facultatif</a></li><li><a href="#course-summary">À retenir</a></li></ol></nav></details>
+        <details class="course-step-list" id="course-step-list" open><summary>Étapes de la séance</summary><nav><ol><li><a href="#course-intro">Comprendre l’objectif</a></li><li><a href="#a01">Partie 1 — Additionner les termes</a></li><li><a href="#a02">Partie 2 — La somme d’une suite arithmétique</a></li><li><a href="#a03">Partie 3 — La somme d’une suite géométrique</a></li><li><a href="#a05">Partie 4 — Géométrie : une cour en L</a></li><li><a href="#a04">Encore des exercices (si tu as fini) — facultatif</a></li><li><a href="#course-summary">À retenir</a></li></ol></nav></details>
     </aside>
 
 <div class="course-reading">
@@ -352,7 +352,7 @@
 <p>2. Vérification</p>
     
 
-<ul><li>u₀ = 200, q = 2, 3 termes : 200 × (1 − 8) ÷ (1 − 2) = 200 × 7 = 1 400.</li><li>C’est bien 200 + 400 + 800.</li></ul>
+<ul><li>u₀ = 10, q = 3, 3 termes : 10 × (1 − 27) ÷ (1 − 3) = 10 × 13 = 130.</li><li>C’est bien 10 + 30 + 90.</li></ul>
     
 
 <h4>Exemple fait ensemble en classe</h4>
@@ -368,7 +368,23 @@
     
 
 
-            <ol class="course-paper-questions"><li><span>Série A — u₀ = 100, q = 2, 4 termes : somme ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>u₀ = 1 000, q = 0,5, 3 termes : somme ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>u₀ = 400, q = 1,03, 10 termes : somme (au centime) ? (en €)</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>u₀ = 500, q = 1,1, 3 termes : somme ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Série B — Un club gagne 50 licences la 1re année, puis 10 % de plus chaque année. Total sur 5 ans (au dixième) ? (en licences)</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Pension sur 10 ans : A (+12 € par an, départ 350 €) totalise 4 040 € ; B (+3 %, départ 400 €) ≈ 4 585,55 €. La moins chère sur 10 ans ? Choix : A / B.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Différence entre les deux totaux (au centime) ? (en €)</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+            <ol class="course-paper-questions"><li><span>Série A — u₀ = 100, q = 2, 4 termes : somme ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>u₀ = 1 000, q = 0,5, 3 termes : somme ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>u₀ = 400, q = 1,03, 10 termes : somme (au centime) ? (en €)</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>u₀ = 500, q = 1,1, 3 termes : somme ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Série B — Un club gagne 50 licences la 1re année, puis 10 % de plus chaque année. Total sur 5 ans (au dixième) ? (en licences)</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Pension sur 10 ans : A (départ 350 €, + 12 € par an) ou B (départ 400 €, + 3 % par an). Laquelle coûte le moins cher en tout ? Choix : A / B.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Différence entre les deux totaux (au centime) ? (en €)</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>IV. Géométrie : une cour en L</h3>
+            
+<p>Pour une figure composée : la découper en rectangles, ou partir du grand rectangle et enlever ce qui manque.</p>
+    
+
+<p>Plan d’une cour d’écurie (tous les angles sont droits) :</p>
+    
+
+<figure class="cours-document"><img src="/tifsec-test-eleves/assets/images/graphiques/maths-1re-s20-cour-en-l.svg" alt="Cour en L : 30 m de long, 20 m de large, avec un coin manquant de 12 m sur 8 m." loading="lazy" decoding="async"></figure>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-calcul"><span>Quelle est l’aire de la cour ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> m²</span></li><li class="course-paper-calcul"><span>Quel est le périmètre de la cour ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> m</span></li><li class="course-paper-calcul"><span>On recouvre la cour de gravier à 6 € le m². Quel est le coût total ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> €</span></li></ol>
         </section>
         
         <section class="course-paper-section">
@@ -879,7 +895,7 @@
 <p>2. Vérification</p>
     
 
-<ul><li>u₀ = 200, q = 2, 3 termes : 200 × (1 − 8) ÷ (1 − 2) = 200 × 7 = 1 400.</li><li>C’est bien 200 + 400 + 800.</li></ul>
+<ul><li>u₀ = 10, q = 3, 3 termes : 10 × (1 − 27) ÷ (1 − 3) = 10 × 13 = 130.</li><li>C’est bien 10 + 30 + 90.</li></ul>
     
 
 <h4>Exemple fait ensemble en classe</h4>
@@ -1020,7 +1036,7 @@
         <div class="cours-question" data-question="q06">
             
             
-            <h3 id="a03-q06-label">Question 6 — Pension sur 10 ans : A (+12 € par an, départ 350 €) totalise 4 040 € ; B (+3 %, départ 400 €) ≈ 4 585,55 €. La moins chère sur 10 ans ?</h3>
+            <h3 id="a03-q06-label">Question 6 — Pension sur 10 ans : A (départ 350 €, + 12 € par an) ou B (départ 400 €, + 3 % par an). Laquelle coûte le moins cher en tout ?</h3>
             
 
             
@@ -1052,7 +1068,7 @@
                 </div>
 
                 
-            <details><summary>Un coup de pouce</summary><p>4 585,55 − 4 040.</p></details>
+            <details><summary>Un coup de pouce</summary><p>Grand total − petit total.</p></details>
             
             
         </div>
@@ -1060,6 +1076,107 @@
         
         <nav class="course-mission-controls" aria-label="Continuer dans la séance">
             <a class="course-mission-back" href="#a02">← Étape précédente</a>
+            <a class="course-mission-next" href="#a05">Passer à l’étape suivante <span aria-hidden="true">→</span></a>
+        </nav>
+    </article>
+    
+    <article class="cours-activite" id="a05" data-course-step>
+        <div class="course-mission-heading"><span class="course-mission-number">Mission 4</span><span class="course-step-counter" data-course-step-counter></span><span class="course-mission-status" data-course-mission-status data-state="todo" aria-live="polite">À commencer</span></div>
+        <h2>Partie 4 — Géométrie : une cour en L</h2>
+        
+        <p class="course-transition"><strong>Pourquoi on change d’exercice ?</strong> Pour finir, un peu de géométrie : ces formules servent souvent à l’écurie, on les entretient à chaque séance.</p>
+        <div class="course-mission-goal"><strong>Ta mission</strong><p>Choisis la bonne formule, écris ton calcul, puis le résultat.</p></div>
+        
+        
+
+        
+<p>Pour une figure composée : la découper en rectangles, ou partir du grand rectangle et enlever ce qui manque.</p>
+    
+
+<p>Plan d’une cour d’écurie (tous les angles sont droits) :</p>
+    
+
+<figure class="cours-document"><img src="/tifsec-test-eleves/assets/images/graphiques/maths-1re-s20-cour-en-l.svg" alt="Cour en L : 30 m de long, 20 m de large, avec un coin manquant de 12 m sur 8 m." loading="lazy" decoding="async"></figure>
+    
+
+
+        
+        
+        <div class="cours-question" data-question="q01">
+            <p class="course-learning-label">À toi d’essayer avec les questions</p>
+            
+            <h3 id="a05-q01-label">Question 1 — Quelle est l’aire de la cour ?</h3>
+            
+
+            
+            
+                
+                <div class="cours-calcul-box">
+                <label class="cours-calcul-label" for="a05-q01-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
+                <textarea class="cours-calcul" id="a05-q01-calcul" data-answer-id="a05_q01_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
+                </div>
+                <div class="cours-resultat-box">
+                <label class="cours-resultat-label" for="a05-q01">🎯 Résultat <span>un nombre seulement, en m²</span></label>
+                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a05-q01" data-answer-id="a05_q01" data-required="true" aria-labelledby="a05-q01-label"><span class="cours-resultat-unite">m²</span></span>
+                </div>
+
+                
+            <details><summary>Un coup de pouce</summary><p>Grand rectangle moins le coin manquant.</p></details>
+            
+            
+        </div>
+        
+        <div class="cours-question" data-question="q02">
+            
+            
+            <h3 id="a05-q02-label">Question 2 — Quel est le périmètre de la cour ?</h3>
+            
+
+            
+            
+                
+                <div class="cours-calcul-box">
+                <label class="cours-calcul-label" for="a05-q02-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
+                <textarea class="cours-calcul" id="a05-q02-calcul" data-answer-id="a05_q02_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
+                </div>
+                <div class="cours-resultat-box">
+                <label class="cours-resultat-label" for="a05-q02">🎯 Résultat <span>un nombre seulement, en m</span></label>
+                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a05-q02" data-answer-id="a05_q02" data-required="true" aria-labelledby="a05-q02-label"><span class="cours-resultat-unite">m</span></span>
+                </div>
+
+                
+            <details><summary>Un coup de pouce</summary><p>Trouve d’abord les deux longueurs qui manquent.</p></details>
+            
+            
+        </div>
+        
+        <div class="cours-question" data-question="q03">
+            
+            
+            <h3 id="a05-q03-label">Question 3 — On recouvre la cour de gravier à 6 € le m². Quel est le coût total ?</h3>
+            
+
+            
+            
+                
+                <div class="cours-calcul-box">
+                <label class="cours-calcul-label" for="a05-q03-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
+                <textarea class="cours-calcul" id="a05-q03-calcul" data-answer-id="a05_q03_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
+                </div>
+                <div class="cours-resultat-box">
+                <label class="cours-resultat-label" for="a05-q03">🎯 Résultat <span>un nombre seulement, en €</span></label>
+                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a05-q03" data-answer-id="a05_q03" data-required="true" aria-labelledby="a05-q03-label"><span class="cours-resultat-unite">€</span></span>
+                </div>
+
+                
+            <details><summary>Un coup de pouce</summary><p>Aire × prix au m².</p></details>
+            
+            
+        </div>
+        
+        
+        <nav class="course-mission-controls" aria-label="Continuer dans la séance">
+            <a class="course-mission-back" href="#a03">← Étape précédente</a>
             <a class="course-mission-next" href="#a04">Passer à l’étape suivante <span aria-hidden="true">→</span></a>
         </nav>
     </article>
@@ -1154,7 +1271,7 @@
         
         
         <nav class="course-mission-controls" aria-label="Continuer dans la séance">
-            <a class="course-mission-back" href="#a03">← Étape précédente</a>
+            <a class="course-mission-back" href="#a05">← Étape précédente</a>
             <a class="course-mission-next" href="#course-summary">Faire le point <span aria-hidden="true">→</span></a>
         </nav>
     </article>

@@ -47,7 +47,7 @@
     
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-activites.css?v=20261125-calcul">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-layout.css?v=20261029-mission-1">
-    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-paper-version.css?v=20261204-tableau2">
+    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-paper-version.css?v=20261217-traces">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-sauvegarde.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/collaboration.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/student-evaluation.css">
@@ -124,7 +124,7 @@
         <h2>Ma progression</h2><p id="course-progress-label" role="status">Chargement de la copie…</p>
         <progress id="course-progress" max="1" value="0" aria-labelledby="course-progress-label"></progress>
         <p class="course-progress-help">Réponses remplies, pas forcément justes.</p>
-        <details class="course-step-list" id="course-step-list" open><summary>Étapes de la séance</summary><nav><ol><li><a href="#course-intro">Comprendre l’objectif</a></li><li><a href="#a01">Partie 1 — Le nuage de points</a></li><li><a href="#a02">Partie 2 — Le point moyen</a></li><li><a href="#a03">Partie 3 — Faire une prévision</a></li><li><a href="#a04">Encore des exercices (si tu as fini) — facultatif</a></li><li><a href="#course-summary">À retenir</a></li></ol></nav></details>
+        <details class="course-step-list" id="course-step-list" open><summary>Étapes de la séance</summary><nav><ol><li><a href="#course-intro">Comprendre l’objectif</a></li><li><a href="#a01">Partie 1 — Le nuage de points</a></li><li><a href="#a02">Partie 2 — Le point moyen</a></li><li><a href="#a03">Partie 3 — Faire une prévision</a></li><li><a href="#a05">Partie 4 — Tracer un nuage de points</a></li><li><a href="#a06">Partie 5 — Géométrie : les échelles</a></li><li><a href="#a04">Encore des exercices (si tu as fini) — facultatif</a></li><li><a href="#course-summary">À retenir</a></li></ol></nav></details>
     </aside>
 
 <div class="course-reading">
@@ -262,7 +262,7 @@
 <div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Âge x (mois)</th><th scope="col">2</th><th scope="col">4</th><th scope="col">6</th><th scope="col">8</th><th scope="col">10</th><th scope="col">12</th></tr></thead><tbody><tr><td>Poids y (kg)</td><td>120</td><td>170</td><td>230</td><td>280</td><td>330</td><td>370</td></tr></tbody></table></div>
     
 
-<figure class="cours-document"><img src="/tifsec-test-eleves/assets/images/graphiques/maths-1re-s14-classique-nuage.svg" alt="Nuage de points âge-poids des 6 poulains ; la croix rouge est le point moyen G." loading="lazy" decoding="async"><figcaption>Nuage de points âge-poids des 6 poulains ; la croix rouge est le point moyen G.</figcaption></figure>
+<figure class="cours-document"><img src="/tifsec-test-eleves/assets/images/graphiques/maths-1re-s14-nuage-poulains.svg" alt="Nuage de points : âge et poids des 6 poulains (données fictives)." loading="lazy" decoding="async"><figcaption>Nuage de points : âge et poids des 6 poulains (données fictives).</figcaption></figure>
     
 
 
@@ -324,7 +324,7 @@
     
 
 
-            <ol class="course-paper-questions"><li><span>Série A — Somme des x ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>x̄ ? (en mois)</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Somme des y ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>ȳ ? (en kg)</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Le point moyen est… Choix : G(250 ; 7) / G(7 ; 250) / G(42 ; 1 500).</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Série B — Points (2 ; 5), (4 ; 9), (6 ; 13), (8 ; 17) : x̄ ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Même nuage : ȳ ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+            <ol class="course-paper-questions"><li><span>Série A — Somme des x ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>x̄ ? (en mois)</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Somme des y ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>ȳ ? (en kg)</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Comment écrit-on le point moyen ? Choix : G(ȳ ; x̄) / G(x̄ ; ȳ) / G(somme des x ; somme des y).</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Série B — Points (2 ; 5), (4 ; 9), (6 ; 13), (8 ; 17) : x̄ ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Même nuage : ȳ ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
         </section>
         
         <section class="course-paper-section">
@@ -363,7 +363,7 @@
 <p>2. Pourquoi pas trop loin</p>
     
 
-<ul><li>À 5 ans (60 mois), la droite donnerait 1 575 kg : impossible.</li><li>La croissance ralentit : la droite n’est valable que sur la période mesurée.</li></ul>
+<ul><li>Un poulain ne grossit pas toute sa vie au même rythme.</li><li>La croissance ralentit : la droite n’est valable que sur la période mesurée.</li></ul>
     
 
 <h4>Exemple fait ensemble en classe</h4>
@@ -379,7 +379,33 @@
     
 
 
-            <ol class="course-paper-questions"><li><span>Série A — Que donne la droite pour x = 7 ? (en kg)</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Prévision du poids à 5 mois ? (en kg)</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Prévision du poids à 11 mois ? (en kg)</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Prévision du poids à 3 mois ? (en kg)</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Série B — À quel âge la droite prévoit-elle 325 kg ? (en mois)</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Peut-on prévoir le poids à 60 mois avec cette droite ? Choix : Oui : 1 575 kg / Non, c’est trop loin des mesures.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+            <ol class="course-paper-questions"><li><span>Série A — Que donne la droite pour x = 7 ? (en kg)</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Prévision du poids à 5 mois ? (en kg)</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Prévision du poids à 11 mois ? (en kg)</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Prévision du poids à 3 mois ? (en kg)</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Série B — À quel âge la droite prévoit-elle 325 kg ? (en mois)</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Peut-on prévoir le poids à 60 mois avec cette droite ? Choix : Oui, on remplace x par 60 / Non, c’est trop loin des mesures.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>IV. Tracer un nuage de points</h3>
+            
+<p>Périmètre du thorax et poids de 6 chevaux (données fictives). Le thorax se mesure avec un mètre ruban : c’est une façon d’estimer le poids sans balance.</p>
+    
+
+<div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Périmètre x (cm)</th><th scope="col">140</th><th scope="col">150</th><th scope="col">160</th><th scope="col">170</th><th scope="col">180</th><th scope="col">190</th></tr></thead><tbody><tr><td>Poids y (kg)</td><td>240</td><td>290</td><td>350</td><td>410</td><td>490</td><td>560</td></tr></tbody></table></div>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-calcul"><span>Calculer x̄, la moyenne des périmètres.</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> cm</span></li><li class="course-paper-calcul"><span>Calculer ȳ, la moyenne des poids.</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> kg</span></li><li class="course-paper-trace"><span>Placer les 6 points (x ; y), puis le point moyen G avec une croix rouge. 1 petit carreau = 1 cm en bas et 10 kg à gauche. Attention : les axes ne partent pas de 0.</span><img class="course-paper-figure" src="/tifsec-test-eleves/assets/images/graphiques/maths-1re-s14-tracer-nuage.svg" alt="Repère vierge : périmètre de 130 à 200 cm en bas, poids de 200 à 600 kg à gauche."></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>V. Géométrie : les échelles</h3>
+            
+<p>Échelle 1/200 : 1 cm sur le plan représente 200 cm, soit 2 m, en réalité.</p>
+    
+
+<p>On dessine le plan d’une écurie à l’échelle 1/200.</p>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-calcul"><span>L’écurie mesure 24 m de long. Quelle est sa longueur sur le plan ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> cm</span></li><li class="course-paper-calcul"><span>Sur le plan, un box mesure 1,8 cm de large. Quelle est sa largeur réelle ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> m</span></li></ol>
         </section>
         
         <section class="course-paper-section">
@@ -466,7 +492,7 @@
 <div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Âge x (mois)</th><th scope="col">2</th><th scope="col">4</th><th scope="col">6</th><th scope="col">8</th><th scope="col">10</th><th scope="col">12</th></tr></thead><tbody><tr><td>Poids y (kg)</td><td>120</td><td>170</td><td>230</td><td>280</td><td>330</td><td>370</td></tr></tbody></table></div>
     
 
-<figure class="cours-document"><img src="/tifsec-test-eleves/assets/images/graphiques/maths-1re-s14-classique-nuage.svg" alt="Nuage de points âge-poids des 6 poulains ; la croix rouge est le point moyen G." loading="lazy" decoding="async"><figcaption>Nuage de points âge-poids des 6 poulains ; la croix rouge est le point moyen G.</figcaption></figure>
+<figure class="cours-document"><img src="/tifsec-test-eleves/assets/images/graphiques/maths-1re-s14-nuage-poulains.svg" alt="Nuage de points : âge et poids des 6 poulains (données fictives)." loading="lazy" decoding="async"><figcaption>Nuage de points : âge et poids des 6 poulains (données fictives).</figcaption></figure>
     
 
 
@@ -791,12 +817,12 @@
         <div class="cours-question" data-question="q05">
             
             
-            <h3 id="a02-q05-label">Question 5 — Le point moyen est…</h3>
+            <h3 id="a02-q05-label">Question 5 — Comment écrit-on le point moyen ?</h3>
             
 
             
             
-                <select id="a02-q05" data-answer-id="a02_q05" data-required="true" aria-labelledby="a02-q05-label"><option value="">Choisis une réponse</option><option value="a">G(250 ; 7)</option><option value="b">G(7 ; 250)</option><option value="c">G(42 ; 1 500)</option></select>
+                <select id="a02-q05" data-answer-id="a02_q05" data-required="true" aria-labelledby="a02-q05-label"><option value="">Choisis une réponse</option><option value="a">G(ȳ ; x̄)</option><option value="b">G(x̄ ; ȳ)</option><option value="c">G(somme des x ; somme des y)</option></select>
 
                 
             <details><summary>Un coup de pouce</summary><p>x d’abord, puis y.</p></details>
@@ -899,7 +925,7 @@
 <p>2. Pourquoi pas trop loin</p>
     
 
-<ul><li>À 5 ans (60 mois), la droite donnerait 1 575 kg : impossible.</li><li>La croissance ralentit : la droite n’est valable que sur la période mesurée.</li></ul>
+<ul><li>Un poulain ne grossit pas toute sa vie au même rythme.</li><li>La croissance ralentit : la droite n’est valable que sur la période mesurée.</li></ul>
     
 
 <h4>Exemple fait ensemble en classe</h4>
@@ -1045,7 +1071,7 @@
 
             
             
-                <select id="a03-q06" data-answer-id="a03_q06" data-required="true" aria-labelledby="a03-q06-label"><option value="">Choisis une réponse</option><option value="a">Oui : 1 575 kg</option><option value="b">Non, c’est trop loin des mesures</option></select>
+                <select id="a03-q06" data-answer-id="a03_q06" data-required="true" aria-labelledby="a03-q06-label"><option value="">Choisis une réponse</option><option value="a">Oui, on remplace x par 60</option><option value="b">Non, c’est trop loin des mesures</option></select>
 
                 
             <details><summary>Un coup de pouce</summary><p>Est-ce réaliste ?</p></details>
@@ -1056,6 +1082,179 @@
         
         <nav class="course-mission-controls" aria-label="Continuer dans la séance">
             <a class="course-mission-back" href="#a02">← Étape précédente</a>
+            <a class="course-mission-next" href="#a05">Passer à l’étape suivante <span aria-hidden="true">→</span></a>
+        </nav>
+    </article>
+    
+    <article class="cours-activite" id="a05" data-course-step>
+        <div class="course-mission-heading"><span class="course-mission-number">Mission 4</span><span class="course-step-counter" data-course-step-counter></span><span class="course-mission-status" data-course-mission-status data-state="todo" aria-live="polite">À commencer</span></div>
+        <h2>Partie 4 — Tracer un nuage de points</h2>
+        
+        <p class="course-transition"><strong>Pourquoi on change d’exercice ?</strong> Maintenant, on passe au dessin : tracer aide à comprendre ce que l’on calcule.</p>
+        <div class="course-mission-goal"><strong>Ta mission</strong><p>Fais le tracé sur ta fiche papier (ou sur du papier quadrillé). Réponds ensuite aux questions : elles servent à contrôler ton tracé.</p></div>
+        
+        
+
+        
+<p>Périmètre du thorax et poids de 6 chevaux (données fictives). Le thorax se mesure avec un mètre ruban : c’est une façon d’estimer le poids sans balance.</p>
+    
+
+<div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Périmètre x (cm)</th><th scope="col">140</th><th scope="col">150</th><th scope="col">160</th><th scope="col">170</th><th scope="col">180</th><th scope="col">190</th></tr></thead><tbody><tr><td>Poids y (kg)</td><td>240</td><td>290</td><td>350</td><td>410</td><td>490</td><td>560</td></tr></tbody></table></div>
+    
+
+<h4>Le tracé</h4>
+    
+
+<p>Placer les 6 points (x ; y), puis le point moyen G avec une croix rouge. 1 petit carreau = 1 cm en bas et 10 kg à gauche. Attention : les axes ne partent pas de 0.</p>
+    
+
+<figure class="cours-document"><img src="/tifsec-test-eleves/assets/images/graphiques/maths-1re-s14-tracer-nuage.svg" alt="Repère vierge : périmètre de 130 à 200 cm en bas, poids de 200 à 600 kg à gauche." loading="lazy" decoding="async"></figure>
+    
+
+
+        
+        
+        <div class="cours-question" data-question="q01">
+            <p class="course-learning-label">À toi d’essayer avec les questions</p>
+            
+            <h3 id="a05-q01-label">Question 1 — Calculer x̄, la moyenne des périmètres.</h3>
+            
+
+            
+            
+                
+                <div class="cours-calcul-box">
+                <label class="cours-calcul-label" for="a05-q01-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
+                <textarea class="cours-calcul" id="a05-q01-calcul" data-answer-id="a05_q01_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
+                </div>
+                <div class="cours-resultat-box">
+                <label class="cours-resultat-label" for="a05-q01">🎯 Résultat <span>un nombre seulement, en cm</span></label>
+                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a05-q01" data-answer-id="a05_q01" data-required="true" aria-labelledby="a05-q01-label"><span class="cours-resultat-unite">cm</span></span>
+                </div>
+
+                
+            <details><summary>Un coup de pouce</summary><p>Somme des x ÷ 6.</p></details>
+            
+            
+        </div>
+        
+        <div class="cours-question" data-question="q02">
+            
+            
+            <h3 id="a05-q02-label">Question 2 — Calculer ȳ, la moyenne des poids.</h3>
+            
+
+            
+            
+                
+                <div class="cours-calcul-box">
+                <label class="cours-calcul-label" for="a05-q02-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
+                <textarea class="cours-calcul" id="a05-q02-calcul" data-answer-id="a05_q02_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
+                </div>
+                <div class="cours-resultat-box">
+                <label class="cours-resultat-label" for="a05-q02">🎯 Résultat <span>un nombre seulement, en kg</span></label>
+                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a05-q02" data-answer-id="a05_q02" data-required="true" aria-labelledby="a05-q02-label"><span class="cours-resultat-unite">kg</span></span>
+                </div>
+
+                
+            <details><summary>Un coup de pouce</summary><p>Somme des y ÷ 6.</p></details>
+            
+            
+        </div>
+        
+        <div class="cours-question" data-question="q03">
+            
+            
+            <h3 id="a05-q03-label">Question 3 — Contrôle du tracé — Quand le périmètre du thorax augmente, le poids…</h3>
+            
+
+            
+            
+                <select id="a05-q03" data-answer-id="a05_q03" data-required="true" aria-labelledby="a05-q03-label"><option value="">Choisis une réponse</option><option value="a">augmente</option><option value="b">diminue</option><option value="c">ne change pas</option></select>
+
+                
+            <details><summary>Un coup de pouce</summary><p>Regarde si les points montent ou descendent.</p></details>
+            
+            
+        </div>
+        
+        
+        <nav class="course-mission-controls" aria-label="Continuer dans la séance">
+            <a class="course-mission-back" href="#a03">← Étape précédente</a>
+            <a class="course-mission-next" href="#a06">Passer à l’étape suivante <span aria-hidden="true">→</span></a>
+        </nav>
+    </article>
+    
+    <article class="cours-activite" id="a06" data-course-step>
+        <div class="course-mission-heading"><span class="course-mission-number">Mission 5</span><span class="course-step-counter" data-course-step-counter></span><span class="course-mission-status" data-course-mission-status data-state="todo" aria-live="polite">À commencer</span></div>
+        <h2>Partie 5 — Géométrie : les échelles</h2>
+        
+        <p class="course-transition"><strong>Pourquoi on change d’exercice ?</strong> Pour finir, un peu de géométrie : ces formules servent souvent à l’écurie, on les entretient à chaque séance.</p>
+        <div class="course-mission-goal"><strong>Ta mission</strong><p>Choisis la bonne formule, écris ton calcul, puis le résultat.</p></div>
+        
+        
+
+        
+<p>Échelle 1/200 : 1 cm sur le plan représente 200 cm, soit 2 m, en réalité.</p>
+    
+
+<p>On dessine le plan d’une écurie à l’échelle 1/200.</p>
+    
+
+
+        
+        
+        <div class="cours-question" data-question="q01">
+            <p class="course-learning-label">À toi d’essayer avec les questions</p>
+            
+            <h3 id="a06-q01-label">Question 1 — L’écurie mesure 24 m de long. Quelle est sa longueur sur le plan ?</h3>
+            
+
+            
+            
+                
+                <div class="cours-calcul-box">
+                <label class="cours-calcul-label" for="a06-q01-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
+                <textarea class="cours-calcul" id="a06-q01-calcul" data-answer-id="a06_q01_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
+                </div>
+                <div class="cours-resultat-box">
+                <label class="cours-resultat-label" for="a06-q01">🎯 Résultat <span>un nombre seulement, en cm</span></label>
+                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a06-q01" data-answer-id="a06_q01" data-required="true" aria-labelledby="a06-q01-label"><span class="cours-resultat-unite">cm</span></span>
+                </div>
+
+                
+            <details><summary>Un coup de pouce</summary><p>Combien de fois 2 m dans 24 m ?</p></details>
+            
+            
+        </div>
+        
+        <div class="cours-question" data-question="q02">
+            
+            
+            <h3 id="a06-q02-label">Question 2 — Sur le plan, un box mesure 1,8 cm de large. Quelle est sa largeur réelle ?</h3>
+            
+
+            
+            
+                
+                <div class="cours-calcul-box">
+                <label class="cours-calcul-label" for="a06-q02-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
+                <textarea class="cours-calcul" id="a06-q02-calcul" data-answer-id="a06_q02_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
+                </div>
+                <div class="cours-resultat-box">
+                <label class="cours-resultat-label" for="a06-q02">🎯 Résultat <span>un nombre seulement, en m</span></label>
+                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a06-q02" data-answer-id="a06_q02" data-required="true" aria-labelledby="a06-q02-label"><span class="cours-resultat-unite">m</span></span>
+                </div>
+
+                
+            <details><summary>Un coup de pouce</summary><p>1 cm représente 2 m.</p></details>
+            
+            
+        </div>
+        
+        
+        <nav class="course-mission-controls" aria-label="Continuer dans la séance">
+            <a class="course-mission-back" href="#a05">← Étape précédente</a>
             <a class="course-mission-next" href="#a04">Passer à l’étape suivante <span aria-hidden="true">→</span></a>
         </nav>
     </article>
@@ -1150,7 +1349,7 @@
         
         
         <nav class="course-mission-controls" aria-label="Continuer dans la séance">
-            <a class="course-mission-back" href="#a03">← Étape précédente</a>
+            <a class="course-mission-back" href="#a06">← Étape précédente</a>
             <a class="course-mission-next" href="#course-summary">Faire le point <span aria-hidden="true">→</span></a>
         </nav>
     </article>

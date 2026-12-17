@@ -47,7 +47,7 @@
     
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-activites.css?v=20261125-calcul">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-layout.css?v=20261029-mission-1">
-    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-paper-version.css?v=20261204-tableau2">
+    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-paper-version.css?v=20261217-traces">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-sauvegarde.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/collaboration.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/student-evaluation.css">
@@ -124,7 +124,7 @@
         <h2>Ma progression</h2><p id="course-progress-label" role="status">Chargement de la copie…</p>
         <progress id="course-progress" max="1" value="0" aria-labelledby="course-progress-label"></progress>
         <p class="course-progress-help">Réponses remplies, pas forcément justes.</p>
-        <details class="course-step-list" id="course-step-list" open><summary>Étapes de la séance</summary><nav><ol><li><a href="#course-intro">Comprendre l’objectif</a></li><li><a href="#a01">Partie 1 — La raison d’une suite géométrique</a></li><li><a href="#a02">Partie 2 — Pourcentages et raison</a></li><li><a href="#a03">Partie 3 — La formule directe uₙ = u₀ × qⁿ</a></li><li><a href="#a04">Encore des exercices (si tu as fini) — facultatif</a></li><li><a href="#course-summary">À retenir</a></li></ol></nav></details>
+        <details class="course-step-list" id="course-step-list" open><summary>Étapes de la séance</summary><nav><ol><li><a href="#course-intro">Comprendre l’objectif</a></li><li><a href="#a01">Partie 1 — La raison d’une suite géométrique</a></li><li><a href="#a02">Partie 2 — Pourcentages et raison</a></li><li><a href="#a03">Partie 3 — La formule directe uₙ = u₀ × qⁿ</a></li><li><a href="#a05">Partie 4 — Représenter une suite géométrique</a></li><li><a href="#a06">Partie 5 — Géométrie : agrandir un carré</a></li><li><a href="#a04">Encore des exercices (si tu as fini) — facultatif</a></li><li><a href="#course-summary">À retenir</a></li></ol></nav></details>
     </aside>
 
 <div class="course-reading">
@@ -238,7 +238,7 @@
 <p>1. Pourquoi diviser</p>
     
 
-<ul><li>On cherche par combien on a multiplié.</li><li>Si 200 devient 210, on a multiplié par 210 ÷ 200 = 1,05.</li></ul>
+<ul><li>On cherche par combien on a multiplié.</li><li>Si 500 devient 530, on a multiplié par 530 ÷ 500 = 1,06.</li></ul>
     
 
 <p>2. Arithmétique ou géométrique</p>
@@ -269,10 +269,10 @@
 <h4>La notion</h4>
     
 
-<p>Une hausse de 3 % chaque année revient à multiplier chaque année par 1,03.</p>
+<p>Une hausse de 4 % chaque année revient à multiplier chaque année par 1,04.</p>
     
 
-<p>La suite des valeurs est donc géométrique de raison q = 1,03.</p>
+<p>La suite des valeurs est donc géométrique de raison q = 1,04.</p>
     
 
 <h4>À retenir</h4>
@@ -284,7 +284,7 @@
 <h4>Comment ça fonctionne</h4>
     
 
-<ol><li>Écris le pourcentage en décimal (3 % = 0,03).</li><li>Hausse : q = 1 + 0,03 = 1,03 ; baisse : q = 1 − 0,03 = 0,97.</li><li>Terme suivant : uₙ₊₁ = uₙ × q.</li><li>Arrondis au centime si ce sont des euros.</li></ol>
+<ol><li>Écris le pourcentage en décimal (4 % = 0,04).</li><li>Hausse : q = 1 + 0,04 = 1,04 ; baisse : q = 1 − 0,04 = 0,96.</li><li>Terme suivant : uₙ₊₁ = uₙ × q.</li><li>Arrondis au centime si ce sont des euros.</li></ol>
     
 
 <h4>Pourquoi ça marche</h4>
@@ -293,13 +293,13 @@
 <p>1. En raisonnant avec les pourcentages</p>
     
 
-<ul><li>Le prix de départ représente 100 % (soit 1).</li><li>Avec 3 % de plus, on paie 100 % + 3 % = 103 % = 1,03 fois le prix.</li></ul>
+<ul><li>Le prix de départ représente 100 % (soit 1).</li><li>Avec 4 % de plus, on paie 100 % + 4 % = 104 % = 1,04 fois le prix.</li></ul>
     
 
 <p>2. En regroupant</p>
     
 
-<ul><li>Nouveau prix = prix + prix × 0,03 = prix × (1 + 0,03) = prix × 1,03.</li><li>Le 1 garde le prix, le 0,03 ajoute les 3 %.</li></ul>
+<ul><li>Nouveau prix = prix + prix × 0,04 = prix × (1 + 0,04) = prix × 1,04.</li><li>Le 1 garde le prix, le 0,04 ajoute les 4 %.</li></ul>
     
 
 <h4>Exemple fait ensemble en classe</h4>
@@ -354,7 +354,7 @@
 <p>2. Pourquoi pas u₀ × q × n</p>
     
 
-<ul><li>× n répéterait une addition, pas une multiplication.</li><li>400 × 1,03 × 10 = 4 120 € : absurde pour 10 ans à +3 %.</li></ul>
+<ul><li>× n répéterait une addition, pas une multiplication.</li><li>200 × 1,05 × 10 = 2 100 € : absurde pour un prix de 200 € pendant 10 ans à +5 %.</li></ul>
     
 
 <h4>Exemple fait ensemble en classe</h4>
@@ -371,6 +371,29 @@
 
 
             <ol class="course-paper-questions"><li><span>Série A — u₀ = 5, q = 2 : u₄ ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>u₀ = 400, q = 1,03 : u₅ ? (en €)</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>u₀ = 1 500, q = 0,8 : u₃ ? (en €)</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>u₀ = 2 000, q = 1,1 : u₂ ? (en €)</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Série B — Un troupeau de 40 chevaux augmente de 5 % par an. Effectif dans 4 ans (arrondi à l’unité) ? (en chevaux)</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Un élève calcule u₁₀ = 400 × 1,03 × 10. Que dire ? Choix : C’est juste / Faux : c’est 400 × 1,03¹⁰.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>IV. Représenter une suite géométrique</h3>
+            
+<p>Un cheval reçoit 800 mg d’un produit. La quantité présente dans son corps est divisée par 2 toutes les 4 heures (données fictives). uₙ est la quantité après n périodes de 4 h.</p>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-tableau"><span>Compléter le tableau (raison q = 0,5).</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Rang n</th><th scope="col">0</th><th scope="col">1</th><th scope="col">2</th><th scope="col">3</th><th scope="col">4</th><th scope="col">5</th></tr></thead><tbody><tr><td>Quantité uₙ (mg)</td><td>800</td><td></td><td></td><td></td><td></td><td></td></tr></tbody></table></div></li><li class="course-paper-trace"><span>Placer les 6 points (n ; uₙ). 1 petit carreau = 25 mg.</span><img class="course-paper-figure" src="/tifsec-test-eleves/assets/images/graphiques/maths-1re-s18-tracer-suite.svg" alt="Repère vierge : rang n de 0 à 6 en bas, quantité de 0 à 900 mg à gauche."></li><li><span>Les points de cette suite… Choix : sont alignés / forment une courbe qui descend de moins en moins vite.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>V. Géométrie : agrandir un carré</h3>
+            
+<p>Aire d’un carré = côté × côté.</p>
+    
+
+<p>Un paddock carré mesure 20 m de côté. On augmente son côté de 10 %.</p>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-calcul"><span>Quelle est la nouvelle aire du paddock ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> m²</span></li><li class="course-paper-calcul"><span>De quel pourcentage l’aire a-t-elle augmenté ?</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> %</span></li></ol>
         </section>
         
         <section class="course-paper-section">
@@ -433,7 +456,7 @@
 <p>1. Pourquoi diviser</p>
     
 
-<ul><li>On cherche par combien on a multiplié.</li><li>Si 200 devient 210, on a multiplié par 210 ÷ 200 = 1,05.</li></ul>
+<ul><li>On cherche par combien on a multiplié.</li><li>Si 500 devient 530, on a multiplié par 530 ÷ 500 = 1,06.</li></ul>
     
 
 <p>2. Arithmétique ou géométrique</p>
@@ -629,10 +652,10 @@
 <h4>La notion</h4>
     
 
-<p>Une hausse de 3 % chaque année revient à multiplier chaque année par 1,03.</p>
+<p>Une hausse de 4 % chaque année revient à multiplier chaque année par 1,04.</p>
     
 
-<p>La suite des valeurs est donc géométrique de raison q = 1,03.</p>
+<p>La suite des valeurs est donc géométrique de raison q = 1,04.</p>
     
 
 <p>À retenir : +t % par étape : q = 1 + t/100. −t % par étape : q = 1 − t/100.</p>
@@ -641,7 +664,7 @@
 <h4>Comment ça fonctionne</h4>
     
 
-<ol><li>Écris le pourcentage en décimal (3 % = 0,03).</li><li>Hausse : q = 1 + 0,03 = 1,03 ; baisse : q = 1 − 0,03 = 0,97.</li><li>Terme suivant : uₙ₊₁ = uₙ × q.</li><li>Arrondis au centime si ce sont des euros.</li></ol>
+<ol><li>Écris le pourcentage en décimal (4 % = 0,04).</li><li>Hausse : q = 1 + 0,04 = 1,04 ; baisse : q = 1 − 0,04 = 0,96.</li><li>Terme suivant : uₙ₊₁ = uₙ × q.</li><li>Arrondis au centime si ce sont des euros.</li></ol>
     
 
 <h4>Pourquoi ça marche</h4>
@@ -650,13 +673,13 @@
 <p>1. En raisonnant avec les pourcentages</p>
     
 
-<ul><li>Le prix de départ représente 100 % (soit 1).</li><li>Avec 3 % de plus, on paie 100 % + 3 % = 103 % = 1,03 fois le prix.</li></ul>
+<ul><li>Le prix de départ représente 100 % (soit 1).</li><li>Avec 4 % de plus, on paie 100 % + 4 % = 104 % = 1,04 fois le prix.</li></ul>
     
 
 <p>2. En regroupant</p>
     
 
-<ul><li>Nouveau prix = prix + prix × 0,03 = prix × (1 + 0,03) = prix × 1,03.</li><li>Le 1 garde le prix, le 0,03 ajoute les 3 %.</li></ul>
+<ul><li>Nouveau prix = prix + prix × 0,04 = prix × (1 + 0,04) = prix × 1,04.</li><li>Le 1 garde le prix, le 0,04 ajoute les 4 %.</li></ul>
     
 
 <h4>Exemple fait ensemble en classe</h4>
@@ -889,7 +912,7 @@
 <p>2. Pourquoi pas u₀ × q × n</p>
     
 
-<ul><li>× n répéterait une addition, pas une multiplication.</li><li>400 × 1,03 × 10 = 4 120 € : absurde pour 10 ans à +3 %.</li></ul>
+<ul><li>× n répéterait une addition, pas une multiplication.</li><li>200 × 1,05 × 10 = 2 100 € : absurde pour un prix de 200 € pendant 10 ans à +5 %.</li></ul>
     
 
 <h4>Exemple fait ensemble en classe</h4>
@@ -1046,6 +1069,182 @@
         
         <nav class="course-mission-controls" aria-label="Continuer dans la séance">
             <a class="course-mission-back" href="#a02">← Étape précédente</a>
+            <a class="course-mission-next" href="#a05">Passer à l’étape suivante <span aria-hidden="true">→</span></a>
+        </nav>
+    </article>
+    
+    <article class="cours-activite" id="a05" data-course-step>
+        <div class="course-mission-heading"><span class="course-mission-number">Mission 4</span><span class="course-step-counter" data-course-step-counter></span><span class="course-mission-status" data-course-mission-status data-state="todo" aria-live="polite">À commencer</span></div>
+        <h2>Partie 4 — Représenter une suite géométrique</h2>
+        
+        <p class="course-transition"><strong>Pourquoi on change d’exercice ?</strong> Maintenant, on passe au dessin : tracer aide à comprendre ce que l’on calcule.</p>
+        <div class="course-mission-goal"><strong>Ta mission</strong><p>Fais le tracé sur ta fiche papier (ou sur du papier quadrillé). Réponds ensuite aux questions : elles servent à contrôler ton tracé.</p></div>
+        
+        
+
+        
+<p>Un cheval reçoit 800 mg d’un produit. La quantité présente dans son corps est divisée par 2 toutes les 4 heures (données fictives). uₙ est la quantité après n périodes de 4 h.</p>
+    
+
+<p>Compléter le tableau (raison q = 0,5).</p>
+    
+
+<div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Rang n</th><th scope="col">0</th><th scope="col">1</th><th scope="col">2</th><th scope="col">3</th><th scope="col">4</th><th scope="col">5</th></tr></thead><tbody><tr><td>Quantité uₙ (mg)</td><td>800</td><td></td><td></td><td></td><td></td><td></td></tr></tbody></table></div>
+    
+
+<h4>Le tracé</h4>
+    
+
+<p>Placer les 6 points (n ; uₙ). 1 petit carreau = 25 mg.</p>
+    
+
+<figure class="cours-document"><img src="/tifsec-test-eleves/assets/images/graphiques/maths-1re-s18-tracer-suite.svg" alt="Repère vierge : rang n de 0 à 6 en bas, quantité de 0 à 900 mg à gauche." loading="lazy" decoding="async"></figure>
+    
+
+
+        
+        
+        <div class="cours-question" data-question="q01">
+            <p class="course-learning-label">À toi d’essayer avec les questions</p>
+            
+            <h3 id="a05-q01-label">Question 1 — Contrôle du tableau — Quantité au rang 3 ?</h3>
+            
+
+            
+            
+                
+                <div class="cours-calcul-box">
+                <label class="cours-calcul-label" for="a05-q01-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
+                <textarea class="cours-calcul" id="a05-q01-calcul" data-answer-id="a05_q01_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
+                </div>
+                <div class="cours-resultat-box">
+                <label class="cours-resultat-label" for="a05-q01">🎯 Résultat <span>un nombre seulement, en mg</span></label>
+                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a05-q01" data-answer-id="a05_q01" data-required="true" aria-labelledby="a05-q01-label"><span class="cours-resultat-unite">mg</span></span>
+                </div>
+
+                
+            <details><summary>Un coup de pouce</summary><p>Divise trois fois par 2.</p></details>
+            
+            
+        </div>
+        
+        <div class="cours-question" data-question="q02">
+            
+            
+            <h3 id="a05-q02-label">Question 2 — Contrôle du tableau — Quantité au rang 5 ?</h3>
+            
+
+            
+            
+                
+                <div class="cours-calcul-box">
+                <label class="cours-calcul-label" for="a05-q02-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
+                <textarea class="cours-calcul" id="a05-q02-calcul" data-answer-id="a05_q02_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
+                </div>
+                <div class="cours-resultat-box">
+                <label class="cours-resultat-label" for="a05-q02">🎯 Résultat <span>un nombre seulement, en mg</span></label>
+                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a05-q02" data-answer-id="a05_q02" data-required="true" aria-labelledby="a05-q02-label"><span class="cours-resultat-unite">mg</span></span>
+                </div>
+
+                
+            <details><summary>Un coup de pouce</summary><p>Continue à diviser par 2.</p></details>
+            
+            
+        </div>
+        
+        <div class="cours-question" data-question="q03">
+            
+            
+            <h3 id="a05-q03-label">Question 3 — Les points de cette suite…</h3>
+            
+
+            
+            
+                <select id="a05-q03" data-answer-id="a05_q03" data-required="true" aria-labelledby="a05-q03-label"><option value="">Choisis une réponse</option><option value="a">sont alignés</option><option value="b">forment une courbe qui descend de moins en moins vite</option></select>
+
+                
+            <details><summary>Un coup de pouce</summary><p>Essaie de poser la règle dessus.</p></details>
+            
+            
+        </div>
+        
+        
+        <nav class="course-mission-controls" aria-label="Continuer dans la séance">
+            <a class="course-mission-back" href="#a03">← Étape précédente</a>
+            <a class="course-mission-next" href="#a06">Passer à l’étape suivante <span aria-hidden="true">→</span></a>
+        </nav>
+    </article>
+    
+    <article class="cours-activite" id="a06" data-course-step>
+        <div class="course-mission-heading"><span class="course-mission-number">Mission 5</span><span class="course-step-counter" data-course-step-counter></span><span class="course-mission-status" data-course-mission-status data-state="todo" aria-live="polite">À commencer</span></div>
+        <h2>Partie 5 — Géométrie : agrandir un carré</h2>
+        
+        <p class="course-transition"><strong>Pourquoi on change d’exercice ?</strong> Pour finir, un peu de géométrie : ces formules servent souvent à l’écurie, on les entretient à chaque séance.</p>
+        <div class="course-mission-goal"><strong>Ta mission</strong><p>Choisis la bonne formule, écris ton calcul, puis le résultat.</p></div>
+        
+        
+
+        
+<p>Aire d’un carré = côté × côté.</p>
+    
+
+<p>Un paddock carré mesure 20 m de côté. On augmente son côté de 10 %.</p>
+    
+
+
+        
+        
+        <div class="cours-question" data-question="q01">
+            <p class="course-learning-label">À toi d’essayer avec les questions</p>
+            
+            <h3 id="a06-q01-label">Question 1 — Quelle est la nouvelle aire du paddock ?</h3>
+            
+
+            
+            
+                
+                <div class="cours-calcul-box">
+                <label class="cours-calcul-label" for="a06-q01-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
+                <textarea class="cours-calcul" id="a06-q01-calcul" data-answer-id="a06_q01_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
+                </div>
+                <div class="cours-resultat-box">
+                <label class="cours-resultat-label" for="a06-q01">🎯 Résultat <span>un nombre seulement, en m²</span></label>
+                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a06-q01" data-answer-id="a06_q01" data-required="true" aria-labelledby="a06-q01-label"><span class="cours-resultat-unite">m²</span></span>
+                </div>
+
+                
+            <details><summary>Un coup de pouce</summary><p>Calcule d’abord le nouveau côté.</p></details>
+            
+            
+        </div>
+        
+        <div class="cours-question" data-question="q02">
+            
+            
+            <h3 id="a06-q02-label">Question 2 — De quel pourcentage l’aire a-t-elle augmenté ?</h3>
+            
+
+            
+            
+                
+                <div class="cours-calcul-box">
+                <label class="cours-calcul-label" for="a06-q02-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
+                <textarea class="cours-calcul" id="a06-q02-calcul" data-answer-id="a06_q02_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
+                </div>
+                <div class="cours-resultat-box">
+                <label class="cours-resultat-label" for="a06-q02">🎯 Résultat <span>un nombre seulement, en %</span></label>
+                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a06-q02" data-answer-id="a06_q02" data-required="true" aria-labelledby="a06-q02-label"><span class="cours-resultat-unite">%</span></span>
+                </div>
+
+                
+            <details><summary>Un coup de pouce</summary><p>Compare avec l’ancienne aire.</p></details>
+            
+            
+        </div>
+        
+        
+        <nav class="course-mission-controls" aria-label="Continuer dans la séance">
+            <a class="course-mission-back" href="#a05">← Étape précédente</a>
             <a class="course-mission-next" href="#a04">Passer à l’étape suivante <span aria-hidden="true">→</span></a>
         </nav>
     </article>
@@ -1164,7 +1363,7 @@
         
         
         <nav class="course-mission-controls" aria-label="Continuer dans la séance">
-            <a class="course-mission-back" href="#a03">← Étape précédente</a>
+            <a class="course-mission-back" href="#a06">← Étape précédente</a>
             <a class="course-mission-next" href="#course-summary">Faire le point <span aria-hidden="true">→</span></a>
         </nav>
     </article>

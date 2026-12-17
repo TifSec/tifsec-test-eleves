@@ -47,7 +47,7 @@
     
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-activites.css?v=20261125-calcul">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-layout.css?v=20261029-mission-1">
-    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-paper-version.css?v=20261204-tableau2">
+    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-paper-version.css?v=20261217-traces">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-sauvegarde.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/collaboration.css">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/student-evaluation.css">
@@ -124,7 +124,7 @@
         <h2>Ma progression</h2><p id="course-progress-label" role="status">Chargement de la copie…</p>
         <progress id="course-progress" max="1" value="0" aria-labelledby="course-progress-label"></progress>
         <p class="course-progress-help">Réponses remplies, pas forcément justes.</p>
-        <details class="course-step-list" id="course-step-list" open><summary>Étapes de la séance</summary><nav><ol><li><a href="#course-intro">Comprendre l’objectif</a></li><li><a href="#a01">Partie 1 — Le centre d’une classe</a></li><li><a href="#a02">Partie 2 — La moyenne estimée</a></li><li><a href="#a03">Partie 3 — L’histogramme et la classe modale</a></li><li><a href="#a04">Encore des exercices (si tu as fini) — facultatif</a></li><li><a href="#course-summary">À retenir</a></li></ol></nav></details>
+        <details class="course-step-list" id="course-step-list" open><summary>Étapes de la séance</summary><nav><ol><li><a href="#course-intro">Comprendre l’objectif</a></li><li><a href="#a01">Partie 1 — Le centre d’une classe</a></li><li><a href="#a02">Partie 2 — La moyenne estimée</a></li><li><a href="#a03">Partie 3 — L’histogramme et la classe modale</a></li><li><a href="#a05">Partie 4 — Tracer un histogramme</a></li><li><a href="#a06">Partie 5 — Géométrie : le disque</a></li><li><a href="#a04">Encore des exercices (si tu as fini) — facultatif</a></li><li><a href="#course-summary">À retenir</a></li></ol></nav></details>
     </aside>
 
 <div class="course-reading">
@@ -238,13 +238,13 @@
 <p>1. Pourquoi le milieu</p>
     
 
-<ul><li>Dans [300 ; 350[, les valeurs sont quelque part entre 300 et 350.</li><li>Le milieu, 325, est la meilleure valeur « moyenne » quand on ne sait pas où elles sont.</li></ul>
+<ul><li>Dans [200 ; 240[, les valeurs sont quelque part entre 200 et 240.</li><li>Le milieu, 220, est la meilleure valeur « moyenne » quand on ne sait pas où elles sont.</li></ul>
     
 
 <p>2. Pourquoi (a + b) ÷ 2</p>
     
 
-<ul><li>C’est la moyenne des deux bornes.</li><li>300 + 25 = 325 : on ajoute la moitié de l’amplitude (50 ÷ 2).</li></ul>
+<ul><li>C’est la moyenne des deux bornes.</li><li>200 + 20 = 220 : on ajoute la moitié de l’amplitude (40 ÷ 2).</li></ul>
     
 
 <h4>Exemple fait ensemble en classe</h4>
@@ -296,7 +296,7 @@
 <p>1. Pourquoi centre × effectif</p>
     
 
-<ul><li>4 chevaux dans [300 ; 350[ : on compte chacun pour 325 kg.</li><li>Ensemble, ils comptent 4 × 325 = 1 300 kg.</li></ul>
+<ul><li>3 chevaux dans [200 ; 240[ : on compte chacun pour 220 kg.</li><li>Ensemble, ils comptent 3 × 220 = 660 kg.</li></ul>
     
 
 <p>2. Pourquoi diviser par 20</p>
@@ -375,11 +375,40 @@
 <p>Hauteur au garrot des poneys du club :</p>
     
 
-<figure class="cours-document"><img src="/tifsec-test-eleves/assets/images/graphiques/maths-1re-s09-classique-poneys.svg" alt="Histogramme des hauteurs des poneys : [10 ; 12[ 3, [12 ; 14[ 7, [14 ; 16[ 9, [16 ; 18[ 4, [18 ; 20[ 2." loading="lazy" decoding="async"><figcaption>Histogramme des hauteurs des poneys : [10 ; 12[ 3, [12 ; 14[ 7, [14 ; 16[ 9, [16 ; 18[ 4, [18 ; 20[ 2.</figcaption></figure>
+<figure class="cours-document"><img src="/tifsec-test-eleves/assets/images/graphiques/maths-1re-s09-classique-poneys.svg" alt="Histogramme des hauteurs au garrot des poneys du club (données fictives)." loading="lazy" decoding="async"><figcaption>Histogramme des hauteurs au garrot des poneys du club (données fictives).</figcaption></figure>
     
 
 
             <ol class="course-paper-questions"><li><span>Série A — Effectif de [12 ; 14[ ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Effectif de [18 ; 20[ ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Borne de gauche de la classe modale ? (en dm)</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Effectif total ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Série B — Fréquence de la classe modale, en % ? (en %)</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Moyenne estimée des hauteurs ? (en dm)</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Combien de poneys mesurent 16 dm ou plus ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>IV. Tracer un histogramme</h3>
+            
+<p>Reprendre le tableau de la partie 1 (consommation de foin de 20 chevaux).</p>
+    
+
+<div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Consommation (kg/mois)</th><th scope="col">[300 ; 350[</th><th scope="col">[350 ; 400[</th><th scope="col">[400 ; 450[</th><th scope="col">[450 ; 500[</th></tr></thead><tbody><tr><td>Effectif</td><td>4</td><td>6</td><td>8</td><td>2</td></tr></tbody></table></div>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-trace"><span>Tracer l’histogramme de cette série : un rectangle par classe. La base va d’une borne à l’autre, la hauteur est l’effectif. Les rectangles se touchent. Colorier ensuite la classe modale.</span><img class="course-paper-figure" src="/tifsec-test-eleves/assets/images/graphiques/maths-1re-s09-tracer-histogramme.svg" alt="Repère vierge : consommation de 250 à 550 kg par mois en bas, nombre de chevaux de 0 à 10 à gauche."></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
+            <h3>V. Géométrie : le disque</h3>
+            
+<p>Rayon = diamètre ÷ 2. Périmètre du cercle = 2 × π × rayon. Aire du disque = π × rayon². Utiliser la touche π de la calculatrice.</p>
+    
+
+<p>Un rond de longe a 16 m de diamètre.</p>
+    
+
+<figure class="cours-document"><img src="/tifsec-test-eleves/assets/images/graphiques/maths-1re-s09-rond-de-longe.svg" alt="Cercle de 16 m de diamètre." loading="lazy" decoding="async"></figure>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-calcul"><span>Quelle longueur de clôture faut-il pour en faire le tour ? Arrondir au dixième.</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> m</span></li><li class="course-paper-calcul"><span>Quelle est l’aire de travail ? Arrondir à l’unité.</span><span class="course-paper-zone-label">Calcul :</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span><span class="course-paper-resultat">Résultat : <span class="course-paper-resultat-case" aria-hidden="true"></span> m²</span></li></ol>
         </section>
         
         <section class="course-paper-section">
@@ -442,13 +471,13 @@
 <p>1. Pourquoi le milieu</p>
     
 
-<ul><li>Dans [300 ; 350[, les valeurs sont quelque part entre 300 et 350.</li><li>Le milieu, 325, est la meilleure valeur « moyenne » quand on ne sait pas où elles sont.</li></ul>
+<ul><li>Dans [200 ; 240[, les valeurs sont quelque part entre 200 et 240.</li><li>Le milieu, 220, est la meilleure valeur « moyenne » quand on ne sait pas où elles sont.</li></ul>
     
 
 <p>2. Pourquoi (a + b) ÷ 2</p>
     
 
-<ul><li>C’est la moyenne des deux bornes.</li><li>300 + 25 = 325 : on ajoute la moitié de l’amplitude (50 ÷ 2).</li></ul>
+<ul><li>C’est la moyenne des deux bornes.</li><li>200 + 20 = 220 : on ajoute la moitié de l’amplitude (40 ÷ 2).</li></ul>
     
 
 <h4>Exemple fait ensemble en classe</h4>
@@ -654,7 +683,7 @@
 <p>1. Pourquoi centre × effectif</p>
     
 
-<ul><li>4 chevaux dans [300 ; 350[ : on compte chacun pour 325 kg.</li><li>Ensemble, ils comptent 4 × 325 = 1 300 kg.</li></ul>
+<ul><li>3 chevaux dans [200 ; 240[ : on compte chacun pour 220 kg.</li><li>Ensemble, ils comptent 3 × 220 = 660 kg.</li></ul>
     
 
 <p>2. Pourquoi diviser par 20</p>
@@ -903,7 +932,7 @@
 <p>Hauteur au garrot des poneys du club :</p>
     
 
-<figure class="cours-document"><img src="/tifsec-test-eleves/assets/images/graphiques/maths-1re-s09-classique-poneys.svg" alt="Histogramme des hauteurs des poneys : [10 ; 12[ 3, [12 ; 14[ 7, [14 ; 16[ 9, [16 ; 18[ 4, [18 ; 20[ 2." loading="lazy" decoding="async"><figcaption>Histogramme des hauteurs des poneys : [10 ; 12[ 3, [12 ; 14[ 7, [14 ; 16[ 9, [16 ; 18[ 4, [18 ; 20[ 2.</figcaption></figure>
+<figure class="cours-document"><img src="/tifsec-test-eleves/assets/images/graphiques/maths-1re-s09-classique-poneys.svg" alt="Histogramme des hauteurs au garrot des poneys du club (données fictives)." loading="lazy" decoding="async"><figcaption>Histogramme des hauteurs au garrot des poneys du club (données fictives).</figcaption></figure>
     
 
 
@@ -1080,6 +1109,166 @@
         
         <nav class="course-mission-controls" aria-label="Continuer dans la séance">
             <a class="course-mission-back" href="#a02">← Étape précédente</a>
+            <a class="course-mission-next" href="#a05">Passer à l’étape suivante <span aria-hidden="true">→</span></a>
+        </nav>
+    </article>
+    
+    <article class="cours-activite" id="a05" data-course-step>
+        <div class="course-mission-heading"><span class="course-mission-number">Mission 4</span><span class="course-step-counter" data-course-step-counter></span><span class="course-mission-status" data-course-mission-status data-state="todo" aria-live="polite">À commencer</span></div>
+        <h2>Partie 4 — Tracer un histogramme</h2>
+        
+        <p class="course-transition"><strong>Pourquoi on change d’exercice ?</strong> Maintenant, on passe au dessin : tracer aide à comprendre ce que l’on calcule.</p>
+        <div class="course-mission-goal"><strong>Ta mission</strong><p>Fais le tracé sur ta fiche papier (ou sur du papier quadrillé). Réponds ensuite aux questions : elles servent à contrôler ton tracé.</p></div>
+        
+        
+
+        
+<p>Reprendre le tableau de la partie 1 (consommation de foin de 20 chevaux).</p>
+    
+
+<div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Consommation (kg/mois)</th><th scope="col">[300 ; 350[</th><th scope="col">[350 ; 400[</th><th scope="col">[400 ; 450[</th><th scope="col">[450 ; 500[</th></tr></thead><tbody><tr><td>Effectif</td><td>4</td><td>6</td><td>8</td><td>2</td></tr></tbody></table></div>
+    
+
+<h4>Le tracé</h4>
+    
+
+<p>Tracer l’histogramme de cette série : un rectangle par classe. La base va d’une borne à l’autre, la hauteur est l’effectif. Les rectangles se touchent. Colorier ensuite la classe modale.</p>
+    
+
+<figure class="cours-document"><img src="/tifsec-test-eleves/assets/images/graphiques/maths-1re-s09-tracer-histogramme.svg" alt="Repère vierge : consommation de 250 à 550 kg par mois en bas, nombre de chevaux de 0 à 10 à gauche." loading="lazy" decoding="async"></figure>
+    
+
+
+        
+        
+        <div class="cours-question" data-question="q01">
+            <p class="course-learning-label">À toi d’essayer avec les questions</p>
+            
+            <h3 id="a05-q01-label">Question 1 — Contrôle du tracé — À quelle hauteur s’arrête le plus haut rectangle ?</h3>
+            
+
+            
+            
+                
+                <div class="cours-calcul-box">
+                <label class="cours-calcul-label" for="a05-q01-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
+                <textarea class="cours-calcul" id="a05-q01-calcul" data-answer-id="a05_q01_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
+                </div>
+                <div class="cours-resultat-box">
+                <label class="cours-resultat-label" for="a05-q01">🎯 Résultat <span>un nombre seulement, en chevaux</span></label>
+                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a05-q01" data-answer-id="a05_q01" data-required="true" aria-labelledby="a05-q01-label"><span class="cours-resultat-unite">chevaux</span></span>
+                </div>
+
+                
+            <details><summary>Un coup de pouce</summary><p>Cherche le plus grand effectif du tableau.</p></details>
+            
+            
+        </div>
+        
+        <div class="cours-question" data-question="q02">
+            
+            
+            <h3 id="a05-q02-label">Question 2 — Contrôle du tracé — Quelle est la borne de gauche de la classe modale ?</h3>
+            
+
+            
+            
+                
+                <div class="cours-calcul-box">
+                <label class="cours-calcul-label" for="a05-q02-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
+                <textarea class="cours-calcul" id="a05-q02-calcul" data-answer-id="a05_q02_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
+                </div>
+                <div class="cours-resultat-box">
+                <label class="cours-resultat-label" for="a05-q02">🎯 Résultat <span>un nombre seulement, en kg</span></label>
+                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a05-q02" data-answer-id="a05_q02" data-required="true" aria-labelledby="a05-q02-label"><span class="cours-resultat-unite">kg</span></span>
+                </div>
+
+                
+            <details><summary>Un coup de pouce</summary><p>La classe modale est le plus haut rectangle.</p></details>
+            
+            
+        </div>
+        
+        
+        <nav class="course-mission-controls" aria-label="Continuer dans la séance">
+            <a class="course-mission-back" href="#a03">← Étape précédente</a>
+            <a class="course-mission-next" href="#a06">Passer à l’étape suivante <span aria-hidden="true">→</span></a>
+        </nav>
+    </article>
+    
+    <article class="cours-activite" id="a06" data-course-step>
+        <div class="course-mission-heading"><span class="course-mission-number">Mission 5</span><span class="course-step-counter" data-course-step-counter></span><span class="course-mission-status" data-course-mission-status data-state="todo" aria-live="polite">À commencer</span></div>
+        <h2>Partie 5 — Géométrie : le disque</h2>
+        
+        <p class="course-transition"><strong>Pourquoi on change d’exercice ?</strong> Pour finir, un peu de géométrie : ces formules servent souvent à l’écurie, on les entretient à chaque séance.</p>
+        <div class="course-mission-goal"><strong>Ta mission</strong><p>Choisis la bonne formule, écris ton calcul, puis le résultat.</p></div>
+        
+        
+
+        
+<p>Rayon = diamètre ÷ 2. Périmètre du cercle = 2 × π × rayon. Aire du disque = π × rayon². Utiliser la touche π de la calculatrice.</p>
+    
+
+<p>Un rond de longe a 16 m de diamètre.</p>
+    
+
+<figure class="cours-document"><img src="/tifsec-test-eleves/assets/images/graphiques/maths-1re-s09-rond-de-longe.svg" alt="Cercle de 16 m de diamètre." loading="lazy" decoding="async"></figure>
+    
+
+
+        
+        
+        <div class="cours-question" data-question="q01">
+            <p class="course-learning-label">À toi d’essayer avec les questions</p>
+            
+            <h3 id="a06-q01-label">Question 1 — Quelle longueur de clôture faut-il pour en faire le tour ? Arrondir au dixième.</h3>
+            
+
+            
+            
+                
+                <div class="cours-calcul-box">
+                <label class="cours-calcul-label" for="a06-q01-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
+                <textarea class="cours-calcul" id="a06-q01-calcul" data-answer-id="a06_q01_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
+                </div>
+                <div class="cours-resultat-box">
+                <label class="cours-resultat-label" for="a06-q01">🎯 Résultat <span>un nombre seulement, en m</span></label>
+                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a06-q01" data-answer-id="a06_q01" data-required="true" aria-labelledby="a06-q01-label"><span class="cours-resultat-unite">m</span></span>
+                </div>
+
+                
+            <details><summary>Un coup de pouce</summary><p>Calcule d’abord le rayon.</p></details>
+            
+            
+        </div>
+        
+        <div class="cours-question" data-question="q02">
+            
+            
+            <h3 id="a06-q02-label">Question 2 — Quelle est l’aire de travail ? Arrondir à l’unité.</h3>
+            
+
+            
+            
+                
+                <div class="cours-calcul-box">
+                <label class="cours-calcul-label" for="a06-q02-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
+                <textarea class="cours-calcul" id="a06-q02-calcul" data-answer-id="a06_q02_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
+                </div>
+                <div class="cours-resultat-box">
+                <label class="cours-resultat-label" for="a06-q02">🎯 Résultat <span>un nombre seulement, en m²</span></label>
+                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a06-q02" data-answer-id="a06_q02" data-required="true" aria-labelledby="a06-q02-label"><span class="cours-resultat-unite">m²</span></span>
+                </div>
+
+                
+            <details><summary>Un coup de pouce</summary><p>π × rayon × rayon.</p></details>
+            
+            
+        </div>
+        
+        
+        <nav class="course-mission-controls" aria-label="Continuer dans la séance">
+            <a class="course-mission-back" href="#a05">← Étape précédente</a>
             <a class="course-mission-next" href="#a04">Passer à l’étape suivante <span aria-hidden="true">→</span></a>
         </nav>
     </article>
@@ -1198,7 +1387,7 @@
         
         
         <nav class="course-mission-controls" aria-label="Continuer dans la séance">
-            <a class="course-mission-back" href="#a03">← Étape précédente</a>
+            <a class="course-mission-back" href="#a06">← Étape précédente</a>
             <a class="course-mission-next" href="#course-summary">Faire le point <span aria-hidden="true">→</span></a>
         </nav>
     </article>
