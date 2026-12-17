@@ -97,13 +97,13 @@
 
 
 
-<div id="course-work" data-etablissement="mfr" data-matiere="maths" data-classe="2de" data-seance="S04" data-saving-enabled="true" data-acces-libre="true" data-collaboration-enabled="true">
+<div id="course-work" data-etablissement="mfr" data-matiere="maths" data-classe="2de" data-seance="S04" data-saving-enabled="false" data-acces-libre="true" data-collaboration-enabled="false">
     <div class="course-save-panel course-toolbar">
         <p id="course-identity" hidden></p>
-        <p id="course-save-status" role="status" aria-live="polite">Préparation de la séance…</p>
+        <p id="course-save-status" role="status" aria-live="polite">Le cours se lit ici. Les exercices sont sur ta fiche papier.</p>
         <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-paper-toggle">Version papier</button><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
     </div>
-    <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="true">
+    <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="false">
         <div class="course-group-heading"><h2 id="course-group-heading" tabindex="-1">Travailler ensemble</h2><button type="button" id="course-group-close">Revenir au cours</button></div>
         <p id="group-status" role="status">Les groupes sont propres à chaque séance. Connecte-toi avec ton compte élève pour choisir ta copie.</p>
         <div id="group-controls" hidden>
@@ -121,10 +121,8 @@
 
 <div class="course-columns">
     <aside class="course-navigation" aria-label="Étapes de la séance">
-        <h2>Ma progression</h2><p id="course-progress-label" role="status">Chargement de la copie…</p>
-        <progress id="course-progress" max="1" value="0" aria-labelledby="course-progress-label"></progress>
-        <p class="course-progress-help">Réponses remplies, pas forcément justes.</p>
-        <details class="course-step-list" id="course-step-list" open><summary>Étapes de la séance</summary><nav><ol><li><a href="#course-intro">Comprendre l’objectif</a></li><li><a href="#a01">Partie 1 — Le passage à l’unité</a></li><li><a href="#a02">Partie 2 — Le produit en croix</a></li><li><a href="#a03">Partie 3 — Estimer le poids</a></li><li><a href="#a04">Encore des exercices (si tu as fini) — facultatif</a></li><li><a href="#course-summary">À retenir</a></li></ol></nav></details>
+        <h2>Sommaire du cours</h2>
+        <details class="course-step-list" id="course-step-list" open><summary>Parties du cours</summary><nav><ol><li><a href="#course-intro">Comprendre l’objectif</a></li><li><a href="#a01">Partie 1 — Le passage à l’unité</a></li><li><a href="#a02">Partie 2 — Le produit en croix</a></li><li><a href="#a03">Partie 3 — Estimer le poids</a></li><li><a href="#course-summary">À retenir</a></li></ol></nav></details>
     </aside>
 
 <div class="course-reading">
@@ -135,7 +133,7 @@
     
     
     
-    <div class="course-title-strip"><span class="course-title-kicker">Ta mission du jour</span><span class="course-title-context">Mathématiques · 2de Pro · S04</span></div>
+    <div class="course-title-strip"><span class="course-title-kicker">Le cours</span><span class="course-title-context">Mathématiques · 2de Pro · S04</span></div>
     <h1>Séance 4 : La quatrième proportionnelle : dose de vermifuge et poids du cheval</h1>
     
 
@@ -149,7 +147,7 @@
 
     
     <section class="course-info-card cours-problematique">
-        <h2>Le problème à résoudre</h2>
+        <h2>La question du cours</h2>
         <p>Comment calculer une dose proportionnelle au poids, et estimer un poids quand on n’a pas de balance ?</p>
     </section>
     
@@ -191,7 +189,7 @@
     </section>
     
 
-    <section class="course-info-card course-info-why"><h2>Pourquoi cette séance ?</h2><div class="course-info-why-text"><p>Aujourd’hui, trois notions : le passage à l’unité, le produit en croix, l’estimation.</p><p>Pour chacune : la notion, la méthode, pourquoi ça marche, un exemple au tableau, puis beaucoup d’exercices.</p></div></section>
+    <section class="course-info-card course-info-why"><h2>Pourquoi cette séance ?</h2><div class="course-info-why-text"><p>Aujourd’hui, trois notions : le passage à l’unité, le produit en croix, l’estimation.</p><p>Pour chaque partie : la notion, la règle, la méthode, un exemple corrigé, des astuces et l’erreur à éviter.</p><p>Les exercices sont sur ta fiche papier (bouton « Version papier » en haut de la page). Garde ce cours ouvert pour t’aider.</p></div></section>
     
     
     
@@ -201,7 +199,7 @@
     
     
     
-    <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">J’ai compris l’objectif : commencer la première mission <span aria-hidden="true">→</span></a></nav>
+    <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">Commencer le cours <span aria-hidden="true">→</span></a></nav>
 </header>
 
 <section id="course-paper-version" class="course-paper-version" hidden aria-labelledby="course-paper-title">
@@ -399,18 +397,17 @@
     </article>
 </section>
 
-    <fieldset id="course-answers" class="course-answer-fields" disabled>
-        <legend>Réponses aux activités</legend>
+    <div id="course-answers" class="course-lesson-only">
         <!-- ========== ACTIVITÉS ET QUESTIONS ========== -->
 
 <section class="cours-activites">
     
     <article class="cours-activite" id="a01" data-course-step>
-        <div class="course-mission-heading"><span class="course-mission-number">Mission 1</span><span class="course-step-counter" data-course-step-counter></span><span class="course-mission-status" data-course-mission-status data-state="todo" aria-live="polite">À commencer</span></div>
+        <div class="course-mission-heading"><span class="course-mission-number">Partie 1</span><span class="course-step-counter" data-course-step-counter></span></div>
         <h2>Partie 1 — Le passage à l’unité</h2>
         
         
-        <div class="course-mission-goal"><strong>Ta mission</strong><p>Lis la notion et la méthode. On fait l’exemple ensemble au tableau. Ensuite, fais les exercices dans l’ordre : ils sont de plus en plus difficiles.</p></div>
+        
         
         
 
@@ -424,7 +421,7 @@
 <p>Ensuite, on multiplie par la quantité voulue.</p>
     
 
-<p>À retenir : Valeur pour 1 = valeur connue ÷ quantité connue ; puis × la quantité voulue.</p>
+<aside class="cours-encadre cours-encadre-retenir"><h3>À retenir</h3><p>Valeur pour 1 = valeur connue ÷ quantité connue ; puis × la quantité voulue.</p></aside>
     
 
 <h4>Comment ça fonctionne</h4>
@@ -445,191 +442,20 @@
 <p>2. Une autre façon</p>
     
 
-<ul><li>520 kg, c’est 5,2 fois 100 kg.</li><li>Donc 5,2 fois 1 graduation : 5,2 graduations.</li></ul>
+<ul><li>460 kg, c’est 4,6 fois 100 kg.</li><li>Avec 1 graduation pour 100 kg, il faut donc 4,6 fois 1 graduation : 4,6 graduations.</li></ul>
     
 
-<h4>Exemple fait ensemble en classe</h4>
+<aside class="cours-encadre cours-encadre-exemple"><h3>Exemple corrigé</h3><p>8 kg de graines coûtent 20 €. Combien coûtent 11 kg ?</p><ul><li>1 kg coûte 20 ÷ 8 = 2,50 €.</li><li>11 kg coûtent 11 × 2,50 = 27,50 €.</li></ul></aside>
     
 
-<p>Ton professeur fait l’exemple au tableau avec toi. Recopie-le dans ton cahier ou sur ta fiche papier.</p>
+<aside class="cours-encadre cours-encadre-astuce"><h3>Astuces</h3><ul><li>Écris la phrase « Pour 1…, il faut… » : elle te dit quoi diviser.</li><li>Contrôle : 11 kg, c’est plus que 8 kg, donc le prix doit dépasser 20 €.</li></ul></aside>
     
 
-<h4>Exercices</h4>
-    
-
-<p>Notice fictive : 1 graduation de seringue pour 100 kg de poids.</p>
+<aside class="cours-encadre cours-encadre-attention"><h3>L’erreur à éviter</h3><p>Diviser dans le mauvais sens : 8 ÷ 20 donne des kilos par euro, pas des euros par kilo.</p></aside>
     
 
 
         
-        
-        <div class="cours-question" data-question="q01">
-            <p class="course-learning-label">À toi d’essayer avec les questions</p>
-            
-            <h3 id="a01-q01-label">Question 1 — Série A — Graduations pour un cheval de 500 kg ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a01-q01-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a01-q01-calcul" data-answer-id="a01_q01_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a01-q01">🎯 Résultat <span>un nombre seulement, en graduations</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a01-q01" data-answer-id="a01_q01" data-required="true" aria-labelledby="a01-q01-label"><span class="cours-resultat-unite">graduations</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>500 ÷ 100.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q02">
-            
-            
-            <h3 id="a01-q02-label">Question 2 — Graduations pour un cheval de 520 kg ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a01-q02-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a01-q02-calcul" data-answer-id="a01_q02_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a01-q02">🎯 Résultat <span>un nombre seulement, en graduations</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a01-q02" data-answer-id="a01_q02" data-required="true" aria-labelledby="a01-q02-label"><span class="cours-resultat-unite">graduations</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>520 × 0,01.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q03">
-            
-            
-            <h3 id="a01-q03-label">Question 3 — Graduations pour un poney de 250 kg ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a01-q03-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a01-q03-calcul" data-answer-id="a01_q03_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a01-q03">🎯 Résultat <span>un nombre seulement, en graduations</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a01-q03" data-answer-id="a01_q03" data-required="true" aria-labelledby="a01-q03-label"><span class="cours-resultat-unite">graduations</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>250 × 0,01.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q04">
-            
-            
-            <h3 id="a01-q04-label">Question 4 — Graduations pour un cheval de 640 kg ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a01-q04-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a01-q04-calcul" data-answer-id="a01_q04_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a01-q04">🎯 Résultat <span>un nombre seulement, en graduations</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a01-q04" data-answer-id="a01_q04" data-required="true" aria-labelledby="a01-q04-label"><span class="cours-resultat-unite">graduations</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>640 × 0,01.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q05">
-            
-            
-            <h3 id="a01-q05-label">Question 5 — Série B — 3 sacs coûtent 42 €. Prix d’un sac ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a01-q05-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a01-q05-calcul" data-answer-id="a01_q05_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a01-q05">🎯 Résultat <span>un nombre seulement, en €</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a01-q05" data-answer-id="a01_q05" data-required="true" aria-labelledby="a01-q05-label"><span class="cours-resultat-unite">€</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>42 ÷ 3.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q06">
-            
-            
-            <h3 id="a01-q06-label">Question 6 — Prix de 7 sacs ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a01-q06-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a01-q06-calcul" data-answer-id="a01_q06_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a01-q06">🎯 Résultat <span>un nombre seulement, en €</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a01-q06" data-answer-id="a01_q06" data-required="true" aria-labelledby="a01-q06-label"><span class="cours-resultat-unite">€</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>14 × 7.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q07">
-            
-            
-            <h3 id="a01-q07-label">Question 7 — 5 L de shampooing pour 20 chevaux. Combien pour 12 chevaux ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a01-q07-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a01-q07-calcul" data-answer-id="a01_q07_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a01-q07">🎯 Résultat <span>un nombre seulement, en L</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a01-q07" data-answer-id="a01_q07" data-required="true" aria-labelledby="a01-q07-label"><span class="cours-resultat-unite">L</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>Pour 1 cheval : 0,25 L.</p></details>
-            
-            
-        </div>
         
         
         <nav class="course-mission-controls" aria-label="Continuer dans la séance">
@@ -639,11 +465,11 @@
     </article>
     
     <article class="cours-activite" id="a02" data-course-step>
-        <div class="course-mission-heading"><span class="course-mission-number">Mission 2</span><span class="course-step-counter" data-course-step-counter></span><span class="course-mission-status" data-course-mission-status data-state="todo" aria-live="polite">À commencer</span></div>
+        <div class="course-mission-heading"><span class="course-mission-number">Partie 2</span><span class="course-step-counter" data-course-step-counter></span></div>
         <h2>Partie 2 — Le produit en croix</h2>
         
-        <p class="course-transition"><strong>Pourquoi on change d’exercice ?</strong> Tu sais passer par l’unité. Deuxième notion : une méthode directe.</p>
-        <div class="course-mission-goal"><strong>Ta mission</strong><p>Lis la notion et la méthode. On fait l’exemple ensemble au tableau. Ensuite, fais les exercices dans l’ordre : ils sont de plus en plus difficiles.</p></div>
+        
+        
         
         
 
@@ -657,13 +483,13 @@
 <p>Pour un médicament, on arrondit ensuite comme la notice le demande.</p>
     
 
-<p>À retenir : a → b ; c → x : x = b × c ÷ a. Notice : arrondir à la demi-graduation supérieure.</p>
+<aside class="cours-encadre cours-encadre-retenir"><h3>À retenir</h3><p>A → b ; c → x : x = b × c ÷ a. Notice : arrondir à la demi-graduation supérieure.</p></aside>
     
 
 <h4>Comment ça fonctionne</h4>
     
 
-<ol><li>Place les 3 nombres connus dans un tableau à 4 cases.</li><li>Multiplie les deux nombres de la diagonale complète.</li><li>Divise par le nombre en face de x.</li><li>Arrondis : pour une dose, à la demi-graduation au-dessus (5,2 → 5,5).</li></ol>
+<ol><li>Place les 3 nombres connus dans un tableau à 4 cases.</li><li>Multiplie les deux nombres de la diagonale complète.</li><li>Divise par le nombre en face de x.</li><li>Arrondis : pour une dose, à la demi-graduation au-dessus (3,2 → 3,5).</li></ol>
     
 
 <h4>Pourquoi ça marche</h4>
@@ -681,188 +507,17 @@
 <ul><li>Une dose trop faible peut ne pas être efficace.</li><li>La notice demande donc d’arrondir à la demi-graduation supérieure.</li></ul>
     
 
-<h4>Exemple fait ensemble en classe</h4>
+<aside class="cours-encadre cours-encadre-exemple"><h3>Exemple corrigé</h3><p>3 L de produit traitent 250 m² de box. Combien pour 400 m² ?</p><ul><li>Tableau : 250 → 3 ; 400 → x.</li><li>x = 3 × 400 ÷ 250.</li><li>x = 1 200 ÷ 250 = 4,8 L.</li></ul></aside>
     
 
-<p>Ton professeur fait l’exemple au tableau avec toi. Recopie-le dans ton cahier ou sur ta fiche papier.</p>
+<aside class="cours-encadre cours-encadre-astuce"><h3>Astuces</h3><ul><li>Mets les mêmes unités sur la même ligne du tableau.</li><li>On multiplie les deux nombres en diagonale, on divise par le troisième.</li></ul></aside>
     
 
-<h4>Exercices</h4>
-    
-
-<p>Notice fictive : 2 graduations pour 200 kg ; arrondir à la demi-graduation supérieure.</p>
+<aside class="cours-encadre cours-encadre-attention"><h3>L’erreur à éviter</h3><p>Mélanger les lignes du tableau : des m² en face de litres donne un résultat absurde.</p></aside>
     
 
 
         
-        
-        <div class="cours-question" data-question="q01">
-            <p class="course-learning-label">À toi d’essayer avec les questions</p>
-            
-            <h3 id="a02-q01-label">Question 1 — Série A — Dose calculée pour 520 kg (avant arrondi) ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a02-q01-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a02-q01-calcul" data-answer-id="a02_q01_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a02-q01">🎯 Résultat <span>un nombre seulement, en graduations</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a02-q01" data-answer-id="a02_q01" data-required="true" aria-labelledby="a02-q01-label"><span class="cours-resultat-unite">graduations</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>2 × 520 ÷ 200.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q02">
-            
-            
-            <h3 id="a02-q02-label">Question 2 — Dose arrondie pour 520 kg ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a02-q02-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a02-q02-calcul" data-answer-id="a02_q02_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a02-q02">🎯 Résultat <span>un nombre seulement, en graduations</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a02-q02" data-answer-id="a02_q02" data-required="true" aria-labelledby="a02-q02-label"><span class="cours-resultat-unite">graduations</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>Demi-graduation au-dessus.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q03">
-            
-            
-            <h3 id="a02-q03-label">Question 3 — Dose calculée pour 680 kg ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a02-q03-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a02-q03-calcul" data-answer-id="a02_q03_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a02-q03">🎯 Résultat <span>un nombre seulement, en graduations</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a02-q03" data-answer-id="a02_q03" data-required="true" aria-labelledby="a02-q03-label"><span class="cours-resultat-unite">graduations</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>2 × 680 ÷ 200.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q04">
-            
-            
-            <h3 id="a02-q04-label">Question 4 — Dose arrondie pour 680 kg ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a02-q04-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a02-q04-calcul" data-answer-id="a02_q04_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a02-q04">🎯 Résultat <span>un nombre seulement, en graduations</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a02-q04" data-answer-id="a02_q04" data-required="true" aria-labelledby="a02-q04-label"><span class="cours-resultat-unite">graduations</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>Demi-graduation au-dessus.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q05">
-            
-            
-            <h3 id="a02-q05-label">Question 5 — Dose arrondie pour 310 kg ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a02-q05-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a02-q05-calcul" data-answer-id="a02_q05_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a02-q05">🎯 Résultat <span>un nombre seulement, en graduations</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a02-q05" data-answer-id="a02_q05" data-required="true" aria-labelledby="a02-q05-label"><span class="cours-resultat-unite">graduations</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>3,1 → au-dessus.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q06">
-            
-            
-            <h3 id="a02-q06-label">Question 6 — Série B — 4 kg de granulés pour 500 kg de cheval ; combien pour 450 kg ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a02-q06-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a02-q06-calcul" data-answer-id="a02_q06_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a02-q06">🎯 Résultat <span>un nombre seulement, en kg</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a02-q06" data-answer-id="a02_q06" data-required="true" aria-labelledby="a02-q06-label"><span class="cours-resultat-unite">kg</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>4 × 450 ÷ 500.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q07">
-            
-            
-            <h3 id="a02-q07-label">Question 7 — Une seringue = 6 graduations. Combien de seringues pour un cheval de trait de 900 kg (2 graduations pour 200 kg) ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a02-q07-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a02-q07-calcul" data-answer-id="a02_q07_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a02-q07">🎯 Résultat <span>un nombre seulement, en seringues</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a02-q07" data-answer-id="a02_q07" data-required="true" aria-labelledby="a02-q07-label"><span class="cours-resultat-unite">seringues</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>9 graduations ÷ 6.</p></details>
-            
-            
-        </div>
         
         
         <nav class="course-mission-controls" aria-label="Continuer dans la séance">
@@ -872,11 +527,11 @@
     </article>
     
     <article class="cours-activite" id="a03" data-course-step>
-        <div class="course-mission-heading"><span class="course-mission-number">Mission 3</span><span class="course-step-counter" data-course-step-counter></span><span class="course-mission-status" data-course-mission-status data-state="todo" aria-live="polite">À commencer</span></div>
+        <div class="course-mission-heading"><span class="course-mission-number">Partie 3</span><span class="course-step-counter" data-course-step-counter></span></div>
         <h2>Partie 3 — Estimer le poids</h2>
         
-        <p class="course-transition"><strong>Pourquoi on change d’exercice ?</strong> Dernière notion : sans balance, comment connaître le poids pour calculer la dose ?</p>
-        <div class="course-mission-goal"><strong>Ta mission</strong><p>Lis la notion et la méthode. On fait l’exemple ensemble au tableau. Ensuite, fais les exercices dans l’ordre : ils sont de plus en plus difficiles.</p></div>
+        
+        
         
         
 
@@ -890,7 +545,7 @@
 <p>Un tableau donne le poids approximatif d’un cheval selon son tour de poitrine, mesuré au ruban.</p>
     
 
-<p>À retenir : Entre deux lignes du tableau, on estime avec la valeur du milieu.</p>
+<aside class="cours-encadre cours-encadre-retenir"><h3>À retenir</h3><p>Entre deux lignes du tableau, on estime avec la valeur du milieu.</p></aside>
     
 
 <h4>Comment ça fonctionne</h4>
@@ -905,7 +560,7 @@
 <p>1. Pourquoi le milieu</p>
     
 
-<ul><li>185 cm est pile entre 180 et 190.</li><li>Le poids est donc à peu près entre 470 et 530 kg, au milieu : 500 kg.</li></ul>
+<ul><li>175 cm est pile entre 170 et 180.</li><li>Le poids est donc à peu près entre 410 et 470 kg, au milieu : 440 kg.</li></ul>
     
 
 <p>2. Est-ce proportionnel ?</p>
@@ -914,292 +569,34 @@
 <ul><li>410 ÷ 170 ≈ 2,41 ; 600 ÷ 200 = 3 : les quotients changent.</li><li>Ce n’est pas proportionnel : on ne peut pas utiliser un coefficient, seulement lire le tableau.</li></ul>
     
 
-<h4>Exemple fait ensemble en classe</h4>
+<h4>Observe</h4>
     
 
-<p>Ton professeur fait l’exemple au tableau avec toi. Recopie-le dans ton cahier ou sur ta fiche papier.</p>
+<div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Tour de poitrine (cm)</th><th scope="col">130</th><th scope="col">140</th><th scope="col">150</th></tr></thead><tbody><tr><td>Poids estimé (kg)</td><td>190</td><td>235</td><td>285</td></tr></tbody></table></div>
     
 
-<h4>Exercices</h4>
+<aside class="cours-encadre cours-encadre-exemple"><h3>Exemple corrigé</h3><p>Estime le poids d’un poney dont le tour de poitrine est 145 cm (tableau inventé).</p><ul><li>145 est au milieu de 140 et 150.</li><li>Les poids sont 235 kg et 285 kg.</li><li>Milieu : (235 + 285) ÷ 2 = 520 ÷ 2 = 260 kg.</li></ul></aside>
     
 
-<p>Tableau d’estimation du poids :</p>
+<aside class="cours-encadre cours-encadre-astuce"><h3>Astuces</h3><ul><li>Encadre d’abord la valeur entre deux colonnes du tableau.</li><li>Le résultat doit toujours être entre les deux poids lus.</li></ul></aside>
     
 
-<div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Tour de poitrine (cm)</th><th scope="col">170</th><th scope="col">180</th><th scope="col">190</th><th scope="col">200</th></tr></thead><tbody><tr><td>Poids estimé (kg)</td><td>410</td><td>470</td><td>530</td><td>600</td></tr></tbody></table></div>
-    
-
-<p>Document — Estimation du poids d’un cheval de selle (ordre de grandeur, données indicatives).</p>
+<aside class="cours-encadre cours-encadre-attention"><h3>L’erreur à éviter</h3><p>Utiliser un produit en croix : le poids n’est pas proportionnel au tour de poitrine.</p></aside>
     
 
 
         
-        
-        <div class="cours-question" data-question="q01">
-            <p class="course-learning-label">À toi d’essayer avec les questions</p>
-            
-            <h3 id="a03-q01-label">Question 1 — Série A — Poids estimé pour 190 cm ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a03-q01-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a03-q01-calcul" data-answer-id="a03_q01_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a03-q01">🎯 Résultat <span>un nombre seulement, en kg</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a03-q01" data-answer-id="a03_q01" data-required="true" aria-labelledby="a03-q01-label"><span class="cours-resultat-unite">kg</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>Lis la colonne 190.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q02">
-            
-            
-            <h3 id="a03-q02-label">Question 2 — Poids estimé pour 185 cm ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a03-q02-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a03-q02-calcul" data-answer-id="a03_q02_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a03-q02">🎯 Résultat <span>un nombre seulement, en kg</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a03-q02" data-answer-id="a03_q02" data-required="true" aria-labelledby="a03-q02-label"><span class="cours-resultat-unite">kg</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>Milieu entre 470 et 530.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q03">
-            
-            
-            <h3 id="a03-q03-label">Question 3 — Poids estimé pour 195 cm ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a03-q03-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a03-q03-calcul" data-answer-id="a03_q03_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a03-q03">🎯 Résultat <span>un nombre seulement, en kg</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a03-q03" data-answer-id="a03_q03" data-required="true" aria-labelledby="a03-q03-label"><span class="cours-resultat-unite">kg</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>Milieu entre 530 et 600.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q04">
-            
-            
-            <h3 id="a03-q04-label">Question 4 — Le poids est-il proportionnel au tour de poitrine ?</h3>
-            
-
-            
-            
-                <select id="a03-q04" data-answer-id="a03_q04" data-required="true" aria-labelledby="a03-q04-label"><option value="">Choisis une réponse</option><option value="a">Oui</option><option value="b">Non</option></select>
-
-                
-            <details><summary>Un coup de pouce</summary><p>Calcule 410 ÷ 170 et 600 ÷ 200.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q05">
-            
-            
-            <h3 id="a03-q05-label">Question 5 — Série B — Dose arrondie (2 graduations pour 200 kg) pour un cheval de 185 cm de tour de poitrine ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a03-q05-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a03-q05-calcul" data-answer-id="a03_q05_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a03-q05">🎯 Résultat <span>un nombre seulement, en graduations</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a03-q05" data-answer-id="a03_q05" data-required="true" aria-labelledby="a03-q05-label"><span class="cours-resultat-unite">graduations</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>Poids 500 kg ; 2 × 500 ÷ 200.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q06">
-            
-            
-            <h3 id="a03-q06-label">Question 6 — Dose arrondie pour 195 cm de tour de poitrine ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a03-q06-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a03-q06-calcul" data-answer-id="a03_q06_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a03-q06">🎯 Résultat <span>un nombre seulement, en graduations</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a03-q06" data-answer-id="a03_q06" data-required="true" aria-labelledby="a03-q06-label"><span class="cours-resultat-unite">graduations</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>Poids 565 kg ; 5,65 → demi-graduation au-dessus.</p></details>
-            
-            
-        </div>
         
         
         <nav class="course-mission-controls" aria-label="Continuer dans la séance">
             <a class="course-mission-back" href="#a02">← Étape précédente</a>
-            <a class="course-mission-next" href="#a04">Passer à l’étape suivante <span aria-hidden="true">→</span></a>
-        </nav>
-    </article>
-    
-    <article class="cours-activite" id="a04" data-course-step>
-        <div class="course-mission-heading"><span class="course-mission-number">Défi</span><span class="course-step-counter" data-course-step-counter></span><span class="course-mission-status" data-course-mission-status data-state="todo" aria-live="polite">À commencer</span></div>
-        <h2>Encore des exercices (si tu as fini)</h2>
-        <p class="course-optional course-challenge">Petit défi pour les plus avancés — facultatif : fais-le seulement si tu as terminé le reste. <strong class="course-challenge-xp">Défi réussi = +5 XP</strong>, plus qu’une question normale : de quoi débloquer plus vite les thèmes du shop.</p>
-        
-        
-        
-        
-
-        
-<p>Tu as fini ? Entraîne-toi encore. Ces exercices ne comptent pas dans la note.</p>
-    
-
-
-        
-        
-        <div class="cours-question" data-question="q01">
-            <p class="course-learning-label">À toi d’essayer avec les questions</p>
-            
-            <h3 id="a04-q01-label">Question 1 — 1 graduation pour 100 kg : dose pour 470 kg ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a04-q01-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a04-q01-calcul" data-answer-id="a04_q01_calcul" data-answer-role="calcul" data-required="false" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a04-q01">🎯 Résultat <span>un nombre seulement, en graduations</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a04-q01" data-answer-id="a04_q01" data-required="false" aria-labelledby="a04-q01-label"><span class="cours-resultat-unite">graduations</span></span>
-                </div>
-
-                
-            
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q02">
-            
-            
-            <h3 id="a04-q02-label">Question 2 — Arrondie à la demi-graduation supérieure ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a04-q02-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a04-q02-calcul" data-answer-id="a04_q02_calcul" data-answer-role="calcul" data-required="false" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a04-q02">🎯 Résultat <span>un nombre seulement, en graduations</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a04-q02" data-answer-id="a04_q02" data-required="false" aria-labelledby="a04-q02-label"><span class="cours-resultat-unite">graduations</span></span>
-                </div>
-
-                
-            
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q03">
-            
-            
-            <h3 id="a04-q03-label">Question 3 — 6 kg pour 400 kg ; combien pour 560 kg ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a04-q03-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a04-q03-calcul" data-answer-id="a04_q03_calcul" data-answer-role="calcul" data-required="false" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a04-q03">🎯 Résultat <span>un nombre seulement, en kg</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a04-q03" data-answer-id="a04_q03" data-required="false" aria-labelledby="a04-q03-label"><span class="cours-resultat-unite">kg</span></span>
-                </div>
-
-                
-            
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q04">
-            
-            
-            <h3 id="a04-q04-label">Question 4 — Poids estimé pour 175 cm ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a04-q04-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a04-q04-calcul" data-answer-id="a04_q04_calcul" data-answer-role="calcul" data-required="false" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a04-q04">🎯 Résultat <span>un nombre seulement, en kg</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a04-q04" data-answer-id="a04_q04" data-required="false" aria-labelledby="a04-q04-label"><span class="cours-resultat-unite">kg</span></span>
-                </div>
-
-                
-            
-            
-            
-        </div>
-        
-        
-        <nav class="course-mission-controls" aria-label="Continuer dans la séance">
-            <a class="course-mission-back" href="#a03">← Étape précédente</a>
             <a class="course-mission-next" href="#course-summary">Faire le point <span aria-hidden="true">→</span></a>
         </nav>
     </article>
     
 </section>
 
-    </fieldset>
+    </div>
     
     <section class="course-final-step" id="course-final" data-course-step aria-label="Fin de la séance">
     <div class="course-mission-heading course-final-heading"><span class="course-mission-number">Fin de la séance</span><span class="course-step-counter" data-course-step-counter></span></div>
@@ -1215,17 +612,13 @@
 
 </section>
 
-    <div class="course-submit-panel">
-        <button type="button" id="course-submit" data-enabled="true" hidden disabled>J’ai terminé — remettre ma copie</button>
-        <p id="course-submit-status" role="status" aria-live="polite"></p>
-        <p><a href="/tifsec-test-eleves/eleve/">Retour à mon espace et à la séance suivante</a></p>
-    </div>
+    <p class="course-lesson-only-end">Le cours est terminé. Fais maintenant les exercices de ta fiche papier, et reviens ici si tu bloques. <a href="/tifsec-test-eleves/eleve/">Retour à mon espace</a></p>
     
-    <nav class="course-mission-controls course-final-controls" aria-label="Revenir dans la séance"><a class="course-mission-back" href="#a04">← Étape précédente</a></nav>
+    <nav class="course-mission-controls course-final-controls" aria-label="Revenir dans la séance"><a class="course-mission-back" href="#a03">← Étape précédente</a></nav>
     </section>
 </div></div>
 </div>
-<noscript><p>Active JavaScript pour charger ta copie et enregistrer tes réponses.</p></noscript>
+
 
 <script id="classes-data" type="application/json">
 {"college":{"nom":"Collège","classes":[{"id":"5e","nom":"5e","matieres":["techno"]},{"id":"4e","nom":"4e","matieres":["techno"]},{"id":"3e","nom":"3e","matieres":["techno"]}]},"mfr":{"nom":"MFR","classes":[{"id":"4e","nom":"4e MFR","matieres":["tim"]},{"id":"3e","nom":"3e MFR","matieres":["tim"]},{"id":"cap1","nom":"CAPa 1","matieres":["tim"]},{"id":"cap2","nom":"CAPa 2","matieres":["tim"]},{"id":"2de","nom":"2de Pro","matieres":["tim","maths"]},{"id":"1re","nom":"Bac Pro 1","matieres":["tim","maths"]},{"id":"term","nom":"Bac Pro 2","matieres":["tim","maths"]},{"id":"bts1","nom":"BTSA ACS'AGRI 1","matieres":["tim"]},{"id":"bts2","nom":"BTSA ACS'AGRI 2","matieres":["tim"]}]}}
@@ -1233,11 +626,10 @@
 <script src="/tifsec-test-eleves/assets/vendor/supabase/supabase-2.118.0.js" integrity="sha384-UagCvVPT5XXA0Hx+nJYUAGBFseHT9zBgpJMSebsAxl9lciTwbT+39j5VfRjdP5Tp"></script>
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-shell.js"></script>
-<script type="module" src="/tifsec-test-eleves/assets/js/cours/nombre-seulement.js?v=20261125-calcul"></script>
-<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-work.js"></script>
+
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-steps.js?v=20261029-steps-1"></script>
-<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-progress.js"></script>
+
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-paper-version.js?v=20261022-paper-tab-1"></script>
 
 

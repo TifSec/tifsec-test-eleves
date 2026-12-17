@@ -97,13 +97,13 @@
 
 
 
-<div id="course-work" data-etablissement="mfr" data-matiere="maths" data-classe="2de" data-seance="S64" data-saving-enabled="true" data-acces-libre="true" data-collaboration-enabled="true">
+<div id="course-work" data-etablissement="mfr" data-matiere="maths" data-classe="2de" data-seance="S64" data-saving-enabled="false" data-acces-libre="true" data-collaboration-enabled="false">
     <div class="course-save-panel course-toolbar">
         <p id="course-identity" hidden></p>
-        <p id="course-save-status" role="status" aria-live="polite">Préparation de la séance…</p>
+        <p id="course-save-status" role="status" aria-live="polite">Le cours se lit ici. Les exercices sont sur ta fiche papier.</p>
         <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-paper-toggle">Version papier</button><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
     </div>
-    <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="true">
+    <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="false">
         <div class="course-group-heading"><h2 id="course-group-heading" tabindex="-1">Travailler ensemble</h2><button type="button" id="course-group-close">Revenir au cours</button></div>
         <p id="group-status" role="status">Les groupes sont propres à chaque séance. Connecte-toi avec ton compte élève pour choisir ta copie.</p>
         <div id="group-controls" hidden>
@@ -121,10 +121,8 @@
 
 <div class="course-columns">
     <aside class="course-navigation" aria-label="Étapes de la séance">
-        <h2>Ma progression</h2><p id="course-progress-label" role="status">Chargement de la copie…</p>
-        <progress id="course-progress" max="1" value="0" aria-labelledby="course-progress-label"></progress>
-        <p class="course-progress-help">Réponses remplies, pas forcément justes.</p>
-        <details class="course-step-list" id="course-step-list" open><summary>Étapes de la séance</summary><nav><ol><li><a href="#course-intro">Comprendre l’objectif</a></li><li><a href="#a01">Partie 1 — Masses, volumes et longueurs</a></li><li><a href="#a02">Partie 2 — Les durées</a></li><li><a href="#a03">Partie 3 — Calculer avec une durée</a></li><li><a href="#a04">Encore des exercices (si tu as fini) — facultatif</a></li><li><a href="#course-summary">À retenir</a></li></ol></nav></details>
+        <h2>Sommaire du cours</h2>
+        <details class="course-step-list" id="course-step-list" open><summary>Parties du cours</summary><nav><ol><li><a href="#course-intro">Comprendre l’objectif</a></li><li><a href="#a01">Partie 1 — Masses, volumes et longueurs</a></li><li><a href="#a02">Partie 2 — Les durées</a></li><li><a href="#a03">Partie 3 — Calculer avec une durée</a></li><li><a href="#a04">Partie 4 — Géométrie : périmètres et aires</a></li><li><a href="#course-summary">À retenir</a></li></ol></nav></details>
     </aside>
 
 <div class="course-reading">
@@ -135,7 +133,7 @@
     
     
     
-    <div class="course-title-strip"><span class="course-title-kicker">Ta mission du jour</span><span class="course-title-context">Mathématiques · 2de Pro · S64</span></div>
+    <div class="course-title-strip"><span class="course-title-kicker">Le cours</span><span class="course-title-context">Mathématiques · 2de Pro · S64</span></div>
     <h1>Renforcement 4 : Convertir des masses, des volumes et des durées</h1>
     
 
@@ -149,7 +147,7 @@
 
     
     <section class="course-info-card cours-problematique">
-        <h2>Le problème à résoudre</h2>
+        <h2>La question du cours</h2>
         <p>Comment passer d’une unité à une autre sans se tromper, et calculer avec une durée ?</p>
     </section>
     
@@ -189,7 +187,7 @@
     </section>
     
 
-    <section class="course-info-card course-info-why"><h2>Pourquoi cette séance ?</h2><div class="course-info-why-text"><p>Aujourd’hui, trois notions : masses, volumes et longueurs ; les durées ; calculer avec une durée.</p><p>Pour chacune : la notion, la méthode, pourquoi ça marche, un exemple au tableau, puis beaucoup d’exercices.</p></div></section>
+    <section class="course-info-card course-info-why"><h2>Pourquoi cette séance ?</h2><div class="course-info-why-text"><p>Aujourd’hui, trois notions : masses, volumes et longueurs ; les durées ; calculer avec une durée.</p><p>En plus : géométrie : périmètres et aires.</p><p>Pour chaque partie : la notion, la règle, la méthode, un exemple corrigé, des astuces et l’erreur à éviter.</p><p>Les exercices sont sur ta fiche papier (bouton « Version papier » en haut de la page). Garde ce cours ouvert pour t’aider.</p></div></section>
     
     
     
@@ -199,7 +197,7 @@
     
     
     
-    <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">J’ai compris l’objectif : commencer la première mission <span aria-hidden="true">→</span></a></nav>
+    <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">Commencer le cours <span aria-hidden="true">→</span></a></nav>
 </header>
 
 <section id="course-paper-version" class="course-paper-version" hidden aria-labelledby="course-paper-title">
@@ -325,7 +323,7 @@
 <p>Pour calculer avec une durée (un salaire à l’heure, une vitesse), on l’écrit en heures décimales.</p>
     
 
-<p>1 h 30 min devient 1,5 h, puis on fait le calcul.</p>
+<p>2 h 30 min devient 2,5 h, puis on fait le calcul.</p>
     
 
 <h4>À retenir</h4>
@@ -346,13 +344,13 @@
 <p>1. Pourquoi pas 1,30</p>
     
 
-<ul><li>Un salarié payé 12 € de l’heure travaille 1 h 30.</li><li>1,5 × 12 = 18 € (juste) ; 1,30 × 12 = 15,60 € (faux : il perd de l’argent).</li></ul>
+<ul><li>Un salarié payé 15 € de l’heure travaille 1 h 30.</li><li>1,5 × 15 = 22,50 € (juste) ; 1,30 × 15 = 19,50 € (faux : il perd de l’argent).</li></ul>
     
 
 <p>2. Le contrôle</p>
     
 
-<ul><li>1 h 30, c’est entre 1 h et 2 h : le prix doit être entre 12 € et 24 €.</li><li>18 € est bien entre les deux.</li></ul>
+<ul><li>1 h 30, c’est entre 1 h et 2 h : le prix doit être entre 15 € et 30 €.</li><li>22,50 € est bien entre les deux.</li></ul>
     
 
 <h4>Exemple fait ensemble en classe</h4>
@@ -372,6 +370,58 @@
         </section>
         
         <section class="course-paper-section">
+            <h3>IV. Géométrie : périmètres et aires</h3>
+            
+<h4>La notion</h4>
+    
+
+<p>Le périmètre est la longueur du tour : il sert pour une clôture. Il se mesure en mètres (m).</p>
+    
+
+<p>L’aire est la surface à l’intérieur : elle sert pour l’herbe ou la litière. Elle se mesure en mètres carrés (m²).</p>
+    
+
+<h4>À retenir</h4>
+    
+
+<p>Rectangle : périmètre = 2 × (L + l), aire = L × l. Triangle rectangle : aire = a × b ÷ 2, avec a et b les côtés de l’angle droit.</p>
+    
+
+<h4>Comment ça fonctionne</h4>
+    
+
+<ol><li>Demande-toi : le tour ou la surface ?</li><li>Mets toutes les longueurs dans la même unité.</li><li>Applique la formule.</li><li>Écris l’unité : m pour un périmètre, m² pour une aire.</li></ol>
+    
+
+<h4>Pourquoi ça marche</h4>
+    
+
+<p>1. Pourquoi ÷ 2 pour le triangle</p>
+    
+
+<ul><li>Un triangle rectangle est la moitié d’un rectangle coupé par sa diagonale.</li></ul>
+    
+
+<p>2. Pourquoi 1 m² = 10 000 cm²</p>
+    
+
+<ul><li>1 m = 100 cm, donc un carré de 1 m de côté contient 100 × 100 = 10 000 petits carrés de 1 cm.</li></ul>
+    
+
+<h4>Exemple fait ensemble en classe</h4>
+    
+
+<div class="cours-zone" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+    
+
+<h4>Exercices (calculatrice autorisée)</h4>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Un pré rectangulaire mesure 60 m sur 35 m. Calcule la longueur de sa clôture. (en m)</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Calcule son aire. (en m²)</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Un triangle rectangle a des côtés de l’angle droit de 20 m et 13 m. Calcule son aire. (en m²)</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Convertis 3 m² en cm². (en cm²)</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Convertis 4 500 m² en hectares. (en ha)</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
             <h3>Encore des exercices (si tu as fini)</h3>
             
 
@@ -381,7 +431,7 @@
         <section class="course-paper-section">
             <h3>À retenir</h3>
             
-<ul><li>Vers une unité plus petite (kg → g) : × 1 000. Vers une plus grande (g → kg) : ÷ 1 000.</li><li>1 t = 1 000 kg ; 1 kg = 1 000 g ; 1 L = 1 000 mL ; 1 km = 1 000 m.</li><li>1 h = 60 min : minutes → heures, ÷ 60 ; heures → minutes, × 60.</li><li>Pour calculer avec une durée, on l’écrit en heures décimales (1 h 30 = 1,5 h).</li></ul>
+<ul><li>Vers une unité plus petite (kg → g) : × 1 000. Vers une plus grande (g → kg) : ÷ 1 000.</li><li>1 t = 1 000 kg ; 1 kg = 1 000 g ; 1 L = 1 000 mL ; 1 km = 1 000 m.</li><li>1 h = 60 min : minutes → heures, ÷ 60 ; heures → minutes, × 60.</li><li>Pour calculer avec une durée, on l’écrit en heures décimales (1 h 30 = 1,5 h).</li><li>Rectangle : périmètre = 2 × (L + l), aire = L × l. Triangle rectangle : aire = a × b ÷ 2, avec a et b les côtés de l’angle droit.</li></ul>
     
 
 
@@ -391,18 +441,17 @@
     </article>
 </section>
 
-    <fieldset id="course-answers" class="course-answer-fields" disabled>
-        <legend>Réponses aux activités</legend>
+    <div id="course-answers" class="course-lesson-only">
         <!-- ========== ACTIVITÉS ET QUESTIONS ========== -->
 
 <section class="cours-activites">
     
     <article class="cours-activite" id="a01" data-course-step>
-        <div class="course-mission-heading"><span class="course-mission-number">Mission 1</span><span class="course-step-counter" data-course-step-counter></span><span class="course-mission-status" data-course-mission-status data-state="todo" aria-live="polite">À commencer</span></div>
+        <div class="course-mission-heading"><span class="course-mission-number">Partie 1</span><span class="course-step-counter" data-course-step-counter></span></div>
         <h2>Partie 1 — Masses, volumes et longueurs</h2>
         
         
-        <div class="course-mission-goal"><strong>Ta mission</strong><p>Lis la notion et la méthode. On fait l’exemple ensemble au tableau. Ensuite, fais les exercices dans l’ordre : ils sont de plus en plus difficiles.</p></div>
+        
         
         
 
@@ -416,7 +465,7 @@
 <p>Convertir, c’est écrire la même quantité avec une autre unité.</p>
     
 
-<p>À retenir : Grande → petite unité : × 1 000. Petite → grande : ÷ 1 000.</p>
+<aside class="cours-encadre cours-encadre-retenir"><h3>À retenir</h3><p>Grande → petite unité : × 1 000. Petite → grande : ÷ 1 000.</p></aside>
     
 
 <h4>Comment ça fonctionne</h4>
@@ -440,188 +489,17 @@
 <ul><li>× 10 décale d’un rang ; × 1 000 = × 10 × 10 × 10 : trois rangs.</li><li>2,5 kg → 2 500 g.</li></ul>
     
 
-<h4>Exemple fait ensemble en classe</h4>
+<aside class="cours-encadre cours-encadre-exemple"><h3>Exemple corrigé</h3><p>Convertis 3,8 t en kg, puis 65 g en kg.</p><ul><li>3,8 × 1 000 = 3 800 kg.</li><li>65 ÷ 1 000 = 0,065 kg.</li></ul></aside>
     
 
-<p>Ton professeur fait l’exemple au tableau avec toi. Recopie-le dans ton cahier ou sur ta fiche papier.</p>
+<aside class="cours-encadre cours-encadre-astuce"><h3>Astuces</h3><ul><li>Vers une unité plus petite, le nombre grandit : on multiplie.</li><li>« kilo » veut dire 1 000, « milli » veut dire un millième.</li></ul></aside>
     
 
-<h4>Exercices</h4>
-    
-
-<p>Sans calculatrice.</p>
+<aside class="cours-encadre cours-encadre-attention"><h3>L’erreur à éviter</h3><p>Décaler de deux rangs à la place de trois.</p></aside>
     
 
 
         
-        
-        <div class="cours-question" data-question="q01">
-            <p class="course-learning-label">À toi d’essayer avec les questions</p>
-            
-            <h3 id="a01-q01-label">Question 1 — Série A — Convertis 3 kg en g.</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a01-q01-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a01-q01-calcul" data-answer-id="a01_q01_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a01-q01">🎯 Résultat <span>un nombre seulement, en g</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a01-q01" data-answer-id="a01_q01" data-required="true" aria-labelledby="a01-q01-label"><span class="cours-resultat-unite">g</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>× 1 000.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q02">
-            
-            
-            <h3 id="a01-q02-label">Question 2 — Convertis 2,5 t en kg.</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a01-q02-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a01-q02-calcul" data-answer-id="a01_q02_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a01-q02">🎯 Résultat <span>un nombre seulement, en kg</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a01-q02" data-answer-id="a01_q02" data-required="true" aria-labelledby="a01-q02-label"><span class="cours-resultat-unite">kg</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>× 1 000.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q03">
-            
-            
-            <h3 id="a01-q03-label">Question 3 — Convertis 1,5 L en mL.</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a01-q03-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a01-q03-calcul" data-answer-id="a01_q03_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a01-q03">🎯 Résultat <span>un nombre seulement, en mL</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a01-q03" data-answer-id="a01_q03" data-required="true" aria-labelledby="a01-q03-label"><span class="cours-resultat-unite">mL</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>× 1 000.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q04">
-            
-            
-            <h3 id="a01-q04-label">Question 4 — Convertis 4,2 km en m.</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a01-q04-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a01-q04-calcul" data-answer-id="a01_q04_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a01-q04">🎯 Résultat <span>un nombre seulement, en m</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a01-q04" data-answer-id="a01_q04" data-required="true" aria-labelledby="a01-q04-label"><span class="cours-resultat-unite">m</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>× 1 000.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q05">
-            
-            
-            <h3 id="a01-q05-label">Question 5 — Série B — Convertis 500 g en kg.</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a01-q05-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a01-q05-calcul" data-answer-id="a01_q05_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a01-q05">🎯 Résultat <span>un nombre seulement, en kg</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a01-q05" data-answer-id="a01_q05" data-required="true" aria-labelledby="a01-q05-label"><span class="cours-resultat-unite">kg</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>÷ 1 000.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q06">
-            
-            
-            <h3 id="a01-q06-label">Question 6 — Convertis 250 mL en L.</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a01-q06-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a01-q06-calcul" data-answer-id="a01_q06_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a01-q06">🎯 Résultat <span>un nombre seulement, en L</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a01-q06" data-answer-id="a01_q06" data-required="true" aria-labelledby="a01-q06-label"><span class="cours-resultat-unite">L</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>÷ 1 000.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q07">
-            
-            
-            <h3 id="a01-q07-label">Question 7 — Convertis 800 kg en t.</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a01-q07-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a01-q07-calcul" data-answer-id="a01_q07_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a01-q07">🎯 Résultat <span>un nombre seulement, en t</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a01-q07" data-answer-id="a01_q07" data-required="true" aria-labelledby="a01-q07-label"><span class="cours-resultat-unite">t</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>÷ 1 000.</p></details>
-            
-            
-        </div>
         
         
         <nav class="course-mission-controls" aria-label="Continuer dans la séance">
@@ -631,11 +509,11 @@
     </article>
     
     <article class="cours-activite" id="a02" data-course-step>
-        <div class="course-mission-heading"><span class="course-mission-number">Mission 2</span><span class="course-step-counter" data-course-step-counter></span><span class="course-mission-status" data-course-mission-status data-state="todo" aria-live="polite">À commencer</span></div>
+        <div class="course-mission-heading"><span class="course-mission-number">Partie 2</span><span class="course-step-counter" data-course-step-counter></span></div>
         <h2>Partie 2 — Les durées</h2>
         
-        <p class="course-transition"><strong>Pourquoi on change d’exercice ?</strong> Tu sais convertir les masses. Deuxième notion : les durées, qui ne vont pas de 1 000 en 1 000.</p>
-        <div class="course-mission-goal"><strong>Ta mission</strong><p>Lis la notion et la méthode. On fait l’exemple ensemble au tableau. Ensuite, fais les exercices dans l’ordre : ils sont de plus en plus difficiles.</p></div>
+        
+        
         
         
 
@@ -649,7 +527,7 @@
 <p>On ne peut donc pas simplement décaler la virgule.</p>
     
 
-<p>À retenir : Minutes → heures : ÷ 60. Heures → minutes : × 60.</p>
+<aside class="cours-encadre cours-encadre-retenir"><h3>À retenir</h3><p>Minutes → heures : ÷ 60. Heures → minutes : × 60.</p></aside>
     
 
 <h4>Comment ça fonctionne</h4>
@@ -673,180 +551,17 @@
 <ul><li>0,5 h, c’est la moitié d’une heure, donc la moitié de 60 min : 30 min.</li><li>1,5 h = 1 h + 30 min.</li></ul>
     
 
-<h4>Exemple fait ensemble en classe</h4>
+<aside class="cours-encadre cours-encadre-exemple"><h3>Exemple corrigé</h3><p>Convertis 1 h 12 min en heures décimales, puis 2,7 h en heures et minutes.</p><ul><li>12 ÷ 60 = 0,2, donc 1 h 12 min = 1,2 h.</li><li>0,7 × 60 = 42, donc 2,7 h, c’est 2 h 42 min.</li></ul></aside>
     
 
-<p>Ton professeur fait l’exemple au tableau avec toi. Recopie-le dans ton cahier ou sur ta fiche papier.</p>
+<aside class="cours-encadre cours-encadre-astuce"><h3>Astuces</h3><ul><li>Minutes vers heures : ÷ 60. Heures vers minutes : × 60.</li><li>0,1 h = 6 min : un repère très utile.</li></ul></aside>
     
 
-<h4>Exercices</h4>
-    
-
-<p>Calculatrice autorisée.</p>
+<aside class="cours-encadre cours-encadre-attention"><h3>L’erreur à éviter</h3><p>Lire 2,7 h comme 2 h 70 min.</p></aside>
     
 
 
         
-        
-        <div class="cours-question" data-question="q01">
-            <p class="course-learning-label">À toi d’essayer avec les questions</p>
-            
-            <h3 id="a02-q01-label">Question 1 — Série A — Convertis 3 h en minutes.</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a02-q01-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a02-q01-calcul" data-answer-id="a02_q01_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a02-q01">🎯 Résultat <span>un nombre seulement, en min</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a02-q01" data-answer-id="a02_q01" data-required="true" aria-labelledby="a02-q01-label"><span class="cours-resultat-unite">min</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>× 60.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q02">
-            
-            
-            <h3 id="a02-q02-label">Question 2 — Convertis 0,5 h en minutes.</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a02-q02-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a02-q02-calcul" data-answer-id="a02_q02_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a02-q02">🎯 Résultat <span>un nombre seulement, en min</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a02-q02" data-answer-id="a02_q02" data-required="true" aria-labelledby="a02-q02-label"><span class="cours-resultat-unite">min</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>× 60.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q03">
-            
-            
-            <h3 id="a02-q03-label">Question 3 — Convertis 1,25 h en minutes.</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a02-q03-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a02-q03-calcul" data-answer-id="a02_q03_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a02-q03">🎯 Résultat <span>un nombre seulement, en min</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a02-q03" data-answer-id="a02_q03" data-required="true" aria-labelledby="a02-q03-label"><span class="cours-resultat-unite">min</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>× 60.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q04">
-            
-            
-            <h3 id="a02-q04-label">Question 4 — Convertis 45 min en heures.</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a02-q04-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a02-q04-calcul" data-answer-id="a02_q04_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a02-q04">🎯 Résultat <span>un nombre seulement, en h</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a02-q04" data-answer-id="a02_q04" data-required="true" aria-labelledby="a02-q04-label"><span class="cours-resultat-unite">h</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>÷ 60.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q05">
-            
-            
-            <h3 id="a02-q05-label">Question 5 — Série B — Convertis 120 min en heures.</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a02-q05-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a02-q05-calcul" data-answer-id="a02_q05_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a02-q05">🎯 Résultat <span>un nombre seulement, en h</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a02-q05" data-answer-id="a02_q05" data-required="true" aria-labelledby="a02-q05-label"><span class="cours-resultat-unite">h</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>÷ 60.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q06">
-            
-            
-            <h3 id="a02-q06-label">Question 6 — Convertis 150 min en heures.</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a02-q06-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a02-q06-calcul" data-answer-id="a02_q06_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a02-q06">🎯 Résultat <span>un nombre seulement, en h</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a02-q06" data-answer-id="a02_q06" data-required="true" aria-labelledby="a02-q06-label"><span class="cours-resultat-unite">h</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>÷ 60.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q07">
-            
-            
-            <h3 id="a02-q07-label">Question 7 — 1,5 h, c’est…</h3>
-            
-
-            
-            
-                <select id="a02-q07" data-answer-id="a02_q07" data-required="true" aria-labelledby="a02-q07-label"><option value="">Choisis une réponse</option><option value="a">1 h 50 min</option><option value="b">1 h 30 min</option><option value="c">1 h 15 min</option></select>
-
-                
-            <details><summary>Un coup de pouce</summary><p>0,5 h = la moitié de 60 min.</p></details>
-            
-            
-        </div>
         
         
         <nav class="course-mission-controls" aria-label="Continuer dans la séance">
@@ -856,11 +571,11 @@
     </article>
     
     <article class="cours-activite" id="a03" data-course-step>
-        <div class="course-mission-heading"><span class="course-mission-number">Mission 3</span><span class="course-step-counter" data-course-step-counter></span><span class="course-mission-status" data-course-mission-status data-state="todo" aria-live="polite">À commencer</span></div>
+        <div class="course-mission-heading"><span class="course-mission-number">Partie 3</span><span class="course-step-counter" data-course-step-counter></span></div>
         <h2>Partie 3 — Calculer avec une durée</h2>
         
-        <p class="course-transition"><strong>Pourquoi on change d’exercice ?</strong> Dernière notion : utiliser une durée dans un calcul.</p>
-        <div class="course-mission-goal"><strong>Ta mission</strong><p>Lis la notion et la méthode. On fait l’exemple ensemble au tableau. Ensuite, fais les exercices dans l’ordre : ils sont de plus en plus difficiles.</p></div>
+        
+        
         
         
 
@@ -871,10 +586,10 @@
 <p>Pour calculer avec une durée (un salaire à l’heure, une vitesse), on l’écrit en heures décimales.</p>
     
 
-<p>1 h 30 min devient 1,5 h, puis on fait le calcul.</p>
+<p>2 h 30 min devient 2,5 h, puis on fait le calcul.</p>
     
 
-<p>À retenir : Durée en h et min → heures décimales → calcul.</p>
+<aside class="cours-encadre cours-encadre-retenir"><h3>À retenir</h3><p>Durée en h et min → heures décimales → calcul.</p></aside>
     
 
 <h4>Comment ça fonctionne</h4>
@@ -889,173 +604,26 @@
 <p>1. Pourquoi pas 1,30</p>
     
 
-<ul><li>Un salarié payé 12 € de l’heure travaille 1 h 30.</li><li>1,5 × 12 = 18 € (juste) ; 1,30 × 12 = 15,60 € (faux : il perd de l’argent).</li></ul>
+<ul><li>Un salarié payé 15 € de l’heure travaille 1 h 30.</li><li>1,5 × 15 = 22,50 € (juste) ; 1,30 × 15 = 19,50 € (faux : il perd de l’argent).</li></ul>
     
 
 <p>2. Le contrôle</p>
     
 
-<ul><li>1 h 30, c’est entre 1 h et 2 h : le prix doit être entre 12 € et 24 €.</li><li>18 € est bien entre les deux.</li></ul>
+<ul><li>1 h 30, c’est entre 1 h et 2 h : le prix doit être entre 15 € et 30 €.</li><li>22,50 € est bien entre les deux.</li></ul>
     
 
-<h4>Exemple fait ensemble en classe</h4>
+<aside class="cours-encadre cours-encadre-exemple"><h3>Exemple corrigé</h3><p>Un maréchal travaille 3 h 15 min à 36 € de l’heure. Combien gagne-t-il ?</p><ul><li>15 ÷ 60 = 0,25, donc 3 h 15 min = 3,25 h.</li><li>3,25 × 36 = 117 €.</li></ul></aside>
     
 
-<p>Ton professeur fait l’exemple au tableau avec toi. Recopie-le dans ton cahier ou sur ta fiche papier.</p>
+<aside class="cours-encadre cours-encadre-astuce"><h3>Astuces</h3><ul><li>Contrôle : 3 h font 108 € et 4 h font 144 €. 117 € est entre les deux.</li><li>Convertis la durée avant tout calcul.</li></ul></aside>
     
 
-<h4>Exercices</h4>
-    
-
-<p>Calculatrice autorisée.</p>
+<aside class="cours-encadre cours-encadre-attention"><h3>L’erreur à éviter</h3><p>Calculer 3,15 × 36.</p></aside>
     
 
 
         
-        
-        <div class="cours-question" data-question="q01">
-            <p class="course-learning-label">À toi d’essayer avec les questions</p>
-            
-            <h3 id="a03-q01-label">Question 1 — Série A — Écris 1 h 30 min en heures décimales.</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a03-q01-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a03-q01-calcul" data-answer-id="a03_q01_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a03-q01">🎯 Résultat <span>un nombre seulement, en h</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a03-q01" data-answer-id="a03_q01" data-required="true" aria-labelledby="a03-q01-label"><span class="cours-resultat-unite">h</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>30 ÷ 60.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q02">
-            
-            
-            <h3 id="a03-q02-label">Question 2 — Un palefrenier travaille 1 h 30 à 12 € de l’heure. Combien gagne-t-il ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a03-q02-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a03-q02-calcul" data-answer-id="a03_q02_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a03-q02">🎯 Résultat <span>un nombre seulement, en €</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a03-q02" data-answer-id="a03_q02" data-required="true" aria-labelledby="a03-q02-label"><span class="cours-resultat-unite">€</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>1,5 × 12.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q03">
-            
-            
-            <h3 id="a03-q03-label">Question 3 — Une monitrice donne 2 h 45 de cours à 20 € de l’heure. Combien ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a03-q03-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a03-q03-calcul" data-answer-id="a03_q03_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a03-q03">🎯 Résultat <span>un nombre seulement, en €</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a03-q03" data-answer-id="a03_q03" data-required="true" aria-labelledby="a03-q03-label"><span class="cours-resultat-unite">€</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>2,75 × 20.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q04">
-            
-            
-            <h3 id="a03-q04-label">Question 4 — Un cheval marche 3 h 30 à 6 km/h. Distance ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a03-q04-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a03-q04-calcul" data-answer-id="a03_q04_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a03-q04">🎯 Résultat <span>un nombre seulement, en km</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a03-q04" data-answer-id="a03_q04" data-required="true" aria-labelledby="a03-q04-label"><span class="cours-resultat-unite">km</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>3,5 × 6.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q05">
-            
-            
-            <h3 id="a03-q05-label">Question 5 — Série B — Un trajet de 15 km dure 1 h 15. Vitesse en km/h ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a03-q05-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a03-q05-calcul" data-answer-id="a03_q05_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a03-q05">🎯 Résultat <span>un nombre seulement, en km/h</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a03-q05" data-answer-id="a03_q05" data-required="true" aria-labelledby="a03-q05-label"><span class="cours-resultat-unite">km/h</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>15 ÷ 1,25.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q06">
-            
-            
-            <h3 id="a03-q06-label">Question 6 — Un trajet de 9 km dure 45 min. Vitesse en km/h ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a03-q06-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a03-q06-calcul" data-answer-id="a03_q06_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a03-q06">🎯 Résultat <span>un nombre seulement, en km/h</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a03-q06" data-answer-id="a03_q06" data-required="true" aria-labelledby="a03-q06-label"><span class="cours-resultat-unite">km/h</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>45 min = 0,75 h ; 9 ÷ 0,75.</p></details>
-            
-            
-        </div>
         
         
         <nav class="course-mission-controls" aria-label="Continuer dans la séance">
@@ -1065,116 +633,65 @@
     </article>
     
     <article class="cours-activite" id="a04" data-course-step>
-        <div class="course-mission-heading"><span class="course-mission-number">Défi</span><span class="course-step-counter" data-course-step-counter></span><span class="course-mission-status" data-course-mission-status data-state="todo" aria-live="polite">À commencer</span></div>
-        <h2>Encore des exercices (si tu as fini)</h2>
-        <p class="course-optional course-challenge">Petit défi pour les plus avancés — facultatif : fais-le seulement si tu as terminé le reste. <strong class="course-challenge-xp">Défi réussi = +5 XP</strong>, plus qu’une question normale : de quoi débloquer plus vite les thèmes du shop.</p>
+        <div class="course-mission-heading"><span class="course-mission-number">Partie 4</span><span class="course-step-counter" data-course-step-counter></span></div>
+        <h2>Partie 4 — Géométrie : périmètres et aires</h2>
+        
         
         
         
         
 
         
-<p>Tu as fini ? Entraîne-toi encore. Ces exercices ne comptent pas dans la note.</p>
+<h4>La notion</h4>
+    
+
+<p>Le périmètre est la longueur du tour : il sert pour une clôture. Il se mesure en mètres (m).</p>
+    
+
+<p>L’aire est la surface à l’intérieur : elle sert pour l’herbe ou la litière. Elle se mesure en mètres carrés (m²).</p>
+    
+
+<aside class="cours-encadre cours-encadre-retenir"><h3>À retenir</h3><p>Rectangle : périmètre = 2 × (L + l), aire = L × l. Triangle rectangle : aire = a × b ÷ 2, avec a et b les côtés de l’angle droit.</p></aside>
+    
+
+<h4>Comment ça fonctionne</h4>
+    
+
+<ol><li>Demande-toi : le tour ou la surface ?</li><li>Mets toutes les longueurs dans la même unité.</li><li>Applique la formule.</li><li>Écris l’unité : m pour un périmètre, m² pour une aire.</li></ol>
+    
+
+<h4>Pourquoi ça marche</h4>
+    
+
+<p>1. Pourquoi ÷ 2 pour le triangle</p>
+    
+
+<ul><li>Un triangle rectangle est la moitié d’un rectangle coupé par sa diagonale.</li></ul>
+    
+
+<p>2. Pourquoi 1 m² = 10 000 cm²</p>
+    
+
+<ul><li>1 m = 100 cm, donc un carré de 1 m de côté contient 100 × 100 = 10 000 petits carrés de 1 cm.</li></ul>
+    
+
+<h4>Observe</h4>
+    
+
+<figure class="cours-document"><img src="/tifsec-test-eleves/assets/images/graphiques/maths-2de-cours-triangle-rectangle.svg" alt="Triangle rectangle : côtés de l’angle droit 16 m et 9 m." loading="lazy" decoding="async"></figure>
+    
+
+<aside class="cours-encadre cours-encadre-exemple"><h3>Exemple corrigé</h3><p>Un coin de pré est un triangle rectangle dont les côtés de l’angle droit mesurent 16 m et 9 m. Calcule son aire.</p><ul><li>Le rectangle complet : 16 × 9 = 144 m².</li><li>Le triangle est la moitié : 144 ÷ 2 = 72 m².</li></ul></aside>
+    
+
+<aside class="cours-encadre cours-encadre-astuce"><h3>Astuces</h3><ul><li>Cherche d’abord le petit carré rouge : il marque l’angle droit.</li><li>Repère : un hectare vaut 10 000 m², un carré de 100 m de côté.</li></ul></aside>
+    
+
+<aside class="cours-encadre cours-encadre-attention"><h3>L’erreur à éviter</h3><p>Oublier de diviser par 2 pour un triangle.</p></aside>
     
 
 
         
-        
-        <div class="cours-question" data-question="q01">
-            <p class="course-learning-label">À toi d’essayer avec les questions</p>
-            
-            <h3 id="a04-q01-label">Question 1 — Convertis 0,3 kg en g.</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a04-q01-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a04-q01-calcul" data-answer-id="a04_q01_calcul" data-answer-role="calcul" data-required="false" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a04-q01">🎯 Résultat <span>un nombre seulement, en g</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a04-q01" data-answer-id="a04_q01" data-required="false" aria-labelledby="a04-q01-label"><span class="cours-resultat-unite">g</span></span>
-                </div>
-
-                
-            
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q02">
-            
-            
-            <h3 id="a04-q02-label">Question 2 — Convertis 1 200 m en km.</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a04-q02-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a04-q02-calcul" data-answer-id="a04_q02_calcul" data-answer-role="calcul" data-required="false" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a04-q02">🎯 Résultat <span>un nombre seulement, en km</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a04-q02" data-answer-id="a04_q02" data-required="false" aria-labelledby="a04-q02-label"><span class="cours-resultat-unite">km</span></span>
-                </div>
-
-                
-            
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q03">
-            
-            
-            <h3 id="a04-q03-label">Question 3 — Convertis 2 h 30 en minutes.</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a04-q03-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a04-q03-calcul" data-answer-id="a04_q03_calcul" data-answer-role="calcul" data-required="false" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a04-q03">🎯 Résultat <span>un nombre seulement, en min</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a04-q03" data-answer-id="a04_q03" data-required="false" aria-labelledby="a04-q03-label"><span class="cours-resultat-unite">min</span></span>
-                </div>
-
-                
-            
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q04">
-            
-            
-            <h3 id="a04-q04-label">Question 4 — 3 h 15 de travail à 16 € de l’heure ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a04-q04-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a04-q04-calcul" data-answer-id="a04_q04_calcul" data-answer-role="calcul" data-required="false" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a04-q04">🎯 Résultat <span>un nombre seulement, en €</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a04-q04" data-answer-id="a04_q04" data-required="false" aria-labelledby="a04-q04-label"><span class="cours-resultat-unite">€</span></span>
-                </div>
-
-                
-            
-            
-            
-        </div>
         
         
         <nav class="course-mission-controls" aria-label="Continuer dans la séance">
@@ -1185,13 +702,13 @@
     
 </section>
 
-    </fieldset>
+    </div>
     
     <section class="course-final-step" id="course-final" data-course-step aria-label="Fin de la séance">
     <div class="course-mission-heading course-final-heading"><span class="course-mission-number">Fin de la séance</span><span class="course-step-counter" data-course-step-counter></span></div>
     
 <section class="cours-synthese" id="course-summary" aria-labelledby="course-summary-title">
-    <h2 id="course-summary-title">À retenir</h2><ul><li>Vers une unité plus petite (kg → g) : × 1 000. Vers une plus grande (g → kg) : ÷ 1 000.</li><li>1 t = 1 000 kg ; 1 kg = 1 000 g ; 1 L = 1 000 mL ; 1 km = 1 000 m.</li><li>1 h = 60 min : minutes → heures, ÷ 60 ; heures → minutes, × 60.</li><li>Pour calculer avec une durée, on l’écrit en heures décimales (1 h 30 = 1,5 h).</li></ul>
+    <h2 id="course-summary-title">À retenir</h2><ul><li>Vers une unité plus petite (kg → g) : × 1 000. Vers une plus grande (g → kg) : ÷ 1 000.</li><li>1 t = 1 000 kg ; 1 kg = 1 000 g ; 1 L = 1 000 mL ; 1 km = 1 000 m.</li><li>1 h = 60 min : minutes → heures, ÷ 60 ; heures → minutes, × 60.</li><li>Pour calculer avec une durée, on l’écrit en heures décimales (1 h 30 = 1,5 h).</li><li>Rectangle : périmètre = 2 × (L + l), aire = L × l. Triangle rectangle : aire = a × b ÷ 2, avec a et b les côtés de l’angle droit.</li></ul>
     
 </section>
 
@@ -1201,17 +718,13 @@
 
 </section>
 
-    <div class="course-submit-panel">
-        <button type="button" id="course-submit" data-enabled="true" hidden disabled>J’ai terminé — remettre ma copie</button>
-        <p id="course-submit-status" role="status" aria-live="polite"></p>
-        <p><a href="/tifsec-test-eleves/eleve/">Retour à mon espace et à la séance suivante</a></p>
-    </div>
+    <p class="course-lesson-only-end">Le cours est terminé. Fais maintenant les exercices de ta fiche papier, et reviens ici si tu bloques. <a href="/tifsec-test-eleves/eleve/">Retour à mon espace</a></p>
     
     <nav class="course-mission-controls course-final-controls" aria-label="Revenir dans la séance"><a class="course-mission-back" href="#a04">← Étape précédente</a></nav>
     </section>
 </div></div>
 </div>
-<noscript><p>Active JavaScript pour charger ta copie et enregistrer tes réponses.</p></noscript>
+
 
 <script id="classes-data" type="application/json">
 {"college":{"nom":"Collège","classes":[{"id":"5e","nom":"5e","matieres":["techno"]},{"id":"4e","nom":"4e","matieres":["techno"]},{"id":"3e","nom":"3e","matieres":["techno"]}]},"mfr":{"nom":"MFR","classes":[{"id":"4e","nom":"4e MFR","matieres":["tim"]},{"id":"3e","nom":"3e MFR","matieres":["tim"]},{"id":"cap1","nom":"CAPa 1","matieres":["tim"]},{"id":"cap2","nom":"CAPa 2","matieres":["tim"]},{"id":"2de","nom":"2de Pro","matieres":["tim","maths"]},{"id":"1re","nom":"Bac Pro 1","matieres":["tim","maths"]},{"id":"term","nom":"Bac Pro 2","matieres":["tim","maths"]},{"id":"bts1","nom":"BTSA ACS'AGRI 1","matieres":["tim"]},{"id":"bts2","nom":"BTSA ACS'AGRI 2","matieres":["tim"]}]}}
@@ -1219,11 +732,10 @@
 <script src="/tifsec-test-eleves/assets/vendor/supabase/supabase-2.118.0.js" integrity="sha384-UagCvVPT5XXA0Hx+nJYUAGBFseHT9zBgpJMSebsAxl9lciTwbT+39j5VfRjdP5Tp"></script>
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-shell.js"></script>
-<script type="module" src="/tifsec-test-eleves/assets/js/cours/nombre-seulement.js?v=20261125-calcul"></script>
-<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-work.js"></script>
+
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-steps.js?v=20261029-steps-1"></script>
-<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-progress.js"></script>
+
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-paper-version.js?v=20261022-paper-tab-1"></script>
 
 

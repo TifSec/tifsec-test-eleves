@@ -97,13 +97,13 @@
 
 
 
-<div id="course-work" data-etablissement="mfr" data-matiere="maths" data-classe="2de" data-seance="S14" data-saving-enabled="true" data-acces-libre="true" data-collaboration-enabled="true">
+<div id="course-work" data-etablissement="mfr" data-matiere="maths" data-classe="2de" data-seance="S14" data-saving-enabled="false" data-acces-libre="true" data-collaboration-enabled="false">
     <div class="course-save-panel course-toolbar">
         <p id="course-identity" hidden></p>
-        <p id="course-save-status" role="status" aria-live="polite">Préparation de la séance…</p>
+        <p id="course-save-status" role="status" aria-live="polite">Le cours se lit ici. Les exercices sont sur ta fiche papier.</p>
         <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-paper-toggle">Version papier</button><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
     </div>
-    <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="true">
+    <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="false">
         <div class="course-group-heading"><h2 id="course-group-heading" tabindex="-1">Travailler ensemble</h2><button type="button" id="course-group-close">Revenir au cours</button></div>
         <p id="group-status" role="status">Les groupes sont propres à chaque séance. Connecte-toi avec ton compte élève pour choisir ta copie.</p>
         <div id="group-controls" hidden>
@@ -121,10 +121,8 @@
 
 <div class="course-columns">
     <aside class="course-navigation" aria-label="Étapes de la séance">
-        <h2>Ma progression</h2><p id="course-progress-label" role="status">Chargement de la copie…</p>
-        <progress id="course-progress" max="1" value="0" aria-labelledby="course-progress-label"></progress>
-        <p class="course-progress-help">Réponses remplies, pas forcément justes.</p>
-        <details class="course-step-list" id="course-step-list" open><summary>Étapes de la séance</summary><nav><ol><li><a href="#course-intro">Comprendre l’objectif</a></li><li><a href="#a01">Partie 1 — L’étendue</a></li><li><a href="#a02">Partie 2 — Les quartiles</a></li><li><a href="#a03">Partie 3 — Comparer la dispersion</a></li><li><a href="#a04">Encore des exercices (si tu as fini) — facultatif</a></li><li><a href="#course-summary">À retenir</a></li></ol></nav></details>
+        <h2>Sommaire du cours</h2>
+        <details class="course-step-list" id="course-step-list" open><summary>Parties du cours</summary><nav><ol><li><a href="#course-intro">Comprendre l’objectif</a></li><li><a href="#a01">Partie 1 — L’étendue</a></li><li><a href="#a02">Partie 2 — Les quartiles</a></li><li><a href="#a03">Partie 3 — Comparer la dispersion</a></li><li><a href="#a04">Partie 4 — Voir la série sur une droite graduée</a></li><li><a href="#course-summary">À retenir</a></li></ol></nav></details>
     </aside>
 
 <div class="course-reading">
@@ -135,7 +133,7 @@
     
     
     
-    <div class="course-title-strip"><span class="course-title-kicker">Ta mission du jour</span><span class="course-title-context">Mathématiques · 2de Pro · S14</span></div>
+    <div class="course-title-strip"><span class="course-title-kicker">Le cours</span><span class="course-title-context">Mathématiques · 2de Pro · S14</span></div>
     <h1>Séance 14 : Étendue et quartiles</h1>
     
 
@@ -149,7 +147,7 @@
 
     
     <section class="course-info-card cours-problematique">
-        <h2>Le problème à résoudre</h2>
+        <h2>La question du cours</h2>
         <p>Comment savoir si des valeurs sont regroupées ou dispersées ?</p>
     </section>
     
@@ -189,7 +187,7 @@
     </section>
     
 
-    <section class="course-info-card course-info-why"><h2>Pourquoi cette séance ?</h2><div class="course-info-why-text"><p>Aujourd’hui, trois notions : l’étendue, les quartiles, puis comparer la dispersion de deux séries.</p><p>Pour chacune : la notion, la méthode, pourquoi ça marche, un exemple au tableau, puis beaucoup d’exercices.</p></div></section>
+    <section class="course-info-card course-info-why"><h2>Pourquoi cette séance ?</h2><div class="course-info-why-text"><p>Aujourd’hui, trois notions : l’étendue, les quartiles, puis comparer la dispersion de deux séries.</p><p>En plus : voir la série sur une droite graduée.</p><p>Pour chaque partie : la notion, la règle, la méthode, un exemple corrigé, des astuces et l’erreur à éviter.</p><p>Les exercices sont sur ta fiche papier (bouton « Version papier » en haut de la page). Garde ce cours ouvert pour t’aider.</p></div></section>
     
     
     
@@ -199,7 +197,7 @@
     
     
     
-    <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">J’ai compris l’objectif : commencer la première mission <span aria-hidden="true">→</span></a></nav>
+    <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">Commencer le cours <span aria-hidden="true">→</span></a></nav>
 </header>
 
 <section id="course-paper-version" class="course-paper-version" hidden aria-labelledby="course-paper-title">
@@ -291,13 +289,13 @@
 <p>1. Pourquoi n ÷ 4</p>
     
 
-<ul><li>Un quart des valeurs, c’est n ÷ 4 valeurs.</li><li>Pour 12 valeurs : 12 ÷ 4 = 3. La 3e valeur a 3 valeurs sur 12 (25 %) inférieures ou égales à elle.</li></ul>
+<ul><li>Un quart des valeurs, c’est n ÷ 4 valeurs.</li><li>Pour 16 valeurs : 16 ÷ 4 = 4. Jusqu’à la 4e valeur, on a compté 4 valeurs sur 16, soit 25 %.</li></ul>
     
 
 <p>2. Pourquoi arrondir au-dessus</p>
     
 
-<ul><li>Pour 10 valeurs : 10 ÷ 4 = 2,5. La 2e valeur n’a que 20 % des valeurs avant elle, pas assez.</li><li>La 3e en a 30 % : c’est la première qui atteint 25 %. On arrondit donc au-dessus.</li></ul>
+<ul><li>Pour 14 valeurs : 14 ÷ 4 = 3,5. Jusqu’à la 3e valeur, on n’a que 21 % des valeurs, pas assez.</li><li>Avec la 4e, on a 29 % : c’est la première qui atteint 25 %. On arrondit donc au-dessus.</li></ul>
     
 
 <h4>Exemple fait ensemble en classe</h4>
@@ -372,6 +370,58 @@
         </section>
         
         <section class="course-paper-section">
+            <h3>IV. Voir la série sur une droite graduée</h3>
+            
+<h4>La notion</h4>
+    
+
+<p>On place chaque valeur sur une droite graduée : la dispersion se voit.</p>
+    
+
+<p>Deux valeurs égales se placent l’une au-dessus de l’autre.</p>
+    
+
+<h4>À retenir</h4>
+    
+
+<p>L’étendue est la longueur entre les deux points extrêmes ; Q1, la médiane et Q3 partagent les points en quatre groupes.</p>
+    
+
+<h4>Comment ça fonctionne</h4>
+    
+
+<ol><li>Place un point pour chaque valeur.</li><li>Trace un trait pour Q1, un pour la médiane, un pour Q3.</li><li>Regarde où les points sont serrés et où ils sont éloignés.</li></ol>
+    
+
+<h4>Pourquoi ça marche</h4>
+    
+
+<p>1. Pourquoi c’est utile</p>
+    
+
+<ul><li>Un point tout seul, loin des autres, est une valeur extrême : on la voit tout de suite.</li></ul>
+    
+
+<p>2. Pourquoi Q1 et Q3</p>
+    
+
+<ul><li>Entre ces deux traits se trouve la moitié centrale de la série.</li></ul>
+    
+
+<h4>Exemple fait ensemble en classe</h4>
+    
+
+<div class="cours-zone" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+    
+
+<h4>Exercices (calculatrice autorisée)</h4>
+    
+
+
+            <ol class="course-paper-questions"><li><span>Série rangée : 41 ; 43 ; 44 ; 44 ; 46 ; 48 ; 49 ; 51. Trouve Q1.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Trouve la médiane.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Trouve Q3.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li class="course-paper-trace"><span>Place les 8 valeurs sur la droite, puis trace un trait pour Q1, la médiane et Q3.</span><img class="course-paper-figure" src="/tifsec-test-eleves/assets/images/graphiques/maths-2de-s14-droite.svg" alt="Droite graduée de 40 à 52 kg."></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
             <h3>Encore des exercices (si tu as fini)</h3>
             
 
@@ -381,7 +431,7 @@
         <section class="course-paper-section">
             <h3>À retenir</h3>
             
-<ul><li>Étendue = max − min : l’écart entre les deux valeurs extrêmes.</li><li>Q1 : rang = n ÷ 4 arrondi à l’entier au-dessus ; Q3 : rang = 3n ÷ 4 arrondi au-dessus (série rangée).</li><li>Écart interquartile = Q3 − Q1 : la largeur de la moitié centrale des valeurs.</li><li>Plus l’étendue ou l’écart interquartile est petit, plus les valeurs sont regroupées.</li></ul>
+<ul><li>Étendue = max − min : l’écart entre les deux valeurs extrêmes.</li><li>Q1 : rang = n ÷ 4 arrondi à l’entier au-dessus ; Q3 : rang = 3n ÷ 4 arrondi au-dessus (série rangée).</li><li>Écart interquartile = Q3 − Q1 : la largeur de la moitié centrale des valeurs.</li><li>Plus l’étendue ou l’écart interquartile est petit, plus les valeurs sont regroupées.</li><li>L’étendue est la longueur entre les deux points extrêmes ; Q1, la médiane et Q3 partagent les points en quatre groupes.</li></ul>
     
 
 
@@ -391,18 +441,17 @@
     </article>
 </section>
 
-    <fieldset id="course-answers" class="course-answer-fields" disabled>
-        <legend>Réponses aux activités</legend>
+    <div id="course-answers" class="course-lesson-only">
         <!-- ========== ACTIVITÉS ET QUESTIONS ========== -->
 
 <section class="cours-activites">
     
     <article class="cours-activite" id="a01" data-course-step>
-        <div class="course-mission-heading"><span class="course-mission-number">Mission 1</span><span class="course-step-counter" data-course-step-counter></span><span class="course-mission-status" data-course-mission-status data-state="todo" aria-live="polite">À commencer</span></div>
+        <div class="course-mission-heading"><span class="course-mission-number">Partie 1</span><span class="course-step-counter" data-course-step-counter></span></div>
         <h2>Partie 1 — L’étendue</h2>
         
         
-        <div class="course-mission-goal"><strong>Ta mission</strong><p>Lis la notion et la méthode. On fait l’exemple ensemble au tableau. Ensuite, fais les exercices dans l’ordre : ils sont de plus en plus difficiles.</p></div>
+        
         
         
 
@@ -416,7 +465,7 @@
 <p>Une petite étendue veut dire des valeurs proches ; une grande, des valeurs éloignées.</p>
     
 
-<p>À retenir : Étendue = valeur maximale − valeur minimale.</p>
+<aside class="cours-encadre cours-encadre-retenir"><h3>À retenir</h3><p>Étendue = valeur maximale − valeur minimale.</p></aside>
     
 
 <h4>Comment ça fonctionne</h4>
@@ -440,164 +489,17 @@
 <ul><li>Elle n’utilise que deux valeurs : une seule valeur exceptionnelle suffit à la rendre très grande.</li><li>C’est pour cela qu’on utilise aussi les quartiles.</li></ul>
     
 
-<h4>Exemple fait ensemble en classe</h4>
+<aside class="cours-encadre cours-encadre-exemple"><h3>Exemple corrigé</h3><p>Durées de trajet : 35 ; 12 ; 28 ; 41 ; 19 min. Calcule l’étendue.</p><ul><li>Plus grande valeur : 41. Plus petite : 12.</li><li>Étendue : 41 − 12 = 29 min.</li></ul></aside>
     
 
-<p>Ton professeur fait l’exemple au tableau avec toi. Recopie-le dans ton cahier ou sur ta fiche papier.</p>
+<aside class="cours-encadre cours-encadre-astuce"><h3>Astuces</h3><ul><li>Pas besoin de ranger toute la série : le max et le min suffisent.</li><li>L’étendue a la même unité que la série.</li></ul></aside>
     
 
-<h4>Exercices</h4>
-    
-
-<p>Temps de préparation d’un cheval (min), pour 12 élèves, déjà rangés : 8 ; 9 ; 10 ; 10 ; 11 ; 12 ; 12 ; 13 ; 14 ; 15 ; 18 ; 20.</p>
+<aside class="cours-encadre cours-encadre-attention"><h3>L’erreur à éviter</h3><p>Soustraire la première et la dernière valeur de la liste non rangée.</p></aside>
     
 
 
         
-        
-        <div class="cours-question" data-question="q01">
-            <p class="course-learning-label">À toi d’essayer avec les questions</p>
-            
-            <h3 id="a01-q01-label">Question 1 — Série A — Quelle est la plus grande valeur ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a01-q01-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a01-q01-calcul" data-answer-id="a01_q01_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a01-q01">🎯 Résultat <span>un nombre seulement, en min</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a01-q01" data-answer-id="a01_q01" data-required="true" aria-labelledby="a01-q01-label"><span class="cours-resultat-unite">min</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>Dernière valeur de la série rangée.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q02">
-            
-            
-            <h3 id="a01-q02-label">Question 2 — Quelle est la plus petite valeur ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a01-q02-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a01-q02-calcul" data-answer-id="a01_q02_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a01-q02">🎯 Résultat <span>un nombre seulement, en min</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a01-q02" data-answer-id="a01_q02" data-required="true" aria-labelledby="a01-q02-label"><span class="cours-resultat-unite">min</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>Première valeur de la série rangée.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q03">
-            
-            
-            <h3 id="a01-q03-label">Question 3 — Quelle est l’étendue ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a01-q03-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a01-q03-calcul" data-answer-id="a01_q03_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a01-q03">🎯 Résultat <span>un nombre seulement, en min</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a01-q03" data-answer-id="a01_q03" data-required="true" aria-labelledby="a01-q03-label"><span class="cours-resultat-unite">min</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>Max − min.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q04">
-            
-            
-            <h3 id="a01-q04-label">Question 4 — Série B — Étendue de : 450 ; 520 ; 480 ; 610 ; 500 (kg) ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a01-q04-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a01-q04-calcul" data-answer-id="a01_q04_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a01-q04">🎯 Résultat <span>un nombre seulement, en kg</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a01-q04" data-answer-id="a01_q04" data-required="true" aria-labelledby="a01-q04-label"><span class="cours-resultat-unite">kg</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>Max − min.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q05">
-            
-            
-            <h3 id="a01-q05-label">Question 5 — Étendue de : 1,45 ; 1,52 ; 1,38 ; 1,60 (m) ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a01-q05-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a01-q05-calcul" data-answer-id="a01_q05_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a01-q05">🎯 Résultat <span>un nombre seulement, en m</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a01-q05" data-answer-id="a01_q05" data-required="true" aria-labelledby="a01-q05-label"><span class="cours-resultat-unite">m</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>Max − min.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q06">
-            
-            
-            <h3 id="a01-q06-label">Question 6 — Une série a pour min 35 et pour étendue 20. Quel est son max ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a01-q06-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a01-q06-calcul" data-answer-id="a01_q06_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a01-q06">🎯 Résultat <span>un nombre seulement</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a01-q06" data-answer-id="a01_q06" data-required="true" aria-labelledby="a01-q06-label"></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>Étendue = max − min, donc max = min + étendue.</p></details>
-            
-            
-        </div>
         
         
         <nav class="course-mission-controls" aria-label="Continuer dans la séance">
@@ -607,11 +509,11 @@
     </article>
     
     <article class="cours-activite" id="a02" data-course-step>
-        <div class="course-mission-heading"><span class="course-mission-number">Mission 2</span><span class="course-step-counter" data-course-step-counter></span><span class="course-mission-status" data-course-mission-status data-state="todo" aria-live="polite">À commencer</span></div>
+        <div class="course-mission-heading"><span class="course-mission-number">Partie 2</span><span class="course-step-counter" data-course-step-counter></span></div>
         <h2>Partie 2 — Les quartiles</h2>
         
-        <p class="course-transition"><strong>Pourquoi on change d’exercice ?</strong> L’étendue dépend de deux valeurs seulement. Deuxième notion : les quartiles, plus solides.</p>
-        <div class="course-mission-goal"><strong>Ta mission</strong><p>Lis la notion et la méthode. On fait l’exemple ensemble au tableau. Ensuite, fais les exercices dans l’ordre : ils sont de plus en plus difficiles.</p></div>
+        
+        
         
         
 
@@ -625,7 +527,7 @@
 <p>Q1 (premier quartile) : au moins 25 % des valeurs sont inférieures ou égales. Q3 (troisième quartile) : au moins 75 %.</p>
     
 
-<p>À retenir : Série rangée de n valeurs : Q1 est au rang n ÷ 4, Q3 au rang 3n ÷ 4 (arrondis à l’entier au-dessus).</p>
+<aside class="cours-encadre cours-encadre-retenir"><h3>À retenir</h3><p>Série rangée de n valeurs : Q1 est au rang n ÷ 4, Q3 au rang 3n ÷ 4 (arrondis à l’entier au-dessus).</p></aside>
     
 
 <h4>Comment ça fonctionne</h4>
@@ -640,197 +542,26 @@
 <p>1. Pourquoi n ÷ 4</p>
     
 
-<ul><li>Un quart des valeurs, c’est n ÷ 4 valeurs.</li><li>Pour 12 valeurs : 12 ÷ 4 = 3. La 3e valeur a 3 valeurs sur 12 (25 %) inférieures ou égales à elle.</li></ul>
+<ul><li>Un quart des valeurs, c’est n ÷ 4 valeurs.</li><li>Pour 16 valeurs : 16 ÷ 4 = 4. Jusqu’à la 4e valeur, on a compté 4 valeurs sur 16, soit 25 %.</li></ul>
     
 
 <p>2. Pourquoi arrondir au-dessus</p>
     
 
-<ul><li>Pour 10 valeurs : 10 ÷ 4 = 2,5. La 2e valeur n’a que 20 % des valeurs avant elle, pas assez.</li><li>La 3e en a 30 % : c’est la première qui atteint 25 %. On arrondit donc au-dessus.</li></ul>
+<ul><li>Pour 14 valeurs : 14 ÷ 4 = 3,5. Jusqu’à la 3e valeur, on n’a que 21 % des valeurs, pas assez.</li><li>Avec la 4e, on a 29 % : c’est la première qui atteint 25 %. On arrondit donc au-dessus.</li></ul>
     
 
-<h4>Exemple fait ensemble en classe</h4>
+<aside class="cours-encadre cours-encadre-exemple"><h3>Exemple corrigé</h3><p>Série rangée : 5 ; 7 ; 8 ; 8 ; 10 ; 12 ; 13 ; 15 ; 16 ; 18 ; 21. Trouve Q1 et Q3.</p><ul><li>11 valeurs : 11 ÷ 4 = 2,75, donc rang 3 : Q1 = 8.</li><li>3 × 11 ÷ 4 = 8,25, donc rang 9 : Q3 = 16.</li><li>Écart interquartile : 16 − 8 = 8.</li></ul></aside>
     
 
-<p>Ton professeur fait l’exemple au tableau avec toi. Recopie-le dans ton cahier ou sur ta fiche papier.</p>
+<aside class="cours-encadre cours-encadre-astuce"><h3>Astuces</h3><ul><li>Le calcul donne un rang, pas la valeur : compte ensuite dans la série.</li><li>Un rang à virgule s’arrondit toujours au-dessus, même 8,25.</li></ul></aside>
     
 
-<h4>Exercices</h4>
-    
-
-<p>Même série de 12 temps de préparation : 8 ; 9 ; 10 ; 10 ; 11 ; 12 ; 12 ; 13 ; 14 ; 15 ; 18 ; 20.</p>
+<aside class="cours-encadre cours-encadre-attention"><h3>L’erreur à éviter</h3><p>Écrire Q1 = 3 : 3 est le rang. La valeur à ce rang est 8.</p></aside>
     
 
 
         
-        
-        <div class="cours-question" data-question="q01">
-            <p class="course-learning-label">À toi d’essayer avec les questions</p>
-            
-            <h3 id="a02-q01-label">Question 1 — Série A — Rang de Q1 pour 12 valeurs ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a02-q01-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a02-q01-calcul" data-answer-id="a02_q01_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a02-q01">🎯 Résultat <span>un nombre seulement</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a02-q01" data-answer-id="a02_q01" data-required="true" aria-labelledby="a02-q01-label"></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>12 ÷ 4.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q02">
-            
-            
-            <h3 id="a02-q02-label">Question 2 — Valeur de Q1 ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a02-q02-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a02-q02-calcul" data-answer-id="a02_q02_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a02-q02">🎯 Résultat <span>un nombre seulement, en min</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a02-q02" data-answer-id="a02_q02" data-required="true" aria-labelledby="a02-q02-label"><span class="cours-resultat-unite">min</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>Lis la 3e valeur.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q03">
-            
-            
-            <h3 id="a02-q03-label">Question 3 — Rang de Q3 pour 12 valeurs ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a02-q03-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a02-q03-calcul" data-answer-id="a02_q03_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a02-q03">🎯 Résultat <span>un nombre seulement</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a02-q03" data-answer-id="a02_q03" data-required="true" aria-labelledby="a02-q03-label"></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>3 × 12 ÷ 4.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q04">
-            
-            
-            <h3 id="a02-q04-label">Question 4 — Valeur de Q3 ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a02-q04-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a02-q04-calcul" data-answer-id="a02_q04_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a02-q04">🎯 Résultat <span>un nombre seulement, en min</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a02-q04" data-answer-id="a02_q04" data-required="true" aria-labelledby="a02-q04-label"><span class="cours-resultat-unite">min</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>Lis la 9e valeur.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q05">
-            
-            
-            <h3 id="a02-q05-label">Question 5 — Écart interquartile Q3 − Q1 ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a02-q05-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a02-q05-calcul" data-answer-id="a02_q05_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a02-q05">🎯 Résultat <span>un nombre seulement, en min</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a02-q05" data-answer-id="a02_q05" data-required="true" aria-labelledby="a02-q05-label"><span class="cours-resultat-unite">min</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>Q3 − Q1.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q06">
-            
-            
-            <h3 id="a02-q06-label">Question 6 — Série B — Série de 10 valeurs : rang de Q1 ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a02-q06-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a02-q06-calcul" data-answer-id="a02_q06_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a02-q06">🎯 Résultat <span>un nombre seulement</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a02-q06" data-answer-id="a02_q06" data-required="true" aria-labelledby="a02-q06-label"></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>10 ÷ 4 = 2,5, arrondis au-dessus.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q07">
-            
-            
-            <h3 id="a02-q07-label">Question 7 — Série : 2 ; 4 ; 4 ; 5 ; 7 ; 8 ; 9 ; 11. Valeur de Q3 ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a02-q07-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a02-q07-calcul" data-answer-id="a02_q07_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a02-q07">🎯 Résultat <span>un nombre seulement</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a02-q07" data-answer-id="a02_q07" data-required="true" aria-labelledby="a02-q07-label"></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>n = 8 ; rang 3 × 8 ÷ 4 = 6.</p></details>
-            
-            
-        </div>
         
         
         <nav class="course-mission-controls" aria-label="Continuer dans la séance">
@@ -840,11 +571,11 @@
     </article>
     
     <article class="cours-activite" id="a03" data-course-step>
-        <div class="course-mission-heading"><span class="course-mission-number">Mission 3</span><span class="course-step-counter" data-course-step-counter></span><span class="course-mission-status" data-course-mission-status data-state="todo" aria-live="polite">À commencer</span></div>
+        <div class="course-mission-heading"><span class="course-mission-number">Partie 3</span><span class="course-step-counter" data-course-step-counter></span></div>
         <h2>Partie 3 — Comparer la dispersion</h2>
         
-        <p class="course-transition"><strong>Pourquoi on change d’exercice ?</strong> Dernière notion : utiliser ces nombres pour comparer deux groupes.</p>
-        <div class="course-mission-goal"><strong>Ta mission</strong><p>Lis la notion et la méthode. On fait l’exemple ensemble au tableau. Ensuite, fais les exercices dans l’ordre : ils sont de plus en plus difficiles.</p></div>
+        
+        
         
         
 
@@ -858,7 +589,7 @@
 <p>L’écart interquartile dit si la moitié centrale des valeurs est serrée ou étalée.</p>
     
 
-<p>À retenir : La série la plus regroupée (la plus régulière) a le plus petit écart interquartile.</p>
+<aside class="cours-encadre cours-encadre-retenir"><h3>À retenir</h3><p>La série la plus regroupée (la plus régulière) a le plus petit écart interquartile.</p></aside>
     
 
 <h4>Comment ça fonctionne</h4>
@@ -882,164 +613,17 @@
 <ul><li>Une seule valeur bizarre change l’étendue.</li><li>Elle ne change presque pas Q1 et Q3 : la comparaison est plus juste.</li></ul>
     
 
-<h4>Exemple fait ensemble en classe</h4>
+<aside class="cours-encadre cours-encadre-exemple"><h3>Exemple corrigé</h3><p>Écurie P : Q1 = 20, Q3 = 31. Écurie R : Q1 = 22, Q3 = 28. Laquelle est la plus régulière ?</p><ul><li>P : 31 − 20 = 11.</li><li>R : 28 − 22 = 6.</li><li>6 &lt; 11 : les valeurs de R sont plus regroupées.</li></ul></aside>
     
 
-<p>Ton professeur fait l’exemple au tableau avec toi. Recopie-le dans ton cahier ou sur ta fiche papier.</p>
+<aside class="cours-encadre cours-encadre-astuce"><h3>Astuces</h3><ul><li>Petit écart = valeurs serrées = régulier.</li><li>Écris toujours la comparaison avec les nombres.</li></ul></aside>
     
 
-<h4>Exercices</h4>
-    
-
-<p>Temps de préparation : groupe A : Q1 = 10 min, Q3 = 14 min, étendue 12 min. Groupe B : Q1 = 9 min, Q3 = 17 min, étendue 10 min.</p>
+<aside class="cours-encadre cours-encadre-attention"><h3>L’erreur à éviter</h3><p>Croire que le plus grand écart est le meilleur : il montre des valeurs étalées.</p></aside>
     
 
 
         
-        
-        <div class="cours-question" data-question="q01">
-            <p class="course-learning-label">À toi d’essayer avec les questions</p>
-            
-            <h3 id="a03-q01-label">Question 1 — Série A — Écart interquartile du groupe B ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a03-q01-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a03-q01-calcul" data-answer-id="a03_q01_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a03-q01">🎯 Résultat <span>un nombre seulement, en min</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a03-q01" data-answer-id="a03_q01" data-required="true" aria-labelledby="a03-q01-label"><span class="cours-resultat-unite">min</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>Q3 − Q1.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q02">
-            
-            
-            <h3 id="a03-q02-label">Question 2 — Quel groupe a la moitié centrale la plus regroupée ?</h3>
-            
-
-            
-            
-                <select id="a03-q02" data-answer-id="a03_q02" data-required="true" aria-labelledby="a03-q02-label"><option value="">Choisis une réponse</option><option value="a">Le groupe A</option><option value="b">Le groupe B</option><option value="c">Pareil</option></select>
-
-                
-            <details><summary>Un coup de pouce</summary><p>Compare les écarts interquartiles (4 et 8).</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q03">
-            
-            
-            <h3 id="a03-q03-label">Question 3 — Quel groupe a la plus grande étendue ?</h3>
-            
-
-            
-            
-                <select id="a03-q03" data-answer-id="a03_q03" data-required="true" aria-labelledby="a03-q03-label"><option value="">Choisis une réponse</option><option value="a">Le groupe A</option><option value="b">Le groupe B</option></select>
-
-                
-            <details><summary>Un coup de pouce</summary><p>Compare 12 et 10.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q04">
-            
-            
-            <h3 id="a03-q04-label">Question 4 — Le groupe A a une grande étendue mais un petit écart interquartile. Que peut-on dire ?</h3>
-            
-
-            
-            
-                <select id="a03-q04" data-answer-id="a03_q04" data-required="true" aria-labelledby="a03-q04-label"><option value="">Choisis une réponse</option><option value="a">Toutes ses valeurs sont dispersées</option><option value="b">La plupart des valeurs sont proches, avec une ou deux valeurs extrêmes</option><option value="c">Ses valeurs sont toutes égales</option></select>
-
-                
-            <details><summary>Un coup de pouce</summary><p>L’étendue regarde les extrêmes, l’écart interquartile le milieu.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q05">
-            
-            
-            <h3 id="a03-q05-label">Question 5 — Série B — Lot C : Q1 = 48 kg, Q3 = 56 kg. Lot D : Q1 = 50 kg, Q3 = 54 kg. Écart interquartile du lot le plus régulier ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a03-q05-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a03-q05-calcul" data-answer-id="a03_q05_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a03-q05">🎯 Résultat <span>un nombre seulement, en kg</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a03-q05" data-answer-id="a03_q05" data-required="true" aria-labelledby="a03-q05-label"><span class="cours-resultat-unite">kg</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>Calcule les deux écarts, garde le plus petit.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q06">
-            
-            
-            <h3 id="a03-q06-label">Question 6 — Une série a Q1 = 120 et un écart interquartile de 15. Que vaut Q3 ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a03-q06-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a03-q06-calcul" data-answer-id="a03_q06_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a03-q06">🎯 Résultat <span>un nombre seulement</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a03-q06" data-answer-id="a03_q06" data-required="true" aria-labelledby="a03-q06-label"></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>Q3 = Q1 + écart.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q07">
-            
-            
-            <h3 id="a03-q07-label">Question 7 — Série : 5 ; 6 ; 6 ; 7 ; 8 ; 8 ; 9 ; 30. Étendue ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a03-q07-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a03-q07-calcul" data-answer-id="a03_q07_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a03-q07">🎯 Résultat <span>un nombre seulement</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a03-q07" data-answer-id="a03_q07" data-required="true" aria-labelledby="a03-q07-label"></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>Max − min.</p></details>
-            
-            
-        </div>
         
         
         <nav class="course-mission-controls" aria-label="Continuer dans la séance">
@@ -1049,140 +633,65 @@
     </article>
     
     <article class="cours-activite" id="a04" data-course-step>
-        <div class="course-mission-heading"><span class="course-mission-number">Défi</span><span class="course-step-counter" data-course-step-counter></span><span class="course-mission-status" data-course-mission-status data-state="todo" aria-live="polite">À commencer</span></div>
-        <h2>Encore des exercices (si tu as fini)</h2>
-        <p class="course-optional course-challenge">Petit défi pour les plus avancés — facultatif : fais-le seulement si tu as terminé le reste. <strong class="course-challenge-xp">Défi réussi = +5 XP</strong>, plus qu’une question normale : de quoi débloquer plus vite les thèmes du shop.</p>
+        <div class="course-mission-heading"><span class="course-mission-number">Partie 4</span><span class="course-step-counter" data-course-step-counter></span></div>
+        <h2>Partie 4 — Voir la série sur une droite graduée</h2>
+        
         
         
         
         
 
         
-<p>Tu as fini ? Entraîne-toi encore. Ces exercices ne comptent pas dans la note.</p>
+<h4>La notion</h4>
+    
+
+<p>On place chaque valeur sur une droite graduée : la dispersion se voit.</p>
+    
+
+<p>Deux valeurs égales se placent l’une au-dessus de l’autre.</p>
+    
+
+<aside class="cours-encadre cours-encadre-retenir"><h3>À retenir</h3><p>L’étendue est la longueur entre les deux points extrêmes ; Q1, la médiane et Q3 partagent les points en quatre groupes.</p></aside>
+    
+
+<h4>Comment ça fonctionne</h4>
+    
+
+<ol><li>Place un point pour chaque valeur.</li><li>Trace un trait pour Q1, un pour la médiane, un pour Q3.</li><li>Regarde où les points sont serrés et où ils sont éloignés.</li></ol>
+    
+
+<h4>Pourquoi ça marche</h4>
+    
+
+<p>1. Pourquoi c’est utile</p>
+    
+
+<ul><li>Un point tout seul, loin des autres, est une valeur extrême : on la voit tout de suite.</li></ul>
+    
+
+<p>2. Pourquoi Q1 et Q3</p>
+    
+
+<ul><li>Entre ces deux traits se trouve la moitié centrale de la série.</li></ul>
+    
+
+<h4>Observe</h4>
+    
+
+<figure class="cours-document"><img src="/tifsec-test-eleves/assets/images/graphiques/maths-2de-cours-droite-quartiles.svg" alt="Droite graduée avec les 8 points ; Q1 à 13, médiane à 15, Q3 à 17." loading="lazy" decoding="async"></figure>
+    
+
+<aside class="cours-encadre cours-encadre-exemple"><h3>Exemple corrigé</h3><p>Place la série 11 ; 13 ; 14 ; 14 ; 16 ; 17 ; 17 ; 23 sur une droite graduée.</p><ul><li>Q1 : rang 2, valeur 13. Q3 : rang 6, valeur 17.</li><li>Médiane : (14 + 16) ÷ 2 = 15.</li><li>Le point 23 est seul à droite : c’est une valeur extrême.</li></ul></aside>
+    
+
+<aside class="cours-encadre cours-encadre-astuce"><h3>Astuces</h3><ul><li>Compte tes points à la fin : il en faut autant que de valeurs.</li><li>Les traits des quartiles peuvent passer sur un point.</li></ul></aside>
+    
+
+<aside class="cours-encadre cours-encadre-attention"><h3>L’erreur à éviter</h3><p>Placer une seule fois une valeur qui apparaît deux fois.</p></aside>
     
 
 
         
-        
-        <div class="cours-question" data-question="q01">
-            <p class="course-learning-label">À toi d’essayer avec les questions</p>
-            
-            <h3 id="a04-q01-label">Question 1 — Étendue de 14 ; 22 ; 9 ; 17 ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a04-q01-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a04-q01-calcul" data-answer-id="a04_q01_calcul" data-answer-role="calcul" data-required="false" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a04-q01">🎯 Résultat <span>un nombre seulement</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a04-q01" data-answer-id="a04_q01" data-required="false" aria-labelledby="a04-q01-label"></span>
-                </div>
-
-                
-            
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q02">
-            
-            
-            <h3 id="a04-q02-label">Question 2 — Série de 20 valeurs : rang de Q3 ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a04-q02-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a04-q02-calcul" data-answer-id="a04_q02_calcul" data-answer-role="calcul" data-required="false" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a04-q02">🎯 Résultat <span>un nombre seulement</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a04-q02" data-answer-id="a04_q02" data-required="false" aria-labelledby="a04-q02-label"></span>
-                </div>
-
-                
-            
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q03">
-            
-            
-            <h3 id="a04-q03-label">Question 3 — Série 1 ; 3 ; 3 ; 4 ; 6 ; 7 ; 8 ; 9 ; 10 : Q1 ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a04-q03-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a04-q03-calcul" data-answer-id="a04_q03_calcul" data-answer-role="calcul" data-required="false" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a04-q03">🎯 Résultat <span>un nombre seulement</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a04-q03" data-answer-id="a04_q03" data-required="false" aria-labelledby="a04-q03-label"></span>
-                </div>
-
-                
-            
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q04">
-            
-            
-            <h3 id="a04-q04-label">Question 4 — Même série : Q3 ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a04-q04-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a04-q04-calcul" data-answer-id="a04_q04_calcul" data-answer-role="calcul" data-required="false" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a04-q04">🎯 Résultat <span>un nombre seulement</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a04-q04" data-answer-id="a04_q04" data-required="false" aria-labelledby="a04-q04-label"></span>
-                </div>
-
-                
-            
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q05">
-            
-            
-            <h3 id="a04-q05-label">Question 5 — Même série : écart interquartile ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a04-q05-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a04-q05-calcul" data-answer-id="a04_q05_calcul" data-answer-role="calcul" data-required="false" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a04-q05">🎯 Résultat <span>un nombre seulement</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a04-q05" data-answer-id="a04_q05" data-required="false" aria-labelledby="a04-q05-label"></span>
-                </div>
-
-                
-            
-            
-            
-        </div>
         
         
         <nav class="course-mission-controls" aria-label="Continuer dans la séance">
@@ -1193,13 +702,13 @@
     
 </section>
 
-    </fieldset>
+    </div>
     
     <section class="course-final-step" id="course-final" data-course-step aria-label="Fin de la séance">
     <div class="course-mission-heading course-final-heading"><span class="course-mission-number">Fin de la séance</span><span class="course-step-counter" data-course-step-counter></span></div>
     
 <section class="cours-synthese" id="course-summary" aria-labelledby="course-summary-title">
-    <h2 id="course-summary-title">À retenir</h2><ul><li>Étendue = max − min : l’écart entre les deux valeurs extrêmes.</li><li>Q1 : rang = n ÷ 4 arrondi à l’entier au-dessus ; Q3 : rang = 3n ÷ 4 arrondi au-dessus (série rangée).</li><li>Écart interquartile = Q3 − Q1 : la largeur de la moitié centrale des valeurs.</li><li>Plus l’étendue ou l’écart interquartile est petit, plus les valeurs sont regroupées.</li></ul>
+    <h2 id="course-summary-title">À retenir</h2><ul><li>Étendue = max − min : l’écart entre les deux valeurs extrêmes.</li><li>Q1 : rang = n ÷ 4 arrondi à l’entier au-dessus ; Q3 : rang = 3n ÷ 4 arrondi au-dessus (série rangée).</li><li>Écart interquartile = Q3 − Q1 : la largeur de la moitié centrale des valeurs.</li><li>Plus l’étendue ou l’écart interquartile est petit, plus les valeurs sont regroupées.</li><li>L’étendue est la longueur entre les deux points extrêmes ; Q1, la médiane et Q3 partagent les points en quatre groupes.</li></ul>
     
 </section>
 
@@ -1209,17 +718,13 @@
 
 </section>
 
-    <div class="course-submit-panel">
-        <button type="button" id="course-submit" data-enabled="true" hidden disabled>J’ai terminé — remettre ma copie</button>
-        <p id="course-submit-status" role="status" aria-live="polite"></p>
-        <p><a href="/tifsec-test-eleves/eleve/">Retour à mon espace et à la séance suivante</a></p>
-    </div>
+    <p class="course-lesson-only-end">Le cours est terminé. Fais maintenant les exercices de ta fiche papier, et reviens ici si tu bloques. <a href="/tifsec-test-eleves/eleve/">Retour à mon espace</a></p>
     
     <nav class="course-mission-controls course-final-controls" aria-label="Revenir dans la séance"><a class="course-mission-back" href="#a04">← Étape précédente</a></nav>
     </section>
 </div></div>
 </div>
-<noscript><p>Active JavaScript pour charger ta copie et enregistrer tes réponses.</p></noscript>
+
 
 <script id="classes-data" type="application/json">
 {"college":{"nom":"Collège","classes":[{"id":"5e","nom":"5e","matieres":["techno"]},{"id":"4e","nom":"4e","matieres":["techno"]},{"id":"3e","nom":"3e","matieres":["techno"]}]},"mfr":{"nom":"MFR","classes":[{"id":"4e","nom":"4e MFR","matieres":["tim"]},{"id":"3e","nom":"3e MFR","matieres":["tim"]},{"id":"cap1","nom":"CAPa 1","matieres":["tim"]},{"id":"cap2","nom":"CAPa 2","matieres":["tim"]},{"id":"2de","nom":"2de Pro","matieres":["tim","maths"]},{"id":"1re","nom":"Bac Pro 1","matieres":["tim","maths"]},{"id":"term","nom":"Bac Pro 2","matieres":["tim","maths"]},{"id":"bts1","nom":"BTSA ACS'AGRI 1","matieres":["tim"]},{"id":"bts2","nom":"BTSA ACS'AGRI 2","matieres":["tim"]}]}}
@@ -1227,11 +732,10 @@
 <script src="/tifsec-test-eleves/assets/vendor/supabase/supabase-2.118.0.js" integrity="sha384-UagCvVPT5XXA0Hx+nJYUAGBFseHT9zBgpJMSebsAxl9lciTwbT+39j5VfRjdP5Tp"></script>
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-shell.js"></script>
-<script type="module" src="/tifsec-test-eleves/assets/js/cours/nombre-seulement.js?v=20261125-calcul"></script>
-<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-work.js"></script>
+
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-steps.js?v=20261029-steps-1"></script>
-<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-progress.js"></script>
+
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-paper-version.js?v=20261022-paper-tab-1"></script>
 
 

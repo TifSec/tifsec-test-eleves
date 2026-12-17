@@ -97,13 +97,13 @@
 
 
 
-<div id="course-work" data-etablissement="mfr" data-matiere="maths" data-classe="2de" data-seance="S20" data-saving-enabled="true" data-acces-libre="true" data-collaboration-enabled="true">
+<div id="course-work" data-etablissement="mfr" data-matiere="maths" data-classe="2de" data-seance="S20" data-saving-enabled="false" data-acces-libre="true" data-collaboration-enabled="false">
     <div class="course-save-panel course-toolbar">
         <p id="course-identity" hidden></p>
-        <p id="course-save-status" role="status" aria-live="polite">Préparation de la séance…</p>
+        <p id="course-save-status" role="status" aria-live="polite">Le cours se lit ici. Les exercices sont sur ta fiche papier.</p>
         <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-paper-toggle">Version papier</button><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
     </div>
-    <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="true">
+    <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="false">
         <div class="course-group-heading"><h2 id="course-group-heading" tabindex="-1">Travailler ensemble</h2><button type="button" id="course-group-close">Revenir au cours</button></div>
         <p id="group-status" role="status">Les groupes sont propres à chaque séance. Connecte-toi avec ton compte élève pour choisir ta copie.</p>
         <div id="group-controls" hidden>
@@ -121,10 +121,8 @@
 
 <div class="course-columns">
     <aside class="course-navigation" aria-label="Étapes de la séance">
-        <h2>Ma progression</h2><p id="course-progress-label" role="status">Chargement de la copie…</p>
-        <progress id="course-progress" max="1" value="0" aria-labelledby="course-progress-label"></progress>
-        <p class="course-progress-help">Réponses remplies, pas forcément justes.</p>
-        <details class="course-step-list" id="course-step-list" open><summary>Étapes de la séance</summary><nav><ol><li><a href="#course-intro">Comprendre l’objectif</a></li><li><a href="#a01">Partie 1 — Lire une image</a></li><li><a href="#a02">Partie 2 — Lire des antécédents</a></li><li><a href="#a03">Partie 3 — Maximum et sens de variation</a></li><li><a href="#a04">Encore des exercices (si tu as fini) — facultatif</a></li><li><a href="#course-summary">À retenir</a></li></ol></nav></details>
+        <h2>Sommaire du cours</h2>
+        <details class="course-step-list" id="course-step-list" open><summary>Parties du cours</summary><nav><ol><li><a href="#course-intro">Comprendre l’objectif</a></li><li><a href="#a01">Partie 1 — Lire une image</a></li><li><a href="#a02">Partie 2 — Lire des antécédents</a></li><li><a href="#a03">Partie 3 — Maximum et sens de variation</a></li><li><a href="#a04">Partie 4 — Tracer une courbe et la lire</a></li><li><a href="#course-summary">À retenir</a></li></ol></nav></details>
     </aside>
 
 <div class="course-reading">
@@ -135,7 +133,7 @@
     
     
     
-    <div class="course-title-strip"><span class="course-title-kicker">Ta mission du jour</span><span class="course-title-context">Mathématiques · 2de Pro · S20</span></div>
+    <div class="course-title-strip"><span class="course-title-kicker">Le cours</span><span class="course-title-context">Mathématiques · 2de Pro · S20</span></div>
     <h1>Séance 20 : Image, antécédent et variations</h1>
     
 
@@ -149,7 +147,7 @@
 
     
     <section class="course-info-card cours-problematique">
-        <h2>Le problème à résoudre</h2>
+        <h2>La question du cours</h2>
         <p>Comment lire sur une courbe l’image d’un nombre, ses antécédents, le maximum et le sens de variation ?</p>
     </section>
     
@@ -191,7 +189,7 @@
     </section>
     
 
-    <section class="course-info-card course-info-why"><h2>Pourquoi cette séance ?</h2><div class="course-info-why-text"><p>Aujourd’hui, trois notions : lire une image, lire des antécédents, lire le maximum et les variations.</p><p>Pour chacune : la notion, la méthode, pourquoi ça marche, un exemple au tableau, puis beaucoup d’exercices.</p></div></section>
+    <section class="course-info-card course-info-why"><h2>Pourquoi cette séance ?</h2><div class="course-info-why-text"><p>Aujourd’hui, trois notions : lire une image, lire des antécédents, lire le maximum et les variations.</p><p>En plus : tracer une courbe et la lire.</p><p>Pour chaque partie : la notion, la règle, la méthode, un exemple corrigé, des astuces et l’erreur à éviter.</p><p>Les exercices sont sur ta fiche papier (bouton « Version papier » en haut de la page). Garde ce cours ouvert pour t’aider.</p></div></section>
     
     
     
@@ -201,7 +199,7 @@
     
     
     
-    <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">J’ai compris l’objectif : commencer la première mission <span aria-hidden="true">→</span></a></nav>
+    <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">Commencer le cours <span aria-hidden="true">→</span></a></nav>
 </header>
 
 <section id="course-paper-version" class="course-paper-version" hidden aria-labelledby="course-paper-title">
@@ -299,13 +297,13 @@
 <p>1. Pourquoi plusieurs antécédents</p>
     
 
-<ul><li>La température passe par 45 °C en montant (jour 2) et en redescendant (jour 8).</li><li>Les deux jours ont la même image : 45 a deux antécédents.</li></ul>
+<ul><li>La température du tas de fumier passe par 55 °C en montant (jour 3) et en redescendant (jour 7).</li><li>Les deux jours ont la même image : 55 a deux antécédents.</li></ul>
     
 
 <p>2. Pourquoi parfois aucun</p>
     
 
-<ul><li>La température ne dépasse jamais 65 °C.</li><li>La ligne horizontale de 70 °C ne croise pas la courbe : 70 n’a pas d’antécédent.</li></ul>
+<ul><li>Regarde le point le plus haut de la courbe : la température ne monte pas plus haut.</li><li>La ligne horizontale de 70 °C ne croise pas la courbe : 70 n’a pas d’antécédent.</li></ul>
     
 
 <h4>Exemple fait ensemble en classe</h4>
@@ -392,6 +390,58 @@
         </section>
         
         <section class="course-paper-section">
+            <h3>IV. Tracer une courbe et la lire</h3>
+            
+<h4>La notion</h4>
+    
+
+<p>Tu traces la courbe à partir du tableau, puis tu réponds avec ton graphique.</p>
+    
+
+<p>Tu utilises tout : image, antécédent, minimum, variations.</p>
+    
+
+<h4>À retenir</h4>
+    
+
+<p>Le minimum est la plus petite hauteur de la courbe ; le maximum est la plus grande.</p>
+    
+
+<h4>Comment ça fonctionne</h4>
+    
+
+<ol><li>Place les points du tableau et trace la courbe.</li><li>Trace en pointillés les traits de lecture.</li><li>Écris la réponse avec l’unité et le mot juste.</li></ol>
+    
+
+<h4>Pourquoi ça marche</h4>
+    
+
+<p>1. Pourquoi laisser les traits de lecture</p>
+    
+
+<ul><li>On voit comment tu as lu : même avec un petit écart, la méthode est juste.</li></ul>
+    
+
+<p>2. Pourquoi la lecture est approchée</p>
+    
+
+<ul><li>L’épaisseur du trait et la graduation limitent la précision.</li></ul>
+    
+
+<h4>Exemple fait ensemble en classe</h4>
+    
+
+<div class="cours-zone" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+    
+
+<h4>Exercices (calculatrice autorisée)</h4>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-trace"><span>Eau dans un abreuvoir (L) : 0 h → 80, 1 → 65, 2 → 45, 3 → 30, 4 → 20, 5 → 30, 6 → 50, 7 → 70, 8 → 80. Trace la courbe.</span><img class="course-paper-figure" src="/tifsec-test-eleves/assets/images/graphiques/maths-2de-s20-abreuvoir.svg" alt="Repère vierge : heures de 0 à 8, eau de 0 à 90 L."></li><li><span>Quel est le minimum ? (en L)</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Combien d’antécédents a 30 ?</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li><li><span>Entre 4 h et 8 h, la fonction est… Choix : croissante / décroissante.</span><span class="course-paper-answer-lines" aria-hidden="true"><span></span><span></span></span></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
             <h3>Encore des exercices (si tu as fini)</h3>
             
 
@@ -401,7 +451,7 @@
         <section class="course-paper-section">
             <h3>À retenir</h3>
             
-<ul><li>Image : on part de x (axe horizontal), on monte à la courbe, on lit f(x) à gauche.</li><li>Antécédent : on part de y (axe vertical), on va à la courbe, on descend lire x ; il peut y en avoir 0, 1 ou plusieurs.</li><li>Maximum : la plus grande valeur de f(x), au sommet de la courbe.</li><li>Croissante : la courbe monte ; décroissante : elle descend.</li></ul>
+<ul><li>Image : on part de x (axe horizontal), on monte à la courbe, on lit f(x) à gauche.</li><li>Antécédent : on part de y (axe vertical), on va à la courbe, on descend lire x ; il peut y en avoir 0, 1 ou plusieurs.</li><li>Maximum : la plus grande valeur de f(x), au sommet de la courbe.</li><li>Croissante : la courbe monte ; décroissante : elle descend.</li><li>Le minimum est la plus petite hauteur de la courbe ; le maximum est la plus grande.</li></ul>
     
 
 
@@ -411,18 +461,17 @@
     </article>
 </section>
 
-    <fieldset id="course-answers" class="course-answer-fields" disabled>
-        <legend>Réponses aux activités</legend>
+    <div id="course-answers" class="course-lesson-only">
         <!-- ========== ACTIVITÉS ET QUESTIONS ========== -->
 
 <section class="cours-activites">
     
     <article class="cours-activite" id="a01" data-course-step>
-        <div class="course-mission-heading"><span class="course-mission-number">Mission 1</span><span class="course-step-counter" data-course-step-counter></span><span class="course-mission-status" data-course-mission-status data-state="todo" aria-live="polite">À commencer</span></div>
+        <div class="course-mission-heading"><span class="course-mission-number">Partie 1</span><span class="course-step-counter" data-course-step-counter></span></div>
         <h2>Partie 1 — Lire une image</h2>
         
         
-        <div class="course-mission-goal"><strong>Ta mission</strong><p>Lis la notion et la méthode. On fait l’exemple ensemble au tableau. Ensuite, fais les exercices dans l’ordre : ils sont de plus en plus difficiles.</p></div>
+        
         
         
 
@@ -436,7 +485,7 @@
 <p>Sur la courbe, on part de x sur l’axe horizontal et on lit f(x) sur l’axe vertical.</p>
     
 
-<p>À retenir : Image de x : x en bas → monter à la courbe → lire à gauche.</p>
+<aside class="cours-encadre cours-encadre-retenir"><h3>À retenir</h3><p>Image de x : x en bas → monter à la courbe → lire à gauche.</p></aside>
     
 
 <h4>Comment ça fonctionne</h4>
@@ -460,194 +509,23 @@
 <ul><li>Chaque jour a une seule température : un x n’a qu’une image.</li><li>C’est la définition d’une fonction.</li></ul>
     
 
-<h4>Exemple fait ensemble en classe</h4>
+<h4>Observe</h4>
     
 
-<p>Ton professeur fait l’exemple au tableau avec toi. Recopie-le dans ton cahier ou sur ta fiche papier.</p>
+<figure class="cours-document"><img src="/tifsec-test-eleves/assets/images/graphiques/maths-2de-cours-temperature.svg" alt="Courbe de la température d’une jument pendant 6 heures : elle monte de 37,5 à 39,5 °C en 3 heures, puis redescend à 38 °C." loading="lazy" decoding="async"></figure>
     
 
-<h4>Exercices</h4>
+<aside class="cours-encadre cours-encadre-exemple"><h3>Exemple corrigé</h3><p>Sur cette courbe, quelle est l’image de 5 ?</p><ul><li>On part de 5 sur l’axe horizontal.</li><li>On monte jusqu’à la courbe, puis on va à gauche : 38,5.</li><li>L’image de 5 est 38,5 : à 5 heures, la température est de 38,5 °C.</li></ul></aside>
     
 
-<p>Température f(x) (°C) du tas de fumier au jour x :</p>
+<aside class="cours-encadre cours-encadre-astuce"><h3>Astuces</h3><ul><li>Image : on part d’en bas, on arrive à gauche.</li><li>Trace les traits au crayon avec une règle.</li></ul></aside>
     
 
-<figure class="cours-document"><img src="/tifsec-test-eleves/assets/images/graphiques/maths-2de-s20-classique-fumier.svg" alt="Courbe de la température du tas de fumier du jour 0 au jour 10 ; la ligne pointillée orange marque 50 °C." loading="lazy" decoding="async"><figcaption>Courbe de la température du tas de fumier du jour 0 au jour 10 ; la ligne pointillée orange marque 50 °C.</figcaption></figure>
-    
-
-<p>Comment le lire : le jour est en bas, la température à gauche ; chaque carreau vertical vaut 5 °C. La ligne pointillée marque 50 °C.</p>
+<aside class="cours-encadre cours-encadre-attention"><h3>L’erreur à éviter</h3><p>Partir de l’axe vertical : ce serait chercher un antécédent.</p></aside>
     
 
 
         
-        
-        <div class="cours-question" data-question="q01">
-            <p class="course-learning-label">À toi d’essayer avec les questions</p>
-            
-            <h3 id="a01-q01-label">Question 1 — Série A — Image de 0 ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a01-q01-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a01-q01-calcul" data-answer-id="a01_q01_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a01-q01">🎯 Résultat <span>un nombre seulement, en °C</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a01-q01" data-answer-id="a01_q01" data-required="true" aria-labelledby="a01-q01-label"><span class="cours-resultat-unite">°C</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>Jour 0, lis à gauche.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q02">
-            
-            
-            <h3 id="a01-q02-label">Question 2 — Image de 2 ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a01-q02-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a01-q02-calcul" data-answer-id="a01_q02_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a01-q02">🎯 Résultat <span>un nombre seulement, en °C</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a01-q02" data-answer-id="a01_q02" data-required="true" aria-labelledby="a01-q02-label"><span class="cours-resultat-unite">°C</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>Jour 2.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q03">
-            
-            
-            <h3 id="a01-q03-label">Question 3 — Image de 5 ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a01-q03-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a01-q03-calcul" data-answer-id="a01_q03_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a01-q03">🎯 Résultat <span>un nombre seulement, en °C</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a01-q03" data-answer-id="a01_q03" data-required="true" aria-labelledby="a01-q03-label"><span class="cours-resultat-unite">°C</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>Jour 5.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q04">
-            
-            
-            <h3 id="a01-q04-label">Question 4 — Image de 8 ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a01-q04-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a01-q04-calcul" data-answer-id="a01_q04_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a01-q04">🎯 Résultat <span>un nombre seulement, en °C</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a01-q04" data-answer-id="a01_q04" data-required="true" aria-labelledby="a01-q04-label"><span class="cours-resultat-unite">°C</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>Jour 8.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q05">
-            
-            
-            <h3 id="a01-q05-label">Question 5 — Image de 10 ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a01-q05-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a01-q05-calcul" data-answer-id="a01_q05_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a01-q05">🎯 Résultat <span>un nombre seulement, en °C</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a01-q05" data-answer-id="a01_q05" data-required="true" aria-labelledby="a01-q05-label"><span class="cours-resultat-unite">°C</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>Jour 10.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q06">
-            
-            
-            <h3 id="a01-q06-label">Question 6 — Série B — De combien la température monte-t-elle entre le jour 0 et le jour 4 ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a01-q06-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a01-q06-calcul" data-answer-id="a01_q06_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a01-q06">🎯 Résultat <span>un nombre seulement, en °C</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a01-q06" data-answer-id="a01_q06" data-required="true" aria-labelledby="a01-q06-label"><span class="cours-resultat-unite">°C</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>f(4) − f(0).</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q07">
-            
-            
-            <h3 id="a01-q07-label">Question 7 — De combien baisse-t-elle entre le jour 5 et le jour 10 ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a01-q07-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a01-q07-calcul" data-answer-id="a01_q07_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a01-q07">🎯 Résultat <span>un nombre seulement, en °C</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a01-q07" data-answer-id="a01_q07" data-required="true" aria-labelledby="a01-q07-label"><span class="cours-resultat-unite">°C</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>f(5) − f(10).</p></details>
-            
-            
-        </div>
         
         
         <nav class="course-mission-controls" aria-label="Continuer dans la séance">
@@ -657,11 +535,11 @@
     </article>
     
     <article class="cours-activite" id="a02" data-course-step>
-        <div class="course-mission-heading"><span class="course-mission-number">Mission 2</span><span class="course-step-counter" data-course-step-counter></span><span class="course-mission-status" data-course-mission-status data-state="todo" aria-live="polite">À commencer</span></div>
+        <div class="course-mission-heading"><span class="course-mission-number">Partie 2</span><span class="course-step-counter" data-course-step-counter></span></div>
         <h2>Partie 2 — Lire des antécédents</h2>
         
-        <p class="course-transition"><strong>Pourquoi on change d’exercice ?</strong> Tu sais lire une image. Deuxième notion : faire le chemin inverse.</p>
-        <div class="course-mission-goal"><strong>Ta mission</strong><p>Lis la notion et la méthode. On fait l’exemple ensemble au tableau. Ensuite, fais les exercices dans l’ordre : ils sont de plus en plus difficiles.</p></div>
+        
+        
         
         
 
@@ -675,7 +553,7 @@
 <p>Un nombre peut avoir 0, 1 ou plusieurs antécédents.</p>
     
 
-<p>À retenir : Antécédent de y : y à gauche → aller à la courbe (dans les deux sens) → descendre lire x.</p>
+<aside class="cours-encadre cours-encadre-retenir"><h3>À retenir</h3><p>Antécédent de y : y à gauche → aller à la courbe (dans les deux sens) → descendre lire x.</p></aside>
     
 
 <h4>Comment ça fonctionne</h4>
@@ -690,195 +568,32 @@
 <p>1. Pourquoi plusieurs antécédents</p>
     
 
-<ul><li>La température passe par 45 °C en montant (jour 2) et en redescendant (jour 8).</li><li>Les deux jours ont la même image : 45 a deux antécédents.</li></ul>
+<ul><li>La température du tas de fumier passe par 55 °C en montant (jour 3) et en redescendant (jour 7).</li><li>Les deux jours ont la même image : 55 a deux antécédents.</li></ul>
     
 
 <p>2. Pourquoi parfois aucun</p>
     
 
-<ul><li>La température ne dépasse jamais 65 °C.</li><li>La ligne horizontale de 70 °C ne croise pas la courbe : 70 n’a pas d’antécédent.</li></ul>
+<ul><li>Regarde le point le plus haut de la courbe : la température ne monte pas plus haut.</li><li>La ligne horizontale de 70 °C ne croise pas la courbe : 70 n’a pas d’antécédent.</li></ul>
     
 
-<h4>Exemple fait ensemble en classe</h4>
+<h4>Observe</h4>
     
 
-<p>Ton professeur fait l’exemple au tableau avec toi. Recopie-le dans ton cahier ou sur ta fiche papier.</p>
+<figure class="cours-document"><img src="/tifsec-test-eleves/assets/images/graphiques/maths-2de-cours-temperature-antecedents.svg" alt="Courbe de la température d’une jument pendant 6 heures : elle monte de 37,5 à 39,5 °C en 3 heures, puis redescend à 38 °C. La ligne de 39 °C croise la courbe en x = 2 et x = 4." loading="lazy" decoding="async"></figure>
     
 
-<h4>Exercices</h4>
+<aside class="cours-encadre cours-encadre-exemple"><h3>Exemple corrigé</h3><p>Sur la même courbe, quels sont les antécédents de 39 ?</p><ul><li>On part de 39 sur l’axe vertical et on trace une ligne horizontale.</li><li>Elle croise la courbe deux fois.</li><li>On descend : x = 2 et x = 4.</li><li>39 a deux antécédents : 2 et 4.</li></ul></aside>
     
 
-<p>Même courbe de température.</p>
+<aside class="cours-encadre cours-encadre-astuce"><h3>Astuces</h3><ul><li>Antécédent : on part de la gauche, on arrive en bas.</li><li>Va jusqu’au bout du graphique : il peut y avoir un autre croisement plus loin.</li></ul></aside>
     
 
-<figure class="cours-document"><img src="/tifsec-test-eleves/assets/images/graphiques/maths-2de-s20-classique-fumier.svg" alt="Courbe de la température du tas de fumier du jour 0 au jour 10 ; la ligne pointillée orange marque 50 °C." loading="lazy" decoding="async"><figcaption>Courbe de la température du tas de fumier du jour 0 au jour 10 ; la ligne pointillée orange marque 50 °C.</figcaption></figure>
-    
-
-<p>Comment le lire : le jour est en bas, la température à gauche ; chaque carreau vertical vaut 5 °C. La ligne pointillée marque 50 °C.</p>
+<aside class="cours-encadre cours-encadre-attention"><h3>L’erreur à éviter</h3><p>S’arrêter au premier croisement.</p></aside>
     
 
 
         
-        
-        <div class="cours-question" data-question="q01">
-            <p class="course-learning-label">À toi d’essayer avec les questions</p>
-            
-            <h3 id="a02-q01-label">Question 1 — Série A — Plus petit antécédent de 45 ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a02-q01-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a02-q01-calcul" data-answer-id="a02_q01_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a02-q01">🎯 Résultat <span>un nombre seulement, en jour</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a02-q01" data-answer-id="a02_q01" data-required="true" aria-labelledby="a02-q01-label"><span class="cours-resultat-unite">jour</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>Ligne de 45 °C : premier croisement.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q02">
-            
-            
-            <h3 id="a02-q02-label">Question 2 — Plus grand antécédent de 45 ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a02-q02-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a02-q02-calcul" data-answer-id="a02_q02_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a02-q02">🎯 Résultat <span>un nombre seulement, en jour</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a02-q02" data-answer-id="a02_q02" data-required="true" aria-labelledby="a02-q02-label"><span class="cours-resultat-unite">jour</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>Ligne de 45 °C : deuxième croisement.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q03">
-            
-            
-            <h3 id="a02-q03-label">Question 3 — Combien d’antécédents a 62 ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a02-q03-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a02-q03-calcul" data-answer-id="a02_q03_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a02-q03">🎯 Résultat <span>un nombre seulement</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a02-q03" data-answer-id="a02_q03" data-required="true" aria-labelledby="a02-q03-label"></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>Combien de croisements avec la ligne de 62 °C ?</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q04">
-            
-            
-            <h3 id="a02-q04-label">Question 4 — Combien d’antécédents a 65 ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a02-q04-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a02-q04-calcul" data-answer-id="a02_q04_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a02-q04">🎯 Résultat <span>un nombre seulement</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a02-q04" data-answer-id="a02_q04" data-required="true" aria-labelledby="a02-q04-label"></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>La ligne touche le sommet.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q05">
-            
-            
-            <h3 id="a02-q05-label">Question 5 — Combien d’antécédents a 80 ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a02-q05-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a02-q05-calcul" data-answer-id="a02_q05_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a02-q05">🎯 Résultat <span>un nombre seulement</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a02-q05" data-answer-id="a02_q05" data-required="true" aria-labelledby="a02-q05-label"></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>La courbe monte-t-elle jusqu’à 80 °C ?</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q06">
-            
-            
-            <h3 id="a02-q06-label">Question 6 — Série B — Antécédent de 15 ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a02-q06-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a02-q06-calcul" data-answer-id="a02_q06_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a02-q06">🎯 Résultat <span>un nombre seulement, en jour</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a02-q06" data-answer-id="a02_q06" data-required="true" aria-labelledby="a02-q06-label"><span class="cours-resultat-unite">jour</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>Ligne de 15 °C.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q07">
-            
-            
-            <h3 id="a02-q07-label">Question 7 — Quelle phrase est juste ?</h3>
-            
-
-            
-            
-                <select id="a02-q07" data-answer-id="a02_q07" data-required="true" aria-labelledby="a02-q07-label"><option value="">Choisis une réponse</option><option value="a">L’antécédent de 3 est 55.</option><option value="b">L’image de 3 est 55.</option><option value="c">3 est l’image de 55.</option></select>
-
-                
-            <details><summary>Un coup de pouce</summary><p>L’image se lit sur l’axe vertical.</p></details>
-            
-            
-        </div>
         
         
         <nav class="course-mission-controls" aria-label="Continuer dans la séance">
@@ -888,11 +603,11 @@
     </article>
     
     <article class="cours-activite" id="a03" data-course-step>
-        <div class="course-mission-heading"><span class="course-mission-number">Mission 3</span><span class="course-step-counter" data-course-step-counter></span><span class="course-mission-status" data-course-mission-status data-state="todo" aria-live="polite">À commencer</span></div>
+        <div class="course-mission-heading"><span class="course-mission-number">Partie 3</span><span class="course-step-counter" data-course-step-counter></span></div>
         <h2>Partie 3 — Maximum et sens de variation</h2>
         
-        <p class="course-transition"><strong>Pourquoi on change d’exercice ?</strong> Dernière notion : décrire l’allure générale de la courbe.</p>
-        <div class="course-mission-goal"><strong>Ta mission</strong><p>Lis la notion et la méthode. On fait l’exemple ensemble au tableau. Ensuite, fais les exercices dans l’ordre : ils sont de plus en plus difficiles.</p></div>
+        
+        
         
         
 
@@ -906,7 +621,7 @@
 <p>La fonction est croissante quand la courbe monte, décroissante quand elle descend.</p>
     
 
-<p>À retenir : Maximum : la plus haute ordonnée. Croissante : monte ; décroissante : descend (en lisant de gauche à droite).</p>
+<aside class="cours-encadre cours-encadre-retenir"><h3>À retenir</h3><p>Maximum : la plus haute ordonnée. Croissante : monte ; décroissante : descend (en lisant de gauche à droite).</p></aside>
     
 
 <h4>Comment ça fonctionne</h4>
@@ -927,149 +642,26 @@
 <p>2. Le sens concret</p>
     
 
-<ul><li>Le compost chauffe pendant la fermentation, atteint un maximum, puis refroidit.</li><li>Au-dessus de 50 °C (ligne pointillée), les graines de mauvaises herbes sont détruites.</li></ul>
+<ul><li>Le compost chauffe pendant la fermentation, atteint un maximum, puis refroidit.</li><li>Au-dessus de 50 °C, les graines de mauvaises herbes sont détruites.</li></ul>
     
 
-<h4>Exemple fait ensemble en classe</h4>
+<h4>Observe</h4>
     
 
-<p>Ton professeur fait l’exemple au tableau avec toi. Recopie-le dans ton cahier ou sur ta fiche papier.</p>
+<figure class="cours-document"><img src="/tifsec-test-eleves/assets/images/graphiques/maths-2de-cours-temperature.svg" alt="Courbe de la température d’une jument pendant 6 heures : elle monte de 37,5 à 39,5 °C en 3 heures, puis redescend à 38 °C." loading="lazy" decoding="async"></figure>
     
 
-<h4>Exercices</h4>
+<aside class="cours-encadre cours-encadre-exemple"><h3>Exemple corrigé</h3><p>Décris les variations de la température de la jument.</p><ul><li>De 0 à 3 heures, la courbe monte : la fonction est croissante.</li><li>De 3 à 6 heures, elle descend : la fonction est décroissante.</li><li>Le maximum est 39,5 °C, atteint à 3 heures.</li></ul></aside>
     
 
-<p>Même courbe de température.</p>
+<aside class="cours-encadre cours-encadre-astuce"><h3>Astuces</h3><ul><li>Lis la courbe de gauche à droite, comme une phrase.</li><li>Le maximum est une hauteur : on le lit sur l’axe vertical.</li></ul></aside>
     
 
-<figure class="cours-document"><img src="/tifsec-test-eleves/assets/images/graphiques/maths-2de-s20-classique-fumier.svg" alt="Courbe de la température du tas de fumier du jour 0 au jour 10 ; la ligne pointillée orange marque 50 °C." loading="lazy" decoding="async"><figcaption>Courbe de la température du tas de fumier du jour 0 au jour 10 ; la ligne pointillée orange marque 50 °C.</figcaption></figure>
-    
-
-<p>Comment le lire : le jour est en bas, la température à gauche ; chaque carreau vertical vaut 5 °C. La ligne pointillée marque 50 °C.</p>
+<aside class="cours-encadre cours-encadre-attention"><h3>L’erreur à éviter</h3><p>Répondre « le maximum est 3 » : 3 est l’heure où il est atteint.</p></aside>
     
 
 
         
-        
-        <div class="cours-question" data-question="q01">
-            <p class="course-learning-label">À toi d’essayer avec les questions</p>
-            
-            <h3 id="a03-q01-label">Question 1 — Série A — Quel est le maximum de la température ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a03-q01-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a03-q01-calcul" data-answer-id="a03_q01_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a03-q01">🎯 Résultat <span>un nombre seulement, en °C</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a03-q01" data-answer-id="a03_q01" data-required="true" aria-labelledby="a03-q01-label"><span class="cours-resultat-unite">°C</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>Point le plus haut.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q02">
-            
-            
-            <h3 id="a03-q02-label">Question 2 — Quel jour est-il atteint ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a03-q02-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a03-q02-calcul" data-answer-id="a03_q02_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a03-q02">🎯 Résultat <span>un nombre seulement, en jour</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a03-q02" data-answer-id="a03_q02" data-required="true" aria-labelledby="a03-q02-label"><span class="cours-resultat-unite">jour</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>Abscisse du sommet.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q03">
-            
-            
-            <h3 id="a03-q03-label">Question 3 — Entre le jour 0 et le jour 5, la fonction est…</h3>
-            
-
-            
-            
-                <select id="a03-q03" data-answer-id="a03_q03" data-required="true" aria-labelledby="a03-q03-label"><option value="">Choisis une réponse</option><option value="a">croissante</option><option value="b">décroissante</option></select>
-
-                
-            <details><summary>Un coup de pouce</summary><p>La courbe monte ou descend ?</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q04">
-            
-            
-            <h3 id="a03-q04-label">Question 4 — Entre le jour 5 et le jour 10, la fonction est…</h3>
-            
-
-            
-            
-                <select id="a03-q04" data-answer-id="a03_q04" data-required="true" aria-labelledby="a03-q04-label"><option value="">Choisis une réponse</option><option value="a">croissante</option><option value="b">décroissante</option></select>
-
-                
-            <details><summary>Un coup de pouce</summary><p>La courbe monte ou descend ?</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q05">
-            
-            
-            <h3 id="a03-q05-label">Question 5 — Série B — Parmi les jours 0 à 10, combien ont une température au-dessus de 50 °C (au-dessus de la ligne pointillée) ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a03-q05-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a03-q05-calcul" data-answer-id="a03_q05_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a03-q05">🎯 Résultat <span>un nombre seulement, en jours</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a03-q05" data-answer-id="a03_q05" data-required="true" aria-labelledby="a03-q05-label"><span class="cours-resultat-unite">jours</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>Lis l’image de chaque jour et compte celles qui dépassent 50.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q06">
-            
-            
-            <h3 id="a03-q06-label">Question 6 — Quel est le minimum sur le graphique ?</h3>
-            
-
-            
-            
-                <select id="a03-q06" data-answer-id="a03_q06" data-required="true" aria-labelledby="a03-q06-label"><option value="">Choisis une réponse</option><option value="a">15 °C au jour 0</option><option value="b">25 °C au jour 10</option><option value="c">0 °C</option></select>
-
-                
-            <details><summary>Un coup de pouce</summary><p>Le point le plus bas.</p></details>
-            
-            
-        </div>
         
         
         <nav class="course-mission-controls" aria-label="Continuer dans la séance">
@@ -1079,116 +671,65 @@
     </article>
     
     <article class="cours-activite" id="a04" data-course-step>
-        <div class="course-mission-heading"><span class="course-mission-number">Défi</span><span class="course-step-counter" data-course-step-counter></span><span class="course-mission-status" data-course-mission-status data-state="todo" aria-live="polite">À commencer</span></div>
-        <h2>Encore des exercices (si tu as fini)</h2>
-        <p class="course-optional course-challenge">Petit défi pour les plus avancés — facultatif : fais-le seulement si tu as terminé le reste. <strong class="course-challenge-xp">Défi réussi = +5 XP</strong>, plus qu’une question normale : de quoi débloquer plus vite les thèmes du shop.</p>
+        <div class="course-mission-heading"><span class="course-mission-number">Partie 4</span><span class="course-step-counter" data-course-step-counter></span></div>
+        <h2>Partie 4 — Tracer une courbe et la lire</h2>
+        
         
         
         
         
 
         
-<p>Tu as fini ? Entraîne-toi encore. Ces exercices ne comptent pas dans la note.</p>
+<h4>La notion</h4>
+    
+
+<p>Tu traces la courbe à partir du tableau, puis tu réponds avec ton graphique.</p>
+    
+
+<p>Tu utilises tout : image, antécédent, minimum, variations.</p>
+    
+
+<aside class="cours-encadre cours-encadre-retenir"><h3>À retenir</h3><p>Le minimum est la plus petite hauteur de la courbe ; le maximum est la plus grande.</p></aside>
+    
+
+<h4>Comment ça fonctionne</h4>
+    
+
+<ol><li>Place les points du tableau et trace la courbe.</li><li>Trace en pointillés les traits de lecture.</li><li>Écris la réponse avec l’unité et le mot juste.</li></ol>
+    
+
+<h4>Pourquoi ça marche</h4>
+    
+
+<p>1. Pourquoi laisser les traits de lecture</p>
+    
+
+<ul><li>On voit comment tu as lu : même avec un petit écart, la méthode est juste.</li></ul>
+    
+
+<p>2. Pourquoi la lecture est approchée</p>
+    
+
+<ul><li>L’épaisseur du trait et la graduation limitent la précision.</li></ul>
+    
+
+<h4>Observe</h4>
+    
+
+<figure class="cours-document"><img src="/tifsec-test-eleves/assets/images/graphiques/maths-2de-cours-matinee.svg" alt="Courbe de la température de 0 h à 12 h : elle descend jusqu’à 4 °C à 4 h, puis monte jusqu’à 17 °C à 12 h." loading="lazy" decoding="async"></figure>
+    
+
+<aside class="cours-encadre cours-encadre-exemple"><h3>Exemple corrigé</h3><p>Une courbe passe par (0 ; 8), (2 ; 5), (4 ; 4), (6 ; 6), (8 ; 11), (10 ; 15) et (12 ; 17). Décris-la.</p><ul><li>De 0 à 4, elle descend : la fonction est décroissante.</li><li>De 4 à 12, elle monte : la fonction est croissante.</li><li>Le minimum est 4, atteint pour x = 4.</li><li>L’image de 6 est 6 ; 11 a un seul antécédent, 8.</li></ul></aside>
+    
+
+<aside class="cours-encadre cours-encadre-astuce"><h3>Astuces</h3><ul><li>Entoure les endroits où la courbe change de sens.</li><li>Écris « de … à … » avec les nombres de l’axe horizontal.</li></ul></aside>
+    
+
+<aside class="cours-encadre cours-encadre-attention"><h3>L’erreur à éviter</h3><p>Décrire les variations avec les nombres de l’axe vertical.</p></aside>
     
 
 
         
-        
-        <div class="cours-question" data-question="q01">
-            <p class="course-learning-label">À toi d’essayer avec les questions</p>
-            
-            <h3 id="a04-q01-label">Question 1 — Image de 7 ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a04-q01-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a04-q01-calcul" data-answer-id="a04_q01_calcul" data-answer-role="calcul" data-required="false" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a04-q01">🎯 Résultat <span>un nombre seulement, en °C</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a04-q01" data-answer-id="a04_q01" data-required="false" aria-labelledby="a04-q01-label"><span class="cours-resultat-unite">°C</span></span>
-                </div>
-
-                
-            
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q02">
-            
-            
-            <h3 id="a04-q02-label">Question 2 — Image de 9 ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a04-q02-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a04-q02-calcul" data-answer-id="a04_q02_calcul" data-answer-role="calcul" data-required="false" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a04-q02">🎯 Résultat <span>un nombre seulement, en °C</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a04-q02" data-answer-id="a04_q02" data-required="false" aria-labelledby="a04-q02-label"><span class="cours-resultat-unite">°C</span></span>
-                </div>
-
-                
-            
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q03">
-            
-            
-            <h3 id="a04-q03-label">Question 3 — Plus grand antécédent de 30 ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a04-q03-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a04-q03-calcul" data-answer-id="a04_q03_calcul" data-answer-role="calcul" data-required="false" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a04-q03">🎯 Résultat <span>un nombre seulement, en jour</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a04-q03" data-answer-id="a04_q03" data-required="false" aria-labelledby="a04-q03-label"><span class="cours-resultat-unite">jour</span></span>
-                </div>
-
-                
-            
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q04">
-            
-            
-            <h3 id="a04-q04-label">Question 4 — Combien d’antécédents a 25 ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a04-q04-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a04-q04-calcul" data-answer-id="a04_q04_calcul" data-answer-role="calcul" data-required="false" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a04-q04">🎯 Résultat <span>un nombre seulement</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a04-q04" data-answer-id="a04_q04" data-required="false" aria-labelledby="a04-q04-label"></span>
-                </div>
-
-                
-            
-            
-            
-        </div>
         
         
         <nav class="course-mission-controls" aria-label="Continuer dans la séance">
@@ -1199,13 +740,13 @@
     
 </section>
 
-    </fieldset>
+    </div>
     
     <section class="course-final-step" id="course-final" data-course-step aria-label="Fin de la séance">
     <div class="course-mission-heading course-final-heading"><span class="course-mission-number">Fin de la séance</span><span class="course-step-counter" data-course-step-counter></span></div>
     
 <section class="cours-synthese" id="course-summary" aria-labelledby="course-summary-title">
-    <h2 id="course-summary-title">À retenir</h2><ul><li>Image : on part de x (axe horizontal), on monte à la courbe, on lit f(x) à gauche.</li><li>Antécédent : on part de y (axe vertical), on va à la courbe, on descend lire x ; il peut y en avoir 0, 1 ou plusieurs.</li><li>Maximum : la plus grande valeur de f(x), au sommet de la courbe.</li><li>Croissante : la courbe monte ; décroissante : elle descend.</li></ul>
+    <h2 id="course-summary-title">À retenir</h2><ul><li>Image : on part de x (axe horizontal), on monte à la courbe, on lit f(x) à gauche.</li><li>Antécédent : on part de y (axe vertical), on va à la courbe, on descend lire x ; il peut y en avoir 0, 1 ou plusieurs.</li><li>Maximum : la plus grande valeur de f(x), au sommet de la courbe.</li><li>Croissante : la courbe monte ; décroissante : elle descend.</li><li>Le minimum est la plus petite hauteur de la courbe ; le maximum est la plus grande.</li></ul>
     
 </section>
 
@@ -1215,17 +756,13 @@
 
 </section>
 
-    <div class="course-submit-panel">
-        <button type="button" id="course-submit" data-enabled="true" hidden disabled>J’ai terminé — remettre ma copie</button>
-        <p id="course-submit-status" role="status" aria-live="polite"></p>
-        <p><a href="/tifsec-test-eleves/eleve/">Retour à mon espace et à la séance suivante</a></p>
-    </div>
+    <p class="course-lesson-only-end">Le cours est terminé. Fais maintenant les exercices de ta fiche papier, et reviens ici si tu bloques. <a href="/tifsec-test-eleves/eleve/">Retour à mon espace</a></p>
     
     <nav class="course-mission-controls course-final-controls" aria-label="Revenir dans la séance"><a class="course-mission-back" href="#a04">← Étape précédente</a></nav>
     </section>
 </div></div>
 </div>
-<noscript><p>Active JavaScript pour charger ta copie et enregistrer tes réponses.</p></noscript>
+
 
 <script id="classes-data" type="application/json">
 {"college":{"nom":"Collège","classes":[{"id":"5e","nom":"5e","matieres":["techno"]},{"id":"4e","nom":"4e","matieres":["techno"]},{"id":"3e","nom":"3e","matieres":["techno"]}]},"mfr":{"nom":"MFR","classes":[{"id":"4e","nom":"4e MFR","matieres":["tim"]},{"id":"3e","nom":"3e MFR","matieres":["tim"]},{"id":"cap1","nom":"CAPa 1","matieres":["tim"]},{"id":"cap2","nom":"CAPa 2","matieres":["tim"]},{"id":"2de","nom":"2de Pro","matieres":["tim","maths"]},{"id":"1re","nom":"Bac Pro 1","matieres":["tim","maths"]},{"id":"term","nom":"Bac Pro 2","matieres":["tim","maths"]},{"id":"bts1","nom":"BTSA ACS'AGRI 1","matieres":["tim"]},{"id":"bts2","nom":"BTSA ACS'AGRI 2","matieres":["tim"]}]}}
@@ -1233,11 +770,10 @@
 <script src="/tifsec-test-eleves/assets/vendor/supabase/supabase-2.118.0.js" integrity="sha384-UagCvVPT5XXA0Hx+nJYUAGBFseHT9zBgpJMSebsAxl9lciTwbT+39j5VfRjdP5Tp"></script>
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-shell.js"></script>
-<script type="module" src="/tifsec-test-eleves/assets/js/cours/nombre-seulement.js?v=20261125-calcul"></script>
-<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-work.js"></script>
+
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-steps.js?v=20261029-steps-1"></script>
-<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-progress.js"></script>
+
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-paper-version.js?v=20261022-paper-tab-1"></script>
 
 

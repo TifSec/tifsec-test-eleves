@@ -97,13 +97,13 @@
 
 
 
-<div id="course-work" data-etablissement="mfr" data-matiere="maths" data-classe="2de" data-seance="S17" data-saving-enabled="true" data-acces-libre="true" data-collaboration-enabled="true">
+<div id="course-work" data-etablissement="mfr" data-matiere="maths" data-classe="2de" data-seance="S17" data-saving-enabled="false" data-acces-libre="true" data-collaboration-enabled="false">
     <div class="course-save-panel course-toolbar">
         <p id="course-identity" hidden></p>
-        <p id="course-save-status" role="status" aria-live="polite">Préparation de la séance…</p>
+        <p id="course-save-status" role="status" aria-live="polite">Le cours se lit ici. Les exercices sont sur ta fiche papier.</p>
         <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-paper-toggle">Version papier</button><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
     </div>
-    <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="true">
+    <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="false">
         <div class="course-group-heading"><h2 id="course-group-heading" tabindex="-1">Travailler ensemble</h2><button type="button" id="course-group-close">Revenir au cours</button></div>
         <p id="group-status" role="status">Les groupes sont propres à chaque séance. Connecte-toi avec ton compte élève pour choisir ta copie.</p>
         <div id="group-controls" hidden>
@@ -121,10 +121,8 @@
 
 <div class="course-columns">
     <aside class="course-navigation" aria-label="Étapes de la séance">
-        <h2>Ma progression</h2><p id="course-progress-label" role="status">Chargement de la copie…</p>
-        <progress id="course-progress" max="1" value="0" aria-labelledby="course-progress-label"></progress>
-        <p class="course-progress-help">Réponses remplies, pas forcément justes.</p>
-        <details class="course-step-list" id="course-step-list" open><summary>Étapes de la séance</summary><nav><ol><li><a href="#course-intro">Comprendre l’objectif</a></li><li><a href="#a01">Partie 1 — Lire un tableau de données</a></li><li><a href="#a02">Partie 2 — Calculer des parts</a></li><li><a href="#a03">Partie 3 — Calculer une évolution</a></li><li><a href="#a04">Encore des exercices (si tu as fini) — facultatif</a></li><li><a href="#course-summary">À retenir</a></li></ol></nav></details>
+        <h2>Sommaire du cours</h2>
+        <details class="course-step-list" id="course-step-list" open><summary>Parties du cours</summary><nav><ol><li><a href="#course-intro">Comprendre l’objectif</a></li><li><a href="#a01">Partie 1 — Lire un tableau de données</a></li><li><a href="#a02">Partie 2 — Calculer des parts</a></li><li><a href="#a03">Partie 3 — Calculer une évolution</a></li><li><a href="#a04">Partie 4 — Tracer un diagramme circulaire</a></li><li><a href="#course-summary">À retenir</a></li></ol></nav></details>
     </aside>
 
 <div class="course-reading">
@@ -135,7 +133,7 @@
     
     
     
-    <div class="course-title-strip"><span class="course-title-kicker">Ta mission du jour</span><span class="course-title-context">Mathématiques · 2de Pro · S17</span></div>
+    <div class="course-title-strip"><span class="course-title-kicker">Le cours</span><span class="course-title-context">Mathématiques · 2de Pro · S17</span></div>
     <h1>Séance 17 : Des données réelles de la filière cheval</h1>
     
 
@@ -149,7 +147,7 @@
 
     
     <section class="course-info-card cours-problematique">
-        <h2>Le problème à résoudre</h2>
+        <h2>La question du cours</h2>
         <p>Comment lire un tableau de données publiées, calculer des parts et des évolutions ?</p>
     </section>
     
@@ -189,7 +187,7 @@
     </section>
     
 
-    <section class="course-info-card course-info-why"><h2>Pourquoi cette séance ?</h2><div class="course-info-why-text"><p>Aujourd’hui, trois notions : lire un tableau de données, calculer des parts, calculer des évolutions.</p><p>Pour chacune : la notion, la méthode, pourquoi ça marche, un exemple au tableau, puis beaucoup d’exercices.</p></div></section>
+    <section class="course-info-card course-info-why"><h2>Pourquoi cette séance ?</h2><div class="course-info-why-text"><p>Aujourd’hui, trois notions : lire un tableau de données, calculer des parts, calculer des évolutions.</p><p>En plus : tracer un diagramme circulaire.</p><p>Pour chaque partie : la notion, la règle, la méthode, un exemple corrigé, des astuces et l’erreur à éviter.</p><p>Les exercices sont sur ta fiche papier (bouton « Version papier » en haut de la page). Garde ce cours ouvert pour t’aider.</p></div></section>
     
     
     
@@ -199,7 +197,7 @@
     
     
     
-    <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">J’ai compris l’objectif : commencer la première mission <span aria-hidden="true">→</span></a></nav>
+    <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">Commencer le cours <span aria-hidden="true">→</span></a></nav>
 </header>
 
 <section id="course-paper-version" class="course-paper-version" hidden aria-labelledby="course-paper-title">
@@ -303,7 +301,7 @@
 <p>2. Pourquoi c’est utile</p>
     
 
-<ul><li>16 577 ne dit pas si c’est beaucoup.</li><li>Dire « environ une naissance sur deux » (51 %) parle tout de suite.</li></ul>
+<ul><li>6 476 ne dit pas si c’est beaucoup.</li><li>Dire « environ une naissance sur cinq » (20 %) parle tout de suite.</li></ul>
     
 
 <h4>Exemple fait ensemble en classe</h4>
@@ -358,13 +356,13 @@
 <p>1. Pourquoi diviser par l’ancienne valeur</p>
     
 
-<ul><li>On compare au point de départ : 2018 représente 100 %.</li><li>Si 2023 vaut 126 % de 2018, il y a eu 26 % de plus.</li></ul>
+<ul><li>On compare au point de départ : 2018 représente 100 %.</li><li>Si 2023 vaut 112 % de 2018, il y a eu 12 % de plus.</li></ul>
     
 
 <p>2. Évolution en nombre ou en %</p>
     
 
-<ul><li>Les ânes gagnent 65 naissances, le sport-loisir 3 418.</li><li>Mais pour les ânes, 65 sur 352 c’est une hausse de 18 % : le % permet de comparer.</li></ul>
+<ul><li>Une catégorie rare gagne 40 naissances ; une catégorie courante en gagne 400.</li><li>Si la première partait de 200 et la deuxième de 10 000, les hausses sont de 20 % et de 4 % : le pourcentage permet de comparer.</li></ul>
     
 
 <h4>Exemple fait ensemble en classe</h4>
@@ -390,6 +388,58 @@
         </section>
         
         <section class="course-paper-section">
+            <h3>IV. Tracer un diagramme circulaire</h3>
+            
+<h4>La notion</h4>
+    
+
+<p>Le diagramme circulaire (« camembert ») montre le partage d’un total.</p>
+    
+
+<p>Le disque entier représente 100 %, c’est-à-dire 360°.</p>
+    
+
+<h4>À retenir</h4>
+    
+
+<p>Angle d’un secteur = pourcentage × 3,6 (en degrés).</p>
+    
+
+<h4>Comment ça fonctionne</h4>
+    
+
+<ol><li>Calcule l’angle de chaque part.</li><li>Vérifie que la somme des angles fait 360°.</li><li>Pars du trait du haut et tourne dans le sens des aiguilles d’une montre.</li><li>Écris le nom et le pourcentage dans chaque secteur.</li></ol>
+    
+
+<h4>Pourquoi ça marche</h4>
+    
+
+<p>1. D’où vient 3,6</p>
+    
+
+<ul><li>100 % correspondent à 360°, donc 1 % correspond à 360 ÷ 100 = 3,6°.</li><li>C’est de la proportionnalité.</li></ul>
+    
+
+<p>2. Quand l’utiliser</p>
+    
+
+<ul><li>Pour des parts d’un même total. Pour comparer deux années, des barres sont plus lisibles.</li></ul>
+    
+
+<h4>Exemple fait ensemble en classe</h4>
+    
+
+<div class="cours-zone" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+    
+
+<h4>Exercices (calculatrice autorisée)</h4>
+    
+
+
+            <ol class="course-paper-questions"><li class="course-paper-tableau"><span>Dépenses d’une écurie : foin 50 %, granulés 25 %, soins 15 %, litière 10 %. Calcule les angles.</span><div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Dépense</th><th scope="col">foin</th><th scope="col">granulés</th><th scope="col">soins</th><th scope="col">litière</th><th scope="col">Total</th></tr></thead><tbody><tr><td>Part</td><td>50 %</td><td>25 %</td><td>15 %</td><td>10 %</td><td>100 %</td></tr><tr><td>Angle (°)</td><td></td><td></td><td></td><td></td><td></td></tr></tbody></table></div></li><li class="course-paper-trace"><span>Trace le diagramme circulaire. La couronne est graduée tous les 10° : commence au trait du haut.</span><img class="course-paper-figure" src="/tifsec-test-eleves/assets/images/graphiques/maths-2de-s17-camembert.svg" alt="Disque vierge avec une graduation tous les 10 degrés."></li></ol>
+        </section>
+        
+        <section class="course-paper-section">
             <h3>Encore des exercices (si tu as fini)</h3>
             
 
@@ -399,7 +449,7 @@
         <section class="course-paper-section">
             <h3>À retenir</h3>
             
-<ul><li>Un chiffre sans source ni année n’est pas fiable : on les cite toujours.</li><li>Part d’une catégorie = effectif de la catégorie ÷ total × 100.</li><li>Taux d’évolution = (nouvelle valeur ÷ ancienne valeur − 1) × 100.</li><li>Taux positif : hausse ; taux négatif : baisse.</li></ul>
+<ul><li>Un chiffre sans source ni année n’est pas fiable : on les cite toujours.</li><li>Part d’une catégorie = effectif de la catégorie ÷ total × 100.</li><li>Taux d’évolution = (nouvelle valeur ÷ ancienne valeur − 1) × 100.</li><li>Taux positif : hausse ; taux négatif : baisse.</li><li>Angle d’un secteur = pourcentage × 3,6 (en degrés).</li></ul>
     
 
 
@@ -409,18 +459,17 @@
     </article>
 </section>
 
-    <fieldset id="course-answers" class="course-answer-fields" disabled>
-        <legend>Réponses aux activités</legend>
+    <div id="course-answers" class="course-lesson-only">
         <!-- ========== ACTIVITÉS ET QUESTIONS ========== -->
 
 <section class="cours-activites">
     
     <article class="cours-activite" id="a01" data-course-step>
-        <div class="course-mission-heading"><span class="course-mission-number">Mission 1</span><span class="course-step-counter" data-course-step-counter></span><span class="course-mission-status" data-course-mission-status data-state="todo" aria-live="polite">À commencer</span></div>
+        <div class="course-mission-heading"><span class="course-mission-number">Partie 1</span><span class="course-step-counter" data-course-step-counter></span></div>
         <h2>Partie 1 — Lire un tableau de données</h2>
         
         
-        <div class="course-mission-goal"><strong>Ta mission</strong><p>Lis la notion et la méthode. On fait l’exemple ensemble au tableau. Ensuite, fais les exercices dans l’ordre : ils sont de plus en plus difficiles.</p></div>
+        
         
         
 
@@ -434,7 +483,7 @@
 <p>Un tableau de données a des lignes (les catégories), des colonnes (les années) et une source.</p>
     
 
-<p>À retenir : Lire une donnée = croiser une ligne et une colonne. Toujours noter la source et l’année.</p>
+<aside class="cours-encadre cours-encadre-retenir"><h3>À retenir</h3><p>Lire une donnée = croiser une ligne et une colonne. Toujours noter la source et l’année.</p></aside>
     
 
 <h4>Comment ça fonctionne</h4>
@@ -458,154 +507,23 @@
 <ul><li>Les chiffres de 2023 marqués (p) peuvent encore un peu changer.</li><li>Ils sont publiés tôt pour être utiles, puis corrigés.</li></ul>
     
 
-<h4>Exemple fait ensemble en classe</h4>
+<h4>Observe</h4>
     
 
-<p>Ton professeur fait l’exemple au tableau avec toi. Recopie-le dans ton cahier ou sur ta fiche papier.</p>
+<div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Naissances (données inventées)</th><th scope="col">2019</th><th scope="col">2024</th></tr></thead><tbody><tr><td>Poneys</td><td>40</td><td>46</td></tr><tr><td>Chevaux de selle</td><td>150</td><td>141</td></tr><tr><td>Chevaux de trait</td><td>60</td><td>66</td></tr><tr><td>Total</td><td>250</td><td>253</td></tr></tbody></table></div>
     
 
-<h4>Exercices</h4>
+<aside class="cours-encadre cours-encadre-exemple"><h3>Exemple corrigé</h3><p>Lis le nombre de naissances de poneys en 2024 dans ce tableau.</p><ul><li>On cherche la ligne « Poneys » et la colonne « 2024 ».</li><li>À leur croisement, on lit 46.</li><li>Avant d’utiliser un chiffre, on note la source et l’année.</li></ul></aside>
     
 
-<p>Naissances de poulains en France :</p>
+<aside class="cours-encadre cours-encadre-astuce"><h3>Astuces</h3><ul><li>Suis la ligne avec une règle pour ne pas glisser d’une case.</li><li>Lis le titre du tableau et les unités avant les nombres.</li></ul></aside>
     
 
-<div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Type d’équidé</th><th scope="col">2018</th><th scope="col">2023</th></tr></thead><tbody><tr><td>Galop (courses)</td><td>6 769</td><td>6 476</td></tr><tr><td>Trot (courses)</td><td>10 141</td><td>8 960</td></tr><tr><td>Sport-loisir</td><td>13 159</td><td>16 577</td></tr><tr><td>Ânes</td><td>352</td><td>417</td></tr></tbody></table></div>
-    
-
-<p>Source : IFCE-SIRE, dépliant « Chiffres clés 2024 » (naissances de poulains immatriculés ; 2023 : chiffres provisoires). Extrait : les chevaux de trait ne figurent pas dans ce tableau.</p>
+<aside class="cours-encadre cours-encadre-attention"><h3>L’erreur à éviter</h3><p>Lire la bonne ligne mais la mauvaise année.</p></aside>
     
 
 
         
-        
-        <div class="cours-question" data-question="q01">
-            <p class="course-learning-label">À toi d’essayer avec les questions</p>
-            
-            <h3 id="a01-q01-label">Question 1 — Série A — Combien de naissances de trotteurs en 2023 ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a01-q01-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a01-q01-calcul" data-answer-id="a01_q01_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a01-q01">🎯 Résultat <span>un nombre seulement</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a01-q01" data-answer-id="a01_q01" data-required="true" aria-labelledby="a01-q01-label"></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>Ligne Trot, colonne 2023.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q02">
-            
-            
-            <h3 id="a01-q02-label">Question 2 — Combien de naissances en sport-loisir en 2018 ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a01-q02-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a01-q02-calcul" data-answer-id="a01_q02_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a01-q02">🎯 Résultat <span>un nombre seulement</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a01-q02" data-answer-id="a01_q02" data-required="true" aria-labelledby="a01-q02-label"></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>Ligne Sport-loisir, colonne 2018.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q03">
-            
-            
-            <h3 id="a01-q03-label">Question 3 — Combien de naissances d’ânes en 2023 ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a01-q03-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a01-q03-calcul" data-answer-id="a01_q03_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a01-q03">🎯 Résultat <span>un nombre seulement</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a01-q03" data-answer-id="a01_q03" data-required="true" aria-labelledby="a01-q03-label"></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>Ligne Ânes, colonne 2023.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q04">
-            
-            
-            <h3 id="a01-q04-label">Question 4 — Quelle est la source de ces données ?</h3>
-            
-
-            
-            
-                <select id="a01-q04" data-answer-id="a01_q04" data-required="true" aria-labelledby="a01-q04-label"><option value="">Choisis une réponse</option><option value="a">Un site de petites annonces</option><option value="b">L’IFCE (fichier SIRE)</option><option value="c">Aucune</option></select>
-
-                
-            <details><summary>Un coup de pouce</summary><p>Lis sous le tableau.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q05">
-            
-            
-            <h3 id="a01-q05-label">Question 5 — Série B — En 2023, quel type a le plus de naissances ?</h3>
-            
-
-            
-            
-                <select id="a01-q05" data-answer-id="a01_q05" data-required="true" aria-labelledby="a01-q05-label"><option value="">Choisis une réponse</option><option value="a">Galop</option><option value="b">Trot</option><option value="c">Sport-loisir</option></select>
-
-                
-            <details><summary>Un coup de pouce</summary><p>Compare la colonne 2023.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q06">
-            
-            
-            <h3 id="a01-q06-label">Question 6 — Combien de naissances en tout en 2023, pour ces 4 types ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a01-q06-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a01-q06-calcul" data-answer-id="a01_q06_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a01-q06">🎯 Résultat <span>un nombre seulement</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a01-q06" data-answer-id="a01_q06" data-required="true" aria-labelledby="a01-q06-label"></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>Additionne la colonne 2023.</p></details>
-            
-            
-        </div>
         
         
         <nav class="course-mission-controls" aria-label="Continuer dans la séance">
@@ -615,11 +533,11 @@
     </article>
     
     <article class="cours-activite" id="a02" data-course-step>
-        <div class="course-mission-heading"><span class="course-mission-number">Mission 2</span><span class="course-step-counter" data-course-step-counter></span><span class="course-mission-status" data-course-mission-status data-state="todo" aria-live="polite">À commencer</span></div>
+        <div class="course-mission-heading"><span class="course-mission-number">Partie 2</span><span class="course-step-counter" data-course-step-counter></span></div>
         <h2>Partie 2 — Calculer des parts</h2>
         
-        <p class="course-transition"><strong>Pourquoi on change d’exercice ?</strong> Tu sais lire le tableau. Deuxième notion : calculer la part de chaque type.</p>
-        <div class="course-mission-goal"><strong>Ta mission</strong><p>Lis la notion et la méthode. On fait l’exemple ensemble au tableau. Ensuite, fais les exercices dans l’ordre : ils sont de plus en plus difficiles.</p></div>
+        
+        
         
         
 
@@ -633,7 +551,7 @@
 <p>C’est une fréquence, qu’on écrit en pourcentage.</p>
     
 
-<p>À retenir : Part = effectif de la catégorie ÷ total × 100.</p>
+<aside class="cours-encadre cours-encadre-retenir"><h3>À retenir</h3><p>Part = effectif de la catégorie ÷ total × 100.</p></aside>
     
 
 <h4>Comment ça fonctionne</h4>
@@ -654,197 +572,20 @@
 <p>2. Pourquoi c’est utile</p>
     
 
-<ul><li>16 577 ne dit pas si c’est beaucoup.</li><li>Dire « environ une naissance sur deux » (51 %) parle tout de suite.</li></ul>
+<ul><li>6 476 ne dit pas si c’est beaucoup.</li><li>Dire « environ une naissance sur cinq » (20 %) parle tout de suite.</li></ul>
     
 
-<h4>Exemple fait ensemble en classe</h4>
+<aside class="cours-encadre cours-encadre-exemple"><h3>Exemple corrigé</h3><p>Avec ce tableau, quelle est la part des chevaux de trait en 2019 ?</p><ul><li>Total 2019 : 40 + 150 + 60 = 250.</li><li>Part : 60 ÷ 250 = 0,24.</li><li>0,24 × 100 = 24 %.</li></ul></aside>
     
 
-<p>Ton professeur fait l’exemple au tableau avec toi. Recopie-le dans ton cahier ou sur ta fiche papier.</p>
+<aside class="cours-encadre cours-encadre-astuce"><h3>Astuces</h3><ul><li>Prends le total de la même année que la valeur.</li><li>Contrôle : les parts d’une même année font 100 % en tout.</li></ul></aside>
     
 
-<h4>Exercices</h4>
-    
-
-<p>Total des naissances 2023 (4 types) : 32 430. Arrondis les parts à l’unité.</p>
-    
-
-<div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Type d’équidé</th><th scope="col">2018</th><th scope="col">2023</th></tr></thead><tbody><tr><td>Galop (courses)</td><td>6 769</td><td>6 476</td></tr><tr><td>Trot (courses)</td><td>10 141</td><td>8 960</td></tr><tr><td>Sport-loisir</td><td>13 159</td><td>16 577</td></tr><tr><td>Ânes</td><td>352</td><td>417</td></tr></tbody></table></div>
-    
-
-<p>Source : IFCE-SIRE, dépliant « Chiffres clés 2024 » (naissances de poulains immatriculés ; 2023 : chiffres provisoires). Extrait : les chevaux de trait ne figurent pas dans ce tableau.</p>
+<aside class="cours-encadre cours-encadre-attention"><h3>L’erreur à éviter</h3><p>Diviser par le total de l’autre année.</p></aside>
     
 
 
         
-        
-        <div class="cours-question" data-question="q01">
-            <p class="course-learning-label">À toi d’essayer avec les questions</p>
-            
-            <h3 id="a02-q01-label">Question 1 — Série A — Part du sport-loisir en 2023, en % ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a02-q01-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a02-q01-calcul" data-answer-id="a02_q01_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a02-q01">🎯 Résultat <span>un nombre seulement, en %</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a02-q01" data-answer-id="a02_q01" data-required="true" aria-labelledby="a02-q01-label"><span class="cours-resultat-unite">%</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>16 577 ÷ 32 430 × 100.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q02">
-            
-            
-            <h3 id="a02-q02-label">Question 2 — Part du trot en 2023, en % ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a02-q02-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a02-q02-calcul" data-answer-id="a02_q02_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a02-q02">🎯 Résultat <span>un nombre seulement, en %</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a02-q02" data-answer-id="a02_q02" data-required="true" aria-labelledby="a02-q02-label"><span class="cours-resultat-unite">%</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>8 960 ÷ 32 430 × 100.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q03">
-            
-            
-            <h3 id="a02-q03-label">Question 3 — Part du galop en 2023, en % ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a02-q03-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a02-q03-calcul" data-answer-id="a02_q03_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a02-q03">🎯 Résultat <span>un nombre seulement, en %</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a02-q03" data-answer-id="a02_q03" data-required="true" aria-labelledby="a02-q03-label"><span class="cours-resultat-unite">%</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>6 476 ÷ 32 430 × 100.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q04">
-            
-            
-            <h3 id="a02-q04-label">Question 4 — Part des ânes en 2023, en % ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a02-q04-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a02-q04-calcul" data-answer-id="a02_q04_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a02-q04">🎯 Résultat <span>un nombre seulement, en %</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a02-q04" data-answer-id="a02_q04" data-required="true" aria-labelledby="a02-q04-label"><span class="cours-resultat-unite">%</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>417 ÷ 32 430 × 100.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q05">
-            
-            
-            <h3 id="a02-q05-label">Question 5 — Série B — Part des courses (galop + trot) en 2023, en % ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a02-q05-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a02-q05-calcul" data-answer-id="a02_q05_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a02-q05">🎯 Résultat <span>un nombre seulement, en %</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a02-q05" data-answer-id="a02_q05" data-required="true" aria-labelledby="a02-q05-label"><span class="cours-resultat-unite">%</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>(6 476 + 8 960) ÷ 32 430 × 100.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q06">
-            
-            
-            <h3 id="a02-q06-label">Question 6 — Total des naissances en 2018 (4 types) ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a02-q06-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a02-q06-calcul" data-answer-id="a02_q06_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a02-q06">🎯 Résultat <span>un nombre seulement</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a02-q06" data-answer-id="a02_q06" data-required="true" aria-labelledby="a02-q06-label"></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>Additionne la colonne 2018.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q07">
-            
-            
-            <h3 id="a02-q07-label">Question 7 — Part du sport-loisir en 2018, en % ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a02-q07-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a02-q07-calcul" data-answer-id="a02_q07_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a02-q07">🎯 Résultat <span>un nombre seulement, en %</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a02-q07" data-answer-id="a02_q07" data-required="true" aria-labelledby="a02-q07-label"><span class="cours-resultat-unite">%</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>13 159 ÷ 30 421 × 100.</p></details>
-            
-            
-        </div>
         
         
         <nav class="course-mission-controls" aria-label="Continuer dans la séance">
@@ -854,11 +595,11 @@
     </article>
     
     <article class="cours-activite" id="a03" data-course-step>
-        <div class="course-mission-heading"><span class="course-mission-number">Mission 3</span><span class="course-step-counter" data-course-step-counter></span><span class="course-mission-status" data-course-mission-status data-state="todo" aria-live="polite">À commencer</span></div>
+        <div class="course-mission-heading"><span class="course-mission-number">Partie 3</span><span class="course-step-counter" data-course-step-counter></span></div>
         <h2>Partie 3 — Calculer une évolution</h2>
         
-        <p class="course-transition"><strong>Pourquoi on change d’exercice ?</strong> Dernière notion : comment chaque type a évolué entre 2018 et 2023.</p>
-        <div class="course-mission-goal"><strong>Ta mission</strong><p>Lis la notion et la méthode. On fait l’exemple ensemble au tableau. Ensuite, fais les exercices dans l’ordre : ils sont de plus en plus difficiles.</p></div>
+        
+        
         
         
 
@@ -872,7 +613,7 @@
 <p>On l’exprime en pourcentage avec le taux d’évolution (vu en séance 5).</p>
     
 
-<p>À retenir : Taux d’évolution = (valeur 2023 ÷ valeur 2018 − 1) × 100.</p>
+<aside class="cours-encadre cours-encadre-retenir"><h3>À retenir</h3><p>Taux d’évolution = (valeur 2023 ÷ valeur 2018 − 1) × 100.</p></aside>
     
 
 <h4>Comment ça fonctionne</h4>
@@ -887,187 +628,26 @@
 <p>1. Pourquoi diviser par l’ancienne valeur</p>
     
 
-<ul><li>On compare au point de départ : 2018 représente 100 %.</li><li>Si 2023 vaut 126 % de 2018, il y a eu 26 % de plus.</li></ul>
+<ul><li>On compare au point de départ : 2018 représente 100 %.</li><li>Si 2023 vaut 112 % de 2018, il y a eu 12 % de plus.</li></ul>
     
 
 <p>2. Évolution en nombre ou en %</p>
     
 
-<ul><li>Les ânes gagnent 65 naissances, le sport-loisir 3 418.</li><li>Mais pour les ânes, 65 sur 352 c’est une hausse de 18 % : le % permet de comparer.</li></ul>
+<ul><li>Une catégorie rare gagne 40 naissances ; une catégorie courante en gagne 400.</li><li>Si la première partait de 200 et la deuxième de 10 000, les hausses sont de 20 % et de 4 % : le pourcentage permet de comparer.</li></ul>
     
 
-<h4>Exemple fait ensemble en classe</h4>
+<aside class="cours-encadre cours-encadre-exemple"><h3>Exemple corrigé</h3><p>Avec ce tableau, quelle est l’évolution des chevaux de selle entre 2019 et 2024 ?</p><ul><li>141 ÷ 150 = 0,94.</li><li>0,94 − 1 = −0,06.</li><li>C’est une baisse de 6 %.</li></ul></aside>
     
 
-<p>Ton professeur fait l’exemple au tableau avec toi. Recopie-le dans ton cahier ou sur ta fiche papier.</p>
+<aside class="cours-encadre cours-encadre-astuce"><h3>Astuces</h3><ul><li>Nouvelle valeur ÷ ancienne valeur : l’année la plus récente en haut.</li><li>Résultat plus petit que 1 : c’est une baisse.</li></ul></aside>
     
 
-<h4>Exercices</h4>
-    
-
-<p>Arrondis les taux à l’unité. Pour une baisse, écris le signe moins.</p>
-    
-
-<div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Type d’équidé</th><th scope="col">2018</th><th scope="col">2023</th></tr></thead><tbody><tr><td>Galop (courses)</td><td>6 769</td><td>6 476</td></tr><tr><td>Trot (courses)</td><td>10 141</td><td>8 960</td></tr><tr><td>Sport-loisir</td><td>13 159</td><td>16 577</td></tr><tr><td>Ânes</td><td>352</td><td>417</td></tr></tbody></table></div>
-    
-
-<p>Source : IFCE-SIRE, dépliant « Chiffres clés 2024 » (naissances de poulains immatriculés ; 2023 : chiffres provisoires). Extrait : les chevaux de trait ne figurent pas dans ce tableau.</p>
+<aside class="cours-encadre cours-encadre-attention"><h3>L’erreur à éviter</h3><p>Comparer des nombres de naissances en plus sans regarder le point de départ.</p></aside>
     
 
 
         
-        
-        <div class="cours-question" data-question="q01">
-            <p class="course-learning-label">À toi d’essayer avec les questions</p>
-            
-            <h3 id="a03-q01-label">Question 1 — Série A — Combien de naissances en plus en sport-loisir entre 2018 et 2023 ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a03-q01-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a03-q01-calcul" data-answer-id="a03_q01_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a03-q01">🎯 Résultat <span>un nombre seulement</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a03-q01" data-answer-id="a03_q01" data-required="true" aria-labelledby="a03-q01-label"></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>16 577 − 13 159.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q02">
-            
-            
-            <h3 id="a03-q02-label">Question 2 — Taux d’évolution du sport-loisir, en % ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a03-q02-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a03-q02-calcul" data-answer-id="a03_q02_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a03-q02">🎯 Résultat <span>un nombre seulement, en %</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a03-q02" data-answer-id="a03_q02" data-required="true" aria-labelledby="a03-q02-label"><span class="cours-resultat-unite">%</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>(16 577 ÷ 13 159 − 1) × 100.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q03">
-            
-            
-            <h3 id="a03-q03-label">Question 3 — Taux d’évolution du trot, en % ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a03-q03-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a03-q03-calcul" data-answer-id="a03_q03_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a03-q03">🎯 Résultat <span>un nombre seulement, en %</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a03-q03" data-answer-id="a03_q03" data-required="true" aria-labelledby="a03-q03-label"><span class="cours-resultat-unite">%</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>(8 960 ÷ 10 141 − 1) × 100.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q04">
-            
-            
-            <h3 id="a03-q04-label">Question 4 — Taux d’évolution des ânes, en % ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a03-q04-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a03-q04-calcul" data-answer-id="a03_q04_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a03-q04">🎯 Résultat <span>un nombre seulement, en %</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a03-q04" data-answer-id="a03_q04" data-required="true" aria-labelledby="a03-q04-label"><span class="cours-resultat-unite">%</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>(417 ÷ 352 − 1) × 100.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q05">
-            
-            
-            <h3 id="a03-q05-label">Question 5 — Série B — Taux d’évolution du total (4 types), en % ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a03-q05-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a03-q05-calcul" data-answer-id="a03_q05_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a03-q05">🎯 Résultat <span>un nombre seulement, en %</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a03-q05" data-answer-id="a03_q05" data-required="true" aria-labelledby="a03-q05-label"><span class="cours-resultat-unite">%</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>(32 430 ÷ 30 421 − 1) × 100.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q06">
-            
-            
-            <h3 id="a03-q06-label">Question 6 — Quelle phrase est juste ?</h3>
-            
-
-            
-            
-                <select id="a03-q06" data-answer-id="a03_q06" data-required="true" aria-labelledby="a03-q06-label"><option value="">Choisis une réponse</option><option value="a">Tous les types ont augmenté.</option><option value="b">Le sport-loisir a augmenté, les courses (galop et trot) ont baissé.</option><option value="c">Tous les types ont baissé.</option></select>
-
-                
-            <details><summary>Un coup de pouce</summary><p>Regarde le signe de chaque évolution.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q07">
-            
-            
-            <h3 id="a03-q07-label">Question 7 — Quelle catégorie a la plus forte hausse en % ?</h3>
-            
-
-            
-            
-                <select id="a03-q07" data-answer-id="a03_q07" data-required="true" aria-labelledby="a03-q07-label"><option value="">Choisis une réponse</option><option value="a">Sport-loisir</option><option value="b">Ânes</option><option value="c">Trot</option></select>
-
-                
-            <details><summary>Un coup de pouce</summary><p>Compare +26 % et +18 %.</p></details>
-            
-            
-        </div>
         
         
         <nav class="course-mission-controls" aria-label="Continuer dans la séance">
@@ -1077,92 +657,65 @@
     </article>
     
     <article class="cours-activite" id="a04" data-course-step>
-        <div class="course-mission-heading"><span class="course-mission-number">Défi</span><span class="course-step-counter" data-course-step-counter></span><span class="course-mission-status" data-course-mission-status data-state="todo" aria-live="polite">À commencer</span></div>
-        <h2>Encore des exercices (si tu as fini)</h2>
-        <p class="course-optional course-challenge">Petit défi pour les plus avancés — facultatif : fais-le seulement si tu as terminé le reste. <strong class="course-challenge-xp">Défi réussi = +5 XP</strong>, plus qu’une question normale : de quoi débloquer plus vite les thèmes du shop.</p>
+        <div class="course-mission-heading"><span class="course-mission-number">Partie 4</span><span class="course-step-counter" data-course-step-counter></span></div>
+        <h2>Partie 4 — Tracer un diagramme circulaire</h2>
+        
         
         
         
         
 
         
-<p>Tu as fini ? Entraîne-toi encore. Ces exercices ne comptent pas dans la note.</p>
+<h4>La notion</h4>
+    
+
+<p>Le diagramme circulaire (« camembert ») montre le partage d’un total.</p>
+    
+
+<p>Le disque entier représente 100 %, c’est-à-dire 360°.</p>
+    
+
+<aside class="cours-encadre cours-encadre-retenir"><h3>À retenir</h3><p>Angle d’un secteur = pourcentage × 3,6 (en degrés).</p></aside>
+    
+
+<h4>Comment ça fonctionne</h4>
+    
+
+<ol><li>Calcule l’angle de chaque part.</li><li>Vérifie que la somme des angles fait 360°.</li><li>Pars du trait du haut et tourne dans le sens des aiguilles d’une montre.</li><li>Écris le nom et le pourcentage dans chaque secteur.</li></ol>
+    
+
+<h4>Pourquoi ça marche</h4>
+    
+
+<p>1. D’où vient 3,6</p>
+    
+
+<ul><li>100 % correspondent à 360°, donc 1 % correspond à 360 ÷ 100 = 3,6°.</li><li>C’est de la proportionnalité.</li></ul>
+    
+
+<p>2. Quand l’utiliser</p>
+    
+
+<ul><li>Pour des parts d’un même total. Pour comparer deux années, des barres sont plus lisibles.</li></ul>
+    
+
+<h4>Observe</h4>
+    
+
+<figure class="cours-document"><img src="/tifsec-test-eleves/assets/images/graphiques/maths-2de-cours-camembert.svg" alt="Diagramme circulaire : pension 40 %, leçons 30 %, concours 20 %, matériel 10 %." loading="lazy" decoding="async"></figure>
+    
+
+<aside class="cours-encadre cours-encadre-exemple"><h3>Exemple corrigé</h3><p>Un budget : pension 40 %, leçons 30 %, concours 20 %, matériel 10 %. Trace le diagramme circulaire.</p><ul><li>40 × 3,6 = 144° ; 30 × 3,6 = 108° ; 20 × 3,6 = 72° ; 10 × 3,6 = 36°.</li><li>Contrôle : 144 + 108 + 72 + 36 = 360°.</li><li>On trace chaque angle à la suite du précédent.</li></ul></aside>
+    
+
+<aside class="cours-encadre cours-encadre-astuce"><h3>Astuces</h3><ul><li>Retiens 25 % = un quart de tour et 50 % = un demi-tour.</li><li>Avec la couronne graduée, additionne les angles : 144°, puis 144 + 108 = 252°, puis 252 + 72 = 324°.</li></ul></aside>
+    
+
+<aside class="cours-encadre cours-encadre-attention"><h3>L’erreur à éviter</h3><p>Tracer tous les angles à partir du trait du haut : chaque secteur commence où le précédent finit.</p></aside>
     
 
 
         
-        
-        <div class="cours-question" data-question="q01">
-            <p class="course-learning-label">À toi d’essayer avec les questions</p>
-            
-            <h3 id="a04-q01-label">Question 1 — Combien de naissances de trotteurs en moins entre 2018 et 2023 ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a04-q01-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a04-q01-calcul" data-answer-id="a04_q01_calcul" data-answer-role="calcul" data-required="false" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a04-q01">🎯 Résultat <span>un nombre seulement</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a04-q01" data-answer-id="a04_q01" data-required="false" aria-labelledby="a04-q01-label"></span>
-                </div>
-
-                
-            
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q02">
-            
-            
-            <h3 id="a04-q02-label">Question 2 — Part du trot en 2018, en % (arrondi) ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a04-q02-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a04-q02-calcul" data-answer-id="a04_q02_calcul" data-answer-role="calcul" data-required="false" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a04-q02">🎯 Résultat <span>un nombre seulement, en %</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a04-q02" data-answer-id="a04_q02" data-required="false" aria-labelledby="a04-q02-label"><span class="cours-resultat-unite">%</span></span>
-                </div>
-
-                
-            
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q03">
-            
-            
-            <h3 id="a04-q03-label">Question 3 — Si le sport-loisir augmentait encore de 26 % après 2023, combien de naissances environ (arrondi à la centaine) ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a04-q03-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a04-q03-calcul" data-answer-id="a04_q03_calcul" data-answer-role="calcul" data-required="false" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a04-q03">🎯 Résultat <span>un nombre seulement</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a04-q03" data-answer-id="a04_q03" data-required="false" aria-labelledby="a04-q03-label"></span>
-                </div>
-
-                
-            
-            
-            
-        </div>
         
         
         <nav class="course-mission-controls" aria-label="Continuer dans la séance">
@@ -1173,13 +726,13 @@
     
 </section>
 
-    </fieldset>
+    </div>
     
     <section class="course-final-step" id="course-final" data-course-step aria-label="Fin de la séance">
     <div class="course-mission-heading course-final-heading"><span class="course-mission-number">Fin de la séance</span><span class="course-step-counter" data-course-step-counter></span></div>
     
 <section class="cours-synthese" id="course-summary" aria-labelledby="course-summary-title">
-    <h2 id="course-summary-title">À retenir</h2><ul><li>Un chiffre sans source ni année n’est pas fiable : on les cite toujours.</li><li>Part d’une catégorie = effectif de la catégorie ÷ total × 100.</li><li>Taux d’évolution = (nouvelle valeur ÷ ancienne valeur − 1) × 100.</li><li>Taux positif : hausse ; taux négatif : baisse.</li></ul>
+    <h2 id="course-summary-title">À retenir</h2><ul><li>Un chiffre sans source ni année n’est pas fiable : on les cite toujours.</li><li>Part d’une catégorie = effectif de la catégorie ÷ total × 100.</li><li>Taux d’évolution = (nouvelle valeur ÷ ancienne valeur − 1) × 100.</li><li>Taux positif : hausse ; taux négatif : baisse.</li><li>Angle d’un secteur = pourcentage × 3,6 (en degrés).</li></ul>
     
 </section>
 
@@ -1189,17 +742,13 @@
 
 </section>
 
-    <div class="course-submit-panel">
-        <button type="button" id="course-submit" data-enabled="true" hidden disabled>J’ai terminé — remettre ma copie</button>
-        <p id="course-submit-status" role="status" aria-live="polite"></p>
-        <p><a href="/tifsec-test-eleves/eleve/">Retour à mon espace et à la séance suivante</a></p>
-    </div>
+    <p class="course-lesson-only-end">Le cours est terminé. Fais maintenant les exercices de ta fiche papier, et reviens ici si tu bloques. <a href="/tifsec-test-eleves/eleve/">Retour à mon espace</a></p>
     
     <nav class="course-mission-controls course-final-controls" aria-label="Revenir dans la séance"><a class="course-mission-back" href="#a04">← Étape précédente</a></nav>
     </section>
 </div></div>
 </div>
-<noscript><p>Active JavaScript pour charger ta copie et enregistrer tes réponses.</p></noscript>
+
 
 <script id="classes-data" type="application/json">
 {"college":{"nom":"Collège","classes":[{"id":"5e","nom":"5e","matieres":["techno"]},{"id":"4e","nom":"4e","matieres":["techno"]},{"id":"3e","nom":"3e","matieres":["techno"]}]},"mfr":{"nom":"MFR","classes":[{"id":"4e","nom":"4e MFR","matieres":["tim"]},{"id":"3e","nom":"3e MFR","matieres":["tim"]},{"id":"cap1","nom":"CAPa 1","matieres":["tim"]},{"id":"cap2","nom":"CAPa 2","matieres":["tim"]},{"id":"2de","nom":"2de Pro","matieres":["tim","maths"]},{"id":"1re","nom":"Bac Pro 1","matieres":["tim","maths"]},{"id":"term","nom":"Bac Pro 2","matieres":["tim","maths"]},{"id":"bts1","nom":"BTSA ACS'AGRI 1","matieres":["tim"]},{"id":"bts2","nom":"BTSA ACS'AGRI 2","matieres":["tim"]}]}}
@@ -1207,11 +756,10 @@
 <script src="/tifsec-test-eleves/assets/vendor/supabase/supabase-2.118.0.js" integrity="sha384-UagCvVPT5XXA0Hx+nJYUAGBFseHT9zBgpJMSebsAxl9lciTwbT+39j5VfRjdP5Tp"></script>
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-shell.js"></script>
-<script type="module" src="/tifsec-test-eleves/assets/js/cours/nombre-seulement.js?v=20261125-calcul"></script>
-<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-work.js"></script>
+
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-steps.js?v=20261029-steps-1"></script>
-<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-progress.js"></script>
+
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-paper-version.js?v=20261022-paper-tab-1"></script>
 
 
