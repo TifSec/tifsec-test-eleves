@@ -45,7 +45,7 @@
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/eleve/student-header.css?v=20261022-shop-effects-2">
     
     
-    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-activites.css?v=20261125-calcul">
+    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-activites.css?v=20261217-cours">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-layout.css?v=20261029-mission-1">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-paper-version.css?v=20261217-traces">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-sauvegarde.css">
@@ -97,13 +97,13 @@
 
 
 
-<div id="course-work" data-etablissement="mfr" data-matiere="maths" data-classe="1re" data-seance="S15" data-saving-enabled="true" data-acces-libre="true" data-collaboration-enabled="true">
+<div id="course-work" data-etablissement="mfr" data-matiere="maths" data-classe="1re" data-seance="S15" data-saving-enabled="false" data-acces-libre="true" data-collaboration-enabled="false">
     <div class="course-save-panel course-toolbar">
         <p id="course-identity" hidden></p>
-        <p id="course-save-status" role="status" aria-live="polite">Préparation de la séance…</p>
+        <p id="course-save-status" role="status" aria-live="polite">Le cours se lit ici. Les exercices sont sur ta fiche papier.</p>
         <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-paper-toggle">Version papier</button><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
     </div>
-    <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="true">
+    <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="false">
         <div class="course-group-heading"><h2 id="course-group-heading" tabindex="-1">Travailler ensemble</h2><button type="button" id="course-group-close">Revenir au cours</button></div>
         <p id="group-status" role="status">Les groupes sont propres à chaque séance. Connecte-toi avec ton compte élève pour choisir ta copie.</p>
         <div id="group-controls" hidden>
@@ -121,10 +121,8 @@
 
 <div class="course-columns">
     <aside class="course-navigation" aria-label="Étapes de la séance">
-        <h2>Ma progression</h2><p id="course-progress-label" role="status">Chargement de la copie…</p>
-        <progress id="course-progress" max="1" value="0" aria-labelledby="course-progress-label"></progress>
-        <p class="course-progress-help">Réponses remplies, pas forcément justes.</p>
-        <details class="course-step-list" id="course-step-list" open><summary>Étapes de la séance</summary><nav><ol><li><a href="#course-intro">Comprendre l’objectif</a></li><li><a href="#a01">Partie 1 — Résumer une série</a></li><li><a href="#a02">Partie 2 — Classes et intervalles</a></li><li><a href="#a03">Partie 3 — Boîtes à moustaches</a></li><li><a href="#a04">Partie 4 — Tableau croisé et nuage</a></li><li><a href="#course-summary">À retenir</a></li></ol></nav></details>
+        <h2>Sommaire du cours</h2>
+        <details class="course-step-list" id="course-step-list" open><summary>Parties du cours</summary><nav><ol><li><a href="#course-intro">Comprendre l’objectif</a></li><li><a href="#a01">Partie 1 — Résumer une série (séance 8)</a></li><li><a href="#a02">Partie 2 — Classes et intervalles (séances 9 et 11)</a></li><li><a href="#a03">Partie 3 — Boîtes à moustaches (séance 10)</a></li><li><a href="#a04">Partie 4 — Tableau croisé et nuage de points (séances 12 et 14)</a></li><li><a href="#course-summary">À retenir</a></li></ol></nav></details>
     </aside>
 
 <div class="course-reading">
@@ -135,7 +133,7 @@
     
     
     
-    <div class="course-title-strip"><span class="course-title-kicker">Ta mission du jour</span><span class="course-title-context">Mathématiques · Bac Pro 1 · S15</span></div>
+    <div class="course-title-strip"><span class="course-title-kicker">Le cours</span><span class="course-title-context">Mathématiques · Bac Pro 1 · S15</span></div>
     <h1>Séance 15 : Évaluation 2 — Statistiques</h1>
     
 
@@ -149,8 +147,8 @@
 
     
     <section class="course-info-card cours-problematique">
-        <h2>Le problème à résoudre</h2>
-        <p>Sais-tu résumer, représenter et comparer des séries statistiques sans aide ?</p>
+        <h2>La question du cours</h2>
+        <p>Que faut-il savoir pour réussir l’évaluation sur les statistiques ?</p>
     </section>
     
 
@@ -185,7 +183,7 @@
     </section>
     
 
-    <section class="course-info-card course-info-why"><h2>Pourquoi cette séance ?</h2><div class="course-info-why-text"><p>Évaluation : 20 exercices, 1 point chacun. Calculatrice autorisée, pas d’aide.</p><p>Écris tes calculs sur ta feuille.</p></div></section>
+    <section class="course-info-card course-info-why"><h2>Pourquoi cette séance ?</h2><div class="course-info-why-text"><p>Cette page est ta fiche de révision. L’évaluation se fait sur papier, avec la calculatrice.</p><p>Relis chaque partie, refais l’exemple sans regarder, puis retourne voir la séance indiquée si tu bloques.</p></div></section>
     
     
     
@@ -195,7 +193,7 @@
     
     
     
-    <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">J’ai compris l’objectif : commencer la première mission <span aria-hidden="true">→</span></a></nav>
+    <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">Commencer le cours <span aria-hidden="true">→</span></a></nav>
 </header>
 
 <section id="course-paper-version" class="course-paper-version" hidden aria-labelledby="course-paper-title">
@@ -260,174 +258,35 @@
     </article>
 </section>
 
-    <fieldset id="course-answers" class="course-answer-fields" disabled>
-        <legend>Réponses aux activités</legend>
+    <div id="course-answers" class="course-lesson-only">
         <!-- ========== ACTIVITÉS ET QUESTIONS ========== -->
 
 <section class="cours-activites">
     
     <article class="cours-activite" id="a01" data-course-step>
-        <div class="course-mission-heading"><span class="course-mission-number">Mission 1</span><span class="course-step-counter" data-course-step-counter></span><span class="course-mission-status" data-course-mission-status data-state="todo" aria-live="polite">À commencer</span></div>
-        <h2>Partie 1 — Résumer une série</h2>
+        <div class="course-mission-heading"><span class="course-mission-number">Partie 1</span><span class="course-step-counter" data-course-step-counter></span></div>
+        <h2>Partie 1 — Résumer une série (séance 8)</h2>
         
         
-        <div class="course-mission-goal"><strong>Ta mission</strong><p>Fais les exercices dans l’ordre. Écris tes calculs sur ta feuille.</p></div>
+        
         
         
 
         
-<h4>Exercices</h4>
+<aside class="cours-encadre cours-encadre-retenir"><h3>À savoir</h3><p>Q1 : rang n ÷ 4. Q3 : rang 3n ÷ 4. On arrondit à l’entier au-dessus.</p></aside>
     
 
-<p>Temps de pansage (min) de 10 élèves, rangés : 38 ; 41 ; 44 ; 45 ; 47 ; 48 ; 50 ; 52 ; 55 ; 60.</p>
+<aside class="cours-encadre cours-encadre-exemple"><h3>Exemple corrigé</h3><p>8 valeurs : 3 ; 5 ; 6 ; 8 ; 9 ; 11 ; 12 ; 18.</p><ul><li>Moyenne : 72 ÷ 8 = 9. Médiane : (8 + 9) ÷ 2 = 8,5.</li><li>Q1 : rang 2, donc 5. Q3 : rang 6, donc 11. Écart interquartile : 6.</li><li>Écart-type à la calculatrice : σ ≈ 4,42.</li></ul></aside>
+    
+
+<aside class="cours-encadre cours-encadre-astuce"><h3>Astuces</h3><ul><li>Range toujours la série et compte n avant de commencer.</li><li>Sur la calculatrice, lis σx.</li></ul></aside>
+    
+
+<aside class="cours-encadre cours-encadre-attention"><h3>L’erreur à éviter</h3><p>Confondre position (moyenne, médiane) et dispersion (quartiles, écart-type).</p></aside>
     
 
 
         
-        
-        <div class="cours-question" data-question="q01">
-            <p class="course-learning-label">À toi d’essayer avec les questions</p>
-            
-            <h3 id="a01-q01-label">Question 1 — Exercice 1 — Moyenne ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a01-q01-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a01-q01-calcul" data-answer-id="a01_q01_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a01-q01">🎯 Résultat <span>un nombre seulement, en min</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a01-q01" data-answer-id="a01_q01" data-required="true" aria-labelledby="a01-q01-label"><span class="cours-resultat-unite">min</span></span>
-                </div>
-
-                
-            
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q02">
-            
-            
-            <h3 id="a01-q02-label">Question 2 — Exercice 2 — Médiane ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a01-q02-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a01-q02-calcul" data-answer-id="a01_q02_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a01-q02">🎯 Résultat <span>un nombre seulement, en min</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a01-q02" data-answer-id="a01_q02" data-required="true" aria-labelledby="a01-q02-label"><span class="cours-resultat-unite">min</span></span>
-                </div>
-
-                
-            
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q03">
-            
-            
-            <h3 id="a01-q03-label">Question 3 — Exercice 3 — Q1 ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a01-q03-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a01-q03-calcul" data-answer-id="a01_q03_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a01-q03">🎯 Résultat <span>un nombre seulement, en min</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a01-q03" data-answer-id="a01_q03" data-required="true" aria-labelledby="a01-q03-label"><span class="cours-resultat-unite">min</span></span>
-                </div>
-
-                
-            
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q04">
-            
-            
-            <h3 id="a01-q04-label">Question 4 — Exercice 4 — Q3 ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a01-q04-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a01-q04-calcul" data-answer-id="a01_q04_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a01-q04">🎯 Résultat <span>un nombre seulement, en min</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a01-q04" data-answer-id="a01_q04" data-required="true" aria-labelledby="a01-q04-label"><span class="cours-resultat-unite">min</span></span>
-                </div>
-
-                
-            
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q05">
-            
-            
-            <h3 id="a01-q05-label">Question 5 — Exercice 5 — Écart-type (au centième) ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a01-q05-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a01-q05-calcul" data-answer-id="a01_q05_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a01-q05">🎯 Résultat <span>un nombre seulement, en min</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a01-q05" data-answer-id="a01_q05" data-required="true" aria-labelledby="a01-q05-label"><span class="cours-resultat-unite">min</span></span>
-                </div>
-
-                
-            
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q06">
-            
-            
-            <h3 id="a01-q06-label">Question 6 — Exercice 6 — Étendue ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a01-q06-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a01-q06-calcul" data-answer-id="a01_q06_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a01-q06">🎯 Résultat <span>un nombre seulement, en min</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a01-q06" data-answer-id="a01_q06" data-required="true" aria-labelledby="a01-q06-label"><span class="cours-resultat-unite">min</span></span>
-                </div>
-
-                
-            
-            
-            
-        </div>
         
         
         <nav class="course-mission-controls" aria-label="Continuer dans la séance">
@@ -437,135 +296,29 @@
     </article>
     
     <article class="cours-activite" id="a02" data-course-step>
-        <div class="course-mission-heading"><span class="course-mission-number">Mission 2</span><span class="course-step-counter" data-course-step-counter></span><span class="course-mission-status" data-course-mission-status data-state="todo" aria-live="polite">À commencer</span></div>
-        <h2>Partie 2 — Classes et intervalles</h2>
+        <div class="course-mission-heading"><span class="course-mission-number">Partie 2</span><span class="course-step-counter" data-course-step-counter></span></div>
+        <h2>Partie 2 — Classes et intervalles (séances 9 et 11)</h2>
         
         
-        <div class="course-mission-goal"><strong>Ta mission</strong><p>Fais les exercices dans l’ordre. Écris tes calculs sur ta feuille.</p></div>
+        
         
         
 
         
-<h4>Exercices</h4>
+<aside class="cours-encadre cours-encadre-retenir"><h3>À savoir</h3><p>Moyenne estimée = somme des (centre × effectif) ÷ effectif total.</p></aside>
     
 
-<p>Classes de poids (kg) de 20 poulains : [40 ; 50[ : 5 ; [50 ; 60[ : 10 ; [60 ; 70[ : 5.</p>
+<aside class="cours-encadre cours-encadre-exemple"><h3>Exemple corrigé</h3><p>Classes [0 ; 10[ : 8 et [10 ; 20[ : 12.</p><ul><li>Centres : 5 et 15. Moyenne estimée : (5 × 8 + 15 × 12) ÷ 20 = 220 ÷ 20 = 11.</li><li>Classe modale : [10 ; 20[, avec 12 ÷ 20 = 60 % des valeurs.</li></ul></aside>
+    
+
+<aside class="cours-encadre cours-encadre-astuce"><h3>Astuces</h3><ul><li>Intervalle x̄ ± σ : environ 68 %. Intervalle x̄ ± 2σ : environ 95 %.</li><li>Une valeur hors de x̄ ± 2σ est exceptionnelle, dans une série en cloche.</li></ul></aside>
+    
+
+<aside class="cours-encadre cours-encadre-attention"><h3>L’erreur à éviter</h3><p>Diviser par le nombre de classes.</p></aside>
     
 
 
         
-        
-        <div class="cours-question" data-question="q01">
-            <p class="course-learning-label">À toi d’essayer avec les questions</p>
-            
-            <h3 id="a02-q01-label">Question 1 — Exercice 7 — Centre de la classe [50 ; 60[ ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a02-q01-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a02-q01-calcul" data-answer-id="a02_q01_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a02-q01">🎯 Résultat <span>un nombre seulement, en kg</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a02-q01" data-answer-id="a02_q01" data-required="true" aria-labelledby="a02-q01-label"><span class="cours-resultat-unite">kg</span></span>
-                </div>
-
-                
-            
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q02">
-            
-            
-            <h3 id="a02-q02-label">Question 2 — Exercice 8 — Moyenne estimée des poids ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a02-q02-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a02-q02-calcul" data-answer-id="a02_q02_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a02-q02">🎯 Résultat <span>un nombre seulement, en kg</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a02-q02" data-answer-id="a02_q02" data-required="true" aria-labelledby="a02-q02-label"><span class="cours-resultat-unite">kg</span></span>
-                </div>
-
-                
-            
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q03">
-            
-            
-            <h3 id="a02-q03-label">Question 3 — Exercice 9 — Fréquence de la classe modale, en % ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a02-q03-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a02-q03-calcul" data-answer-id="a02_q03_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a02-q03">🎯 Résultat <span>un nombre seulement, en %</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a02-q03" data-answer-id="a02_q03" data-required="true" aria-labelledby="a02-q03-label"><span class="cours-resultat-unite">%</span></span>
-                </div>
-
-                
-            
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q04">
-            
-            
-            <h3 id="a02-q04-label">Question 4 — Exercice 10 — x̄ = 55 kg, σ = 6 kg : borne basse de x̄ ± 2σ ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a02-q04-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a02-q04-calcul" data-answer-id="a02_q04_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a02-q04">🎯 Résultat <span>un nombre seulement, en kg</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a02-q04" data-answer-id="a02_q04" data-required="true" aria-labelledby="a02-q04-label"><span class="cours-resultat-unite">kg</span></span>
-                </div>
-
-                
-            
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q05">
-            
-            
-            <h3 id="a02-q05-label">Question 5 — Exercice 11 — Un poulain de 69 kg est-il exceptionnel (x̄ = 55, σ = 6) ?</h3>
-            
-
-            
-            
-                <select id="a02-q05" data-answer-id="a02_q05" data-required="true" aria-labelledby="a02-q05-label"><option value="">Choisis une réponse</option><option value="a">Oui</option><option value="b">Non</option></select>
-
-                
-            
-            
-            
-        </div>
         
         
         <nav class="course-mission-controls" aria-label="Continuer dans la séance">
@@ -575,93 +328,35 @@
     </article>
     
     <article class="cours-activite" id="a03" data-course-step>
-        <div class="course-mission-heading"><span class="course-mission-number">Mission 3</span><span class="course-step-counter" data-course-step-counter></span><span class="course-mission-status" data-course-mission-status data-state="todo" aria-live="polite">À commencer</span></div>
-        <h2>Partie 3 — Boîtes à moustaches</h2>
+        <div class="course-mission-heading"><span class="course-mission-number">Partie 3</span><span class="course-step-counter" data-course-step-counter></span></div>
+        <h2>Partie 3 — Boîtes à moustaches (séance 10)</h2>
         
         
-        <div class="course-mission-goal"><strong>Ta mission</strong><p>Fais les exercices dans l’ordre. Écris tes calculs sur ta feuille.</p></div>
+        
         
         
 
         
-<h4>Exercices</h4>
+<aside class="cours-encadre cours-encadre-retenir"><h3>À savoir</h3><p>La boîte va de Q1 à Q3. La plus étroite correspond à la série la plus régulière.</p></aside>
     
 
-<p>Poids à la naissance des poulains. Élevage C : lire le graphique (1 petit carreau = 1 kg).</p>
+<h4>Observe</h4>
     
 
-<figure class="cours-document"><img src="/tifsec-test-eleves/assets/images/graphiques/maths-1re-s15-boite-c.svg" alt="Boîte à moustaches de l’élevage C sur un axe de 38 à 66 kg." loading="lazy" decoding="async"></figure>
+<figure class="cours-document"><img src="/tifsec-test-eleves/assets/images/graphiques/maths-1re-cours-boite.svg" alt="Boîte à moustaches des tailles : min 110, Q1 122, médiane 128, Q3 134, max 148 cm." loading="lazy" decoding="async"></figure>
     
 
-<p>Élevage D : min 42, Q1 48, médiane 51, Q3 53, max 58 (kg).</p>
+<aside class="cours-encadre cours-encadre-exemple"><h3>Exemple corrigé</h3><p>Lire et tracer une boîte : tailles de poneys.</p><ul><li>Min 110, Q1 122, médiane 128, Q3 134, max 148 cm.</li><li>Écart interquartile : 134 − 122 = 12 cm.</li></ul></aside>
+    
+
+<aside class="cours-encadre cours-encadre-astuce"><h3>Astuces</h3><ul><li>Pour tracer : cinq traits au-dessus de l’axe, la boîte de Q1 à Q3, puis les moustaches.</li><li>Pour comparer : d’abord les médianes, ensuite la largeur des boîtes.</li></ul></aside>
+    
+
+<aside class="cours-encadre cours-encadre-attention"><h3>L’erreur à éviter</h3><p>Faire partir la boîte du minimum.</p></aside>
     
 
 
         
-        
-        <div class="cours-question" data-question="q01">
-            <p class="course-learning-label">À toi d’essayer avec les questions</p>
-            
-            <h3 id="a03-q01-label">Question 1 — Exercice 12 — Écart interquartile de l’élevage C ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a03-q01-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a03-q01-calcul" data-answer-id="a03_q01_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a03-q01">🎯 Résultat <span>un nombre seulement, en kg</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a03-q01" data-answer-id="a03_q01" data-required="true" aria-labelledby="a03-q01-label"><span class="cours-resultat-unite">kg</span></span>
-                </div>
-
-                
-            
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q02">
-            
-            
-            <h3 id="a03-q02-label">Question 2 — Exercice 13 — Écart interquartile de l’élevage D ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a03-q02-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a03-q02-calcul" data-answer-id="a03_q02_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a03-q02">🎯 Résultat <span>un nombre seulement, en kg</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a03-q02" data-answer-id="a03_q02" data-required="true" aria-labelledby="a03-q02-label"><span class="cours-resultat-unite">kg</span></span>
-                </div>
-
-                
-            
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q03">
-            
-            
-            <h3 id="a03-q03-label">Question 3 — Exercice 14 — Quel élevage est le plus régulier ?</h3>
-            
-
-            
-            
-                <select id="a03-q03" data-answer-id="a03_q03" data-required="true" aria-labelledby="a03-q03-label"><option value="">Choisis une réponse</option><option value="a">C</option><option value="b">D</option></select>
-
-                
-            
-            
-            
-        </div>
         
         
         <nav class="course-mission-controls" aria-label="Continuer dans la séance">
@@ -671,167 +366,29 @@
     </article>
     
     <article class="cours-activite" id="a04" data-course-step>
-        <div class="course-mission-heading"><span class="course-mission-number">Mission 4</span><span class="course-step-counter" data-course-step-counter></span><span class="course-mission-status" data-course-mission-status data-state="todo" aria-live="polite">À commencer</span></div>
-        <h2>Partie 4 — Tableau croisé et nuage</h2>
+        <div class="course-mission-heading"><span class="course-mission-number">Partie 4</span><span class="course-step-counter" data-course-step-counter></span></div>
+        <h2>Partie 4 — Tableau croisé et nuage de points (séances 12 et 14)</h2>
         
         
-        <div class="course-mission-goal"><strong>Ta mission</strong><p>Fais les exercices dans l’ordre. Écris tes calculs sur ta feuille.</p></div>
+        
         
         
 
         
-<h4>Exercices</h4>
+<aside class="cours-encadre cours-encadre-retenir"><h3>À savoir</h3><p>Fréquence « parmi un groupe » = case ÷ total de ce groupe. Point moyen : G(x̄ ; ȳ).</p></aside>
     
 
-<div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Discipline</th><th scope="col">Femmes</th><th scope="col">Hommes</th><th scope="col">Total</th></tr></thead><tbody><tr><td>CSO</td><td>24</td><td>16</td><td>40</td></tr><tr><td>Endurance</td><td>6</td><td>14</td><td>20</td></tr><tr><td>Total</td><td>30</td><td>30</td><td>60</td></tr></tbody></table></div>
+<aside class="cours-encadre cours-encadre-exemple"><h3>Exemple corrigé</h3><p>40 cavaliers, dont 25 filles ; 10 filles font du dressage.</p><ul><li>Part dans tout le club : 10 ÷ 40 = 25 %.</li><li>Parmi les filles : 10 ÷ 25 = 40 %.</li><li>Droite y = 2x + 5 : pour x = 4, y = 13 ; pour y = 25, 2x = 20, donc x = 10.</li></ul></aside>
+    
+
+<aside class="cours-encadre cours-encadre-astuce"><h3>Astuces</h3><ul><li>« Parmi » annonce le total par lequel on divise.</li><li>Point moyen : moyenne des x, puis moyenne des y.</li></ul></aside>
+    
+
+<aside class="cours-encadre cours-encadre-attention"><h3>L’erreur à éviter</h3><p>Diviser par l’effectif total quand la question dit « parmi ».</p></aside>
     
 
 
         
-        
-        <div class="cours-question" data-question="q01">
-            <p class="course-learning-label">À toi d’essayer avec les questions</p>
-            
-            <h3 id="a04-q01-label">Question 1 — Exercice 15 — Part du club qui fait de l’endurance, en % (au dixième) ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a04-q01-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a04-q01-calcul" data-answer-id="a04_q01_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a04-q01">🎯 Résultat <span>un nombre seulement, en %</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a04-q01" data-answer-id="a04_q01" data-required="true" aria-labelledby="a04-q01-label"><span class="cours-resultat-unite">%</span></span>
-                </div>
-
-                
-            
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q02">
-            
-            
-            <h3 id="a04-q02-label">Question 2 — Exercice 16 — Parmi les femmes, part qui fait du CSO, en % ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a04-q02-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a04-q02-calcul" data-answer-id="a04_q02_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a04-q02">🎯 Résultat <span>un nombre seulement, en %</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a04-q02" data-answer-id="a04_q02" data-required="true" aria-labelledby="a04-q02-label"><span class="cours-resultat-unite">%</span></span>
-                </div>
-
-                
-            
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q03">
-            
-            
-            <h3 id="a04-q03-label">Question 3 — Exercice 17 — Parmi les cavaliers d’endurance, part des hommes, en % ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a04-q03-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a04-q03-calcul" data-answer-id="a04_q03_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a04-q03">🎯 Résultat <span>un nombre seulement, en %</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a04-q03" data-answer-id="a04_q03" data-required="true" aria-labelledby="a04-q03-label"><span class="cours-resultat-unite">%</span></span>
-                </div>
-
-                
-            
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q04">
-            
-            
-            <h3 id="a04-q04-label">Question 4 — Exercice 18 — Points (1 ; 4), (3 ; 8), (5 ; 12) : ȳ ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a04-q04-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a04-q04-calcul" data-answer-id="a04_q04_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a04-q04">🎯 Résultat <span>un nombre seulement</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a04-q04" data-answer-id="a04_q04" data-required="true" aria-labelledby="a04-q04-label"></span>
-                </div>
-
-                
-            
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q05">
-            
-            
-            <h3 id="a04-q05-label">Question 5 — Exercice 19 — Droite y = 3x + 12 : prévision pour x = 6 ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a04-q05-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a04-q05-calcul" data-answer-id="a04_q05_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a04-q05">🎯 Résultat <span>un nombre seulement</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a04-q05" data-answer-id="a04_q05" data-required="true" aria-labelledby="a04-q05-label"></span>
-                </div>
-
-                
-            
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q06">
-            
-            
-            <h3 id="a04-q06-label">Question 6 — Exercice 20 — Avec y = 3x + 12, pour quel x a-t-on y = 39 ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a04-q06-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a04-q06-calcul" data-answer-id="a04_q06_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a04-q06">🎯 Résultat <span>un nombre seulement</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a04-q06" data-answer-id="a04_q06" data-required="true" aria-labelledby="a04-q06-label"></span>
-                </div>
-
-                
-            
-            
-            
-        </div>
         
         
         <nav class="course-mission-controls" aria-label="Continuer dans la séance">
@@ -842,7 +399,7 @@
     
 </section>
 
-    </fieldset>
+    </div>
     
     <section class="course-final-step" id="course-final" data-course-step aria-label="Fin de la séance">
     <div class="course-mission-heading course-final-heading"><span class="course-mission-number">Fin de la séance</span><span class="course-step-counter" data-course-step-counter></span></div>
@@ -858,17 +415,13 @@
 
 </section>
 
-    <div class="course-submit-panel">
-        <button type="button" id="course-submit" data-enabled="true" hidden disabled>J’ai terminé — remettre ma copie</button>
-        <p id="course-submit-status" role="status" aria-live="polite"></p>
-        <p><a href="/tifsec-test-eleves/eleve/">Retour à mon espace et à la séance suivante</a></p>
-    </div>
+    <p class="course-lesson-only-end">Le cours est terminé. Fais maintenant les exercices de ta fiche papier, et reviens ici si tu bloques. <a href="/tifsec-test-eleves/eleve/">Retour à mon espace</a></p>
     
     <nav class="course-mission-controls course-final-controls" aria-label="Revenir dans la séance"><a class="course-mission-back" href="#a04">← Étape précédente</a></nav>
     </section>
 </div></div>
 </div>
-<noscript><p>Active JavaScript pour charger ta copie et enregistrer tes réponses.</p></noscript>
+
 
 <script id="classes-data" type="application/json">
 {"college":{"nom":"Collège","classes":[{"id":"5e","nom":"5e","matieres":["techno"]},{"id":"4e","nom":"4e","matieres":["techno"]},{"id":"3e","nom":"3e","matieres":["techno"]}]},"mfr":{"nom":"MFR","classes":[{"id":"4e","nom":"4e MFR","matieres":["tim"]},{"id":"3e","nom":"3e MFR","matieres":["tim"]},{"id":"cap1","nom":"CAPa 1","matieres":["tim"]},{"id":"cap2","nom":"CAPa 2","matieres":["tim"]},{"id":"2de","nom":"2de Pro","matieres":["tim","maths"]},{"id":"1re","nom":"Bac Pro 1","matieres":["tim","maths"]},{"id":"term","nom":"Bac Pro 2","matieres":["tim","maths"]},{"id":"bts1","nom":"BTSA ACS'AGRI 1","matieres":["tim"]},{"id":"bts2","nom":"BTSA ACS'AGRI 2","matieres":["tim"]}]}}
@@ -876,11 +429,10 @@
 <script src="/tifsec-test-eleves/assets/vendor/supabase/supabase-2.118.0.js" integrity="sha384-UagCvVPT5XXA0Hx+nJYUAGBFseHT9zBgpJMSebsAxl9lciTwbT+39j5VfRjdP5Tp"></script>
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-shell.js"></script>
-<script type="module" src="/tifsec-test-eleves/assets/js/cours/nombre-seulement.js?v=20261125-calcul"></script>
-<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-work.js"></script>
+
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-steps.js?v=20261029-steps-1"></script>
-<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-progress.js"></script>
+
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-paper-version.js?v=20261022-paper-tab-1"></script>
 
 

@@ -45,7 +45,7 @@
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/eleve/student-header.css?v=20261022-shop-effects-2">
     
     
-    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-activites.css?v=20261125-calcul">
+    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-activites.css?v=20261217-cours">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-layout.css?v=20261029-mission-1">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-paper-version.css?v=20261217-traces">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-sauvegarde.css">
@@ -97,13 +97,13 @@
 
 
 
-<div id="course-work" data-etablissement="mfr" data-matiere="maths" data-classe="1re" data-seance="S05" data-saving-enabled="true" data-acces-libre="true" data-collaboration-enabled="true">
+<div id="course-work" data-etablissement="mfr" data-matiere="maths" data-classe="1re" data-seance="S05" data-saving-enabled="false" data-acces-libre="true" data-collaboration-enabled="false">
     <div class="course-save-panel course-toolbar">
         <p id="course-identity" hidden></p>
-        <p id="course-save-status" role="status" aria-live="polite">Préparation de la séance…</p>
+        <p id="course-save-status" role="status" aria-live="polite">Le cours se lit ici. Les exercices sont sur ta fiche papier.</p>
         <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-paper-toggle">Version papier</button><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
     </div>
-    <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="true">
+    <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="false">
         <div class="course-group-heading"><h2 id="course-group-heading" tabindex="-1">Travailler ensemble</h2><button type="button" id="course-group-close">Revenir au cours</button></div>
         <p id="group-status" role="status">Les groupes sont propres à chaque séance. Connecte-toi avec ton compte élève pour choisir ta copie.</p>
         <div id="group-controls" hidden>
@@ -121,10 +121,8 @@
 
 <div class="course-columns">
     <aside class="course-navigation" aria-label="Étapes de la séance">
-        <h2>Ma progression</h2><p id="course-progress-label" role="status">Chargement de la copie…</p>
-        <progress id="course-progress" max="1" value="0" aria-labelledby="course-progress-label"></progress>
-        <p class="course-progress-help">Réponses remplies, pas forcément justes.</p>
-        <details class="course-step-list" id="course-step-list" open><summary>Étapes de la séance</summary><nav><ol><li><a href="#course-intro">Comprendre l’objectif</a></li><li><a href="#a01">Partie 1 — Le taux (pourcentage)</a></li><li><a href="#a02">Partie 2 — Le rendement</a></li><li><a href="#a03">Encore des exercices (si tu as fini) — facultatif</a></li><li><a href="#course-summary">À retenir</a></li></ol></nav></details>
+        <h2>Sommaire du cours</h2>
+        <details class="course-step-list" id="course-step-list" open><summary>Parties du cours</summary><nav><ol><li><a href="#course-intro">Comprendre l’objectif</a></li><li><a href="#a01">Partie 1 — Le taux (pourcentage)</a></li><li><a href="#a02">Partie 2 — Le rendement</a></li><li><a href="#course-summary">À retenir</a></li></ol></nav></details>
     </aside>
 
 <div class="course-reading">
@@ -135,7 +133,7 @@
     
     
     
-    <div class="course-title-strip"><span class="course-title-kicker">Ta mission du jour</span><span class="course-title-context">Mathématiques · Bac Pro 1 · S05</span></div>
+    <div class="course-title-strip"><span class="course-title-kicker">Le cours</span><span class="course-title-context">Mathématiques · Bac Pro 1 · S05</span></div>
     <h1>Séance 5 : Taux de réussite et rendements</h1>
     
 
@@ -149,7 +147,7 @@
 
     
     <section class="course-info-card cours-problematique">
-        <h2>Le problème à résoudre</h2>
+        <h2>La question du cours</h2>
         <p>Comment calculer un taux et un rendement, et s’en servir pour comparer ?</p>
     </section>
     
@@ -189,7 +187,7 @@
     </section>
     
 
-    <section class="course-info-card course-info-why"><h2>Pourquoi cette séance ?</h2><div class="course-info-why-text"><p>Aujourd’hui, deux notions seulement : le taux, puis le rendement.</p><p>Pour chacune : la notion, la méthode, un exemple au tableau, puis beaucoup d’exercices pour s’entraîner.</p></div></section>
+    <section class="course-info-card course-info-why"><h2>Pourquoi cette séance ?</h2><div class="course-info-why-text"><p>Aujourd’hui, deux notions seulement : le taux, puis le rendement.</p><p>Pour chaque partie : la notion, la règle, la méthode, un exemple corrigé, des astuces et l’erreur à éviter.</p><p>Les exercices sont sur ta fiche papier (bouton « Version papier » en haut de la page). Garde ce cours ouvert pour t’aider.</p></div></section>
     
     
     
@@ -199,7 +197,7 @@
     
     
     
-    <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">J’ai compris l’objectif : commencer la première mission <span aria-hidden="true">→</span></a></nav>
+    <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">Commencer le cours <span aria-hidden="true">→</span></a></nav>
 </header>
 
 <section id="course-paper-version" class="course-paper-version" hidden aria-labelledby="course-paper-title">
@@ -324,18 +322,17 @@
     </article>
 </section>
 
-    <fieldset id="course-answers" class="course-answer-fields" disabled>
-        <legend>Réponses aux activités</legend>
+    <div id="course-answers" class="course-lesson-only">
         <!-- ========== ACTIVITÉS ET QUESTIONS ========== -->
 
 <section class="cours-activites">
     
     <article class="cours-activite" id="a01" data-course-step>
-        <div class="course-mission-heading"><span class="course-mission-number">Mission 1</span><span class="course-step-counter" data-course-step-counter></span><span class="course-mission-status" data-course-mission-status data-state="todo" aria-live="polite">À commencer</span></div>
+        <div class="course-mission-heading"><span class="course-mission-number">Partie 1</span><span class="course-step-counter" data-course-step-counter></span></div>
         <h2>Partie 1 — Le taux (pourcentage)</h2>
         
         
-        <div class="course-mission-goal"><strong>Ta mission</strong><p>Lis la notion et la méthode. On fait l’exemple ensemble au tableau. Ensuite, fais les exercices dans l’ordre : ils sont de plus en plus difficiles.</p></div>
+        
         
         
 
@@ -349,7 +346,7 @@
 <p>On l’écrit le plus souvent en pourcentage (%).</p>
     
 
-<p>À retenir : Taux = partie ÷ total. Pour l’avoir en %, on multiplie par 100.</p>
+<aside class="cours-encadre cours-encadre-retenir"><h3>À retenir</h3><p>Taux = partie ÷ total. Pour l’avoir en %, on multiplie par 100.</p></aside>
     
 
 <h4>Comment ça fonctionne</h4>
@@ -373,268 +370,17 @@
 <ul><li>40 % des candidats ont réussi : cela veut dire 40 sur 100, soit 40/100 = 0,40 du groupe.</li><li>Sur 50 candidats, on prend 0,40 fois le groupe : partie = 50 × 0,40.</li><li>Partie = total × taux, c’est la formule du taux « retournée » : taux = partie ÷ total, donc partie = total × taux.</li></ul>
     
 
-<h4>Exemple fait ensemble en classe</h4>
+<aside class="cours-encadre cours-encadre-exemple"><h3>Exemple corrigé</h3><p>34 cavaliers sur 40 réussissent leur examen.</p><ul><li>34 ÷ 40 = 0,85, donc un taux de 85 %.</li><li>Dans l’autre sens : 35 % de 120 candidats, c’est 120 × 0,35 = 42 candidats.</li></ul></aside>
     
 
-<p>Ton professeur fait l’exemple au tableau avec toi. Recopie-le dans ton cahier ou sur ta fiche papier.</p>
+<aside class="cours-encadre cours-encadre-astuce"><h3>Astuces</h3><ul><li>Repères : la moitié = 50 %, un quart = 25 %, un cinquième = 20 %, un dixième = 10 %.</li><li>Si le total est 20, 25 ou 50, ramène-le à 100 en multipliant par 5, 4 ou 2.</li></ul></aside>
     
 
-<h4>Exercices</h4>
-    
-
-<p>Calculatrice autorisée. Donne les taux en % (par exemple 75, pas 0,75).</p>
+<aside class="cours-encadre cours-encadre-attention"><h3>L’erreur à éviter</h3><p>Comparer les nombres bruts : 30 réussites sur 60 (50 %), c’est moins bien que 12 sur 16 (75 %).</p></aside>
     
 
 
         
-        
-        <div class="cours-question" data-question="q01">
-            <p class="course-learning-label">À toi d’essayer avec les questions</p>
-            
-            <h3 id="a01-q01-label">Question 1 — Série A — Calcule le taux de réussite : 9 réussites sur 10 candidats.</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a01-q01-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a01-q01-calcul" data-answer-id="a01_q01_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a01-q01">🎯 Résultat <span>un nombre seulement, en %</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a01-q01" data-answer-id="a01_q01" data-required="true" aria-labelledby="a01-q01-label"><span class="cours-resultat-unite">%</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>Taux = réussites ÷ candidats, puis × 100.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q02">
-            
-            
-            <h3 id="a01-q02-label">Question 2 — Calcule le taux : 15 réussites sur 20 candidats.</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a01-q02-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a01-q02-calcul" data-answer-id="a01_q02_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a01-q02">🎯 Résultat <span>un nombre seulement, en %</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a01-q02" data-answer-id="a01_q02" data-required="true" aria-labelledby="a01-q02-label"><span class="cours-resultat-unite">%</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>Divise 15 par 20, puis multiplie par 100.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q03">
-            
-            
-            <h3 id="a01-q03-label">Question 3 — Calcule le taux : 12 réussites sur 15 candidats.</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a01-q03-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a01-q03-calcul" data-answer-id="a01_q03_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a01-q03">🎯 Résultat <span>un nombre seulement, en %</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a01-q03" data-answer-id="a01_q03" data-required="true" aria-labelledby="a01-q03-label"><span class="cours-resultat-unite">%</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>Divise 12 par 15, puis multiplie par 100.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q04">
-            
-            
-            <h3 id="a01-q04-label">Question 4 — Calcule le taux : 14 réussites sur 40 candidats.</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a01-q04-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a01-q04-calcul" data-answer-id="a01_q04_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a01-q04">🎯 Résultat <span>un nombre seulement, en %</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a01-q04" data-answer-id="a01_q04" data-required="true" aria-labelledby="a01-q04-label"><span class="cours-resultat-unite">%</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>Divise 14 par 40, puis multiplie par 100.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q05">
-            
-            
-            <h3 id="a01-q05-label">Question 5 — Calcule le taux : 21 réussites sur 35 candidats.</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a01-q05-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a01-q05-calcul" data-answer-id="a01_q05_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a01-q05">🎯 Résultat <span>un nombre seulement, en %</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a01-q05" data-answer-id="a01_q05" data-required="true" aria-labelledby="a01-q05-label"><span class="cours-resultat-unite">%</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>Divise 21 par 35, puis multiplie par 100.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q06">
-            
-            
-            <h3 id="a01-q06-label">Question 6 — Calcule le taux : 27 réussites sur 36 candidats.</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a01-q06-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a01-q06-calcul" data-answer-id="a01_q06_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a01-q06">🎯 Résultat <span>un nombre seulement, en %</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a01-q06" data-answer-id="a01_q06" data-required="true" aria-labelledby="a01-q06-label"><span class="cours-resultat-unite">%</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>Divise 27 par 36, puis multiplie par 100.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q07">
-            
-            
-            <h3 id="a01-q07-label">Question 7 — Calcule le taux : 13 réussites sur 52 candidats.</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a01-q07-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a01-q07-calcul" data-answer-id="a01_q07_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a01-q07">🎯 Résultat <span>un nombre seulement, en %</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a01-q07" data-answer-id="a01_q07" data-required="true" aria-labelledby="a01-q07-label"><span class="cours-resultat-unite">%</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>Divise 13 par 52, puis multiplie par 100.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q08">
-            
-            
-            <h3 id="a01-q08-label">Question 8 — Série B — Club A : 18 réussites sur 30. Club B : 12 réussites sur 15. Quel club a le meilleur taux de réussite ?</h3>
-            
-
-            
-            
-                <select id="a01-q08" data-answer-id="a01_q08" data-required="true" aria-labelledby="a01-q08-label"><option value="">Choisis une réponse</option><option value="a">Le club A</option><option value="b">Le club B</option><option value="c">Les deux ont le même taux</option></select>
-
-                
-            <details><summary>Un coup de pouce</summary><p>Calcule les deux taux, puis compare-les. Ne compare pas les nombres de réussites.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q09">
-            
-            
-            <h3 id="a01-q09-label">Question 9 — Classe 1 : 16 réussites sur 20. Classe 2 : 21 réussites sur 25. Quelle classe a le meilleur taux ?</h3>
-            
-
-            
-            
-                <select id="a01-q09" data-answer-id="a01_q09" data-required="true" aria-labelledby="a01-q09-label"><option value="">Choisis une réponse</option><option value="a">La classe 1</option><option value="b">La classe 2</option><option value="c">Les deux ont le même taux</option></select>
-
-                
-            <details><summary>Un coup de pouce</summary><p>Calcule les deux taux en %, puis compare-les.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q10">
-            
-            
-            <h3 id="a01-q10-label">Question 10 — Série C — 40 % des 25 candidats ont réussi. Combien de candidats ont réussi ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a01-q10-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a01-q10-calcul" data-answer-id="a01_q10_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a01-q10">🎯 Résultat <span>un nombre seulement, en candidats</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a01-q10" data-answer-id="a01_q10" data-required="true" aria-labelledby="a01-q10-label"><span class="cours-resultat-unite">candidats</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>Réussites = total × taux. 40 % s’écrit 0,40.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q11">
-            
-            
-            <h3 id="a01-q11-label">Question 11 — 75 % des 60 chevaux du centre sont vaccinés. Combien de chevaux sont vaccinés ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a01-q11-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a01-q11-calcul" data-answer-id="a01_q11_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a01-q11">🎯 Résultat <span>un nombre seulement, en chevaux</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a01-q11" data-answer-id="a01_q11" data-required="true" aria-labelledby="a01-q11-label"><span class="cours-resultat-unite">chevaux</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>Nombre = total × taux. 75 % s’écrit 0,75.</p></details>
-            
-            
-        </div>
         
         
         <nav class="course-mission-controls" aria-label="Continuer dans la séance">
@@ -644,11 +390,11 @@
     </article>
     
     <article class="cours-activite" id="a02" data-course-step>
-        <div class="course-mission-heading"><span class="course-mission-number">Mission 2</span><span class="course-step-counter" data-course-step-counter></span><span class="course-mission-status" data-course-mission-status data-state="todo" aria-live="polite">À commencer</span></div>
+        <div class="course-mission-heading"><span class="course-mission-number">Partie 2</span><span class="course-step-counter" data-course-step-counter></span></div>
         <h2>Partie 2 — Le rendement</h2>
         
-        <p class="course-transition"><strong>Pourquoi on change d’exercice ?</strong> Tu sais calculer un taux. Deuxième notion : le rendement d’un pré.</p>
-        <div class="course-mission-goal"><strong>Ta mission</strong><p>Lis la notion et la méthode. On fait l’exemple ensemble au tableau. Ensuite, fais les exercices dans l’ordre.</p></div>
+        
+        
         
         
 
@@ -662,7 +408,7 @@
 <p>Il s’écrit en tonnes par hectare : t/ha.</p>
     
 
-<p>À retenir : Rendement = production ÷ surface.</p>
+<aside class="cours-encadre cours-encadre-retenir"><h3>À retenir</h3><p>Rendement = production ÷ surface.</p></aside>
     
 
 <h4>Comment ça fonctionne</h4>
@@ -686,446 +432,28 @@
 <ul><li>Si 1 ha donne 5 t, alors 4 ha donnent 4 fois plus : production = 5 × 4 = rendement × surface.</li><li>Pour récolter 20 t avec 5 t par hectare, il faut autant d’hectares que de fois 5 t dans 20 t : surface = 20 ÷ 5 = production ÷ rendement.</li><li>Ces trois formules disent la même chose : production = rendement × surface.</li></ul>
     
 
-<h4>Exemple fait ensemble en classe</h4>
+<aside class="cours-encadre cours-encadre-exemple"><h3>Exemple corrigé</h3><p>Un pré de 5 ha donne 22,5 t de foin.</p><ul><li>Rendement : 22,5 ÷ 5 = 4,5 t/ha.</li><li>Avec ce rendement, 7 ha donneraient 4,5 × 7 = 31,5 t.</li><li>Pour récolter 40,5 t, il faudrait 40,5 ÷ 4,5 = 9 ha.</li></ul></aside>
     
 
-<p>Ton professeur fait l’exemple au tableau avec toi. Recopie-le dans ton cahier ou sur ta fiche papier.</p>
+<aside class="cours-encadre cours-encadre-astuce"><h3>Astuces</h3><ul><li>L’unité te donne le calcul : t/ha se lit « tonnes divisées par hectares ».</li><li>Contrôle : rendement × surface doit redonner la production.</li></ul></aside>
     
 
-<h4>Exercices</h4>
-    
-
-<p>Calculatrice autorisée. N’oublie pas l’unité dans ta tête : t/ha, t ou ha.</p>
+<aside class="cours-encadre cours-encadre-attention"><h3>L’erreur à éviter</h3><p>Diviser la surface par la production : 5 ÷ 22,5 donne des hectares par tonne, pas un rendement.</p></aside>
     
 
 
         
-        
-        <div class="cours-question" data-question="q01">
-            <p class="course-learning-label">À toi d’essayer avec les questions</p>
-            
-            <h3 id="a02-q01-label">Question 1 — Série A — Calcule le rendement : 20 t de foin sur 4 ha.</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a02-q01-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a02-q01-calcul" data-answer-id="a02_q01_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a02-q01">🎯 Résultat <span>un nombre seulement, en t/ha</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a02-q01" data-answer-id="a02_q01" data-required="true" aria-labelledby="a02-q01-label"><span class="cours-resultat-unite">t/ha</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>Rendement = production ÷ surface.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q02">
-            
-            
-            <h3 id="a02-q02-label">Question 2 — Calcule le rendement : 13 t de foin sur 2 ha.</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a02-q02-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a02-q02-calcul" data-answer-id="a02_q02_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a02-q02">🎯 Résultat <span>un nombre seulement, en t/ha</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a02-q02" data-answer-id="a02_q02" data-required="true" aria-labelledby="a02-q02-label"><span class="cours-resultat-unite">t/ha</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>Divise la production par la surface.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q03">
-            
-            
-            <h3 id="a02-q03-label">Question 3 — Calcule le rendement : 27 t de foin sur 4,5 ha.</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a02-q03-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a02-q03-calcul" data-answer-id="a02_q03_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a02-q03">🎯 Résultat <span>un nombre seulement, en t/ha</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a02-q03" data-answer-id="a02_q03" data-required="true" aria-labelledby="a02-q03-label"><span class="cours-resultat-unite">t/ha</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>Divise 27 par 4,5.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q04">
-            
-            
-            <h3 id="a02-q04-label">Question 4 — Calcule le rendement : 9 t de foin sur 1,5 ha.</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a02-q04-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a02-q04-calcul" data-answer-id="a02_q04_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a02-q04">🎯 Résultat <span>un nombre seulement, en t/ha</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a02-q04" data-answer-id="a02_q04" data-required="true" aria-labelledby="a02-q04-label"><span class="cours-resultat-unite">t/ha</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>Divise 9 par 1,5.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q05">
-            
-            
-            <h3 id="a02-q05-label">Question 5 — Calcule le rendement : 36 t de foin sur 8 ha.</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a02-q05-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a02-q05-calcul" data-answer-id="a02_q05_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a02-q05">🎯 Résultat <span>un nombre seulement, en t/ha</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a02-q05" data-answer-id="a02_q05" data-required="true" aria-labelledby="a02-q05-label"><span class="cours-resultat-unite">t/ha</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>Divise 36 par 8.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q06">
-            
-            
-            <h3 id="a02-q06-label">Question 6 — Série B — Pré A : 27 t sur 4,5 ha. Pré B : 21 t sur 3 ha. Quel pré a le meilleur rendement ?</h3>
-            
-
-            
-            
-                <select id="a02-q06" data-answer-id="a02_q06" data-required="true" aria-labelledby="a02-q06-label"><option value="">Choisis une réponse</option><option value="a">Le pré A</option><option value="b">Le pré B</option><option value="c">Les deux ont le même rendement</option></select>
-
-                
-            <details><summary>Un coup de pouce</summary><p>Calcule les deux rendements en t/ha, puis compare-les.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q07">
-            
-            
-            <h3 id="a02-q07-label">Question 7 — Série C — Un pré de 3,5 ha a un rendement de 5 t/ha. Combien de tonnes de foin produit-il ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a02-q07-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a02-q07-calcul" data-answer-id="a02_q07_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a02-q07">🎯 Résultat <span>un nombre seulement, en t</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a02-q07" data-answer-id="a02_q07" data-required="true" aria-labelledby="a02-q07-label"><span class="cours-resultat-unite">t</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>Production = rendement × surface.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q08">
-            
-            
-            <h3 id="a02-q08-label">Question 8 — Un pré de 2,5 ha a un rendement de 6 t/ha. Combien de tonnes de foin produit-il ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a02-q08-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a02-q08-calcul" data-answer-id="a02_q08_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a02-q08">🎯 Résultat <span>un nombre seulement, en t</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a02-q08" data-answer-id="a02_q08" data-required="true" aria-labelledby="a02-q08-label"><span class="cours-resultat-unite">t</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>Production = rendement × surface.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q09">
-            
-            
-            <h3 id="a02-q09-label">Question 9 — Série D — Il faut 24 t de foin. Le rendement est de 6 t/ha. Quelle surface faut-il faucher ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a02-q09-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a02-q09-calcul" data-answer-id="a02_q09_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a02-q09">🎯 Résultat <span>un nombre seulement, en ha</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a02-q09" data-answer-id="a02_q09" data-required="true" aria-labelledby="a02-q09-label"><span class="cours-resultat-unite">ha</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>Surface = production ÷ rendement.</p></details>
-            
-            
-        </div>
         
         
         <nav class="course-mission-controls" aria-label="Continuer dans la séance">
             <a class="course-mission-back" href="#a01">← Étape précédente</a>
-            <a class="course-mission-next" href="#a03">Passer à l’étape suivante <span aria-hidden="true">→</span></a>
-        </nav>
-    </article>
-    
-    <article class="cours-activite" id="a03" data-course-step>
-        <div class="course-mission-heading"><span class="course-mission-number">Défi</span><span class="course-step-counter" data-course-step-counter></span><span class="course-mission-status" data-course-mission-status data-state="todo" aria-live="polite">À commencer</span></div>
-        <h2>Encore des exercices (si tu as fini)</h2>
-        <p class="course-optional course-challenge">Petit défi pour les plus avancés — facultatif : fais-le seulement si tu as terminé le reste. <strong class="course-challenge-xp">Défi réussi = +5 XP</strong>, plus qu’une question normale : de quoi débloquer plus vite les thèmes du shop.</p>
-        
-        
-        
-        
-
-        
-<p>Tu as fini les deux parties ? Entraîne-toi encore. Ces exercices ne comptent pas dans la note.</p>
-    
-
-
-        
-        
-        <div class="cours-question" data-question="q01">
-            <p class="course-learning-label">À toi d’essayer avec les questions</p>
-            
-            <h3 id="a03-q01-label">Question 1 — Calcule le taux : 33 réussites sur 44 candidats.</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a03-q01-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a03-q01-calcul" data-answer-id="a03_q01_calcul" data-answer-role="calcul" data-required="false" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a03-q01">🎯 Résultat <span>un nombre seulement, en %</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a03-q01" data-answer-id="a03_q01" data-required="false" aria-labelledby="a03-q01-label"><span class="cours-resultat-unite">%</span></span>
-                </div>
-
-                
-            
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q02">
-            
-            
-            <h3 id="a03-q02-label">Question 2 — Calcule le taux : 8 réussites sur 32 candidats.</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a03-q02-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a03-q02-calcul" data-answer-id="a03_q02_calcul" data-answer-role="calcul" data-required="false" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a03-q02">🎯 Résultat <span>un nombre seulement, en %</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a03-q02" data-answer-id="a03_q02" data-required="false" aria-labelledby="a03-q02-label"><span class="cours-resultat-unite">%</span></span>
-                </div>
-
-                
-            
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q03">
-            
-            
-            <h3 id="a03-q03-label">Question 3 — 20 % des 45 cavaliers ont eu le Galop 4. Combien de cavaliers ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a03-q03-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a03-q03-calcul" data-answer-id="a03_q03_calcul" data-answer-role="calcul" data-required="false" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a03-q03">🎯 Résultat <span>un nombre seulement, en cavaliers</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a03-q03" data-answer-id="a03_q03" data-required="false" aria-labelledby="a03-q03-label"><span class="cours-resultat-unite">cavaliers</span></span>
-                </div>
-
-                
-            
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q04">
-            
-            
-            <h3 id="a03-q04-label">Question 4 — 15 % des 200 chevaux d’un élevage sont des poulains. Combien de poulains ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a03-q04-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a03-q04-calcul" data-answer-id="a03_q04_calcul" data-answer-role="calcul" data-required="false" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a03-q04">🎯 Résultat <span>un nombre seulement, en poulains</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a03-q04" data-answer-id="a03_q04" data-required="false" aria-labelledby="a03-q04-label"><span class="cours-resultat-unite">poulains</span></span>
-                </div>
-
-                
-            
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q05">
-            
-            
-            <h3 id="a03-q05-label">Question 5 — Calcule le rendement : 18 t de foin sur 4 ha.</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a03-q05-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a03-q05-calcul" data-answer-id="a03_q05_calcul" data-answer-role="calcul" data-required="false" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a03-q05">🎯 Résultat <span>un nombre seulement, en t/ha</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a03-q05" data-answer-id="a03_q05" data-required="false" aria-labelledby="a03-q05-label"><span class="cours-resultat-unite">t/ha</span></span>
-                </div>
-
-                
-            
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q06">
-            
-            
-            <h3 id="a03-q06-label">Question 6 — Un pré de 1,5 ha a un rendement de 7 t/ha. Combien de tonnes de foin ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a03-q06-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a03-q06-calcul" data-answer-id="a03_q06_calcul" data-answer-role="calcul" data-required="false" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a03-q06">🎯 Résultat <span>un nombre seulement, en t</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a03-q06" data-answer-id="a03_q06" data-required="false" aria-labelledby="a03-q06-label"><span class="cours-resultat-unite">t</span></span>
-                </div>
-
-                
-            
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q07">
-            
-            
-            <h3 id="a03-q07-label">Question 7 — Il faut 30 t de foin avec un rendement de 7,5 t/ha. Quelle surface faucher ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a03-q07-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a03-q07-calcul" data-answer-id="a03_q07_calcul" data-answer-role="calcul" data-required="false" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a03-q07">🎯 Résultat <span>un nombre seulement, en ha</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a03-q07" data-answer-id="a03_q07" data-required="false" aria-labelledby="a03-q07-label"><span class="cours-resultat-unite">ha</span></span>
-                </div>
-
-                
-            
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q08">
-            
-            
-            <h3 id="a03-q08-label">Question 8 — Pré C : 22 t sur 4 ha. Pré D : 17 t sur 3 ha. Quel pré a le meilleur rendement ? Donne les deux rendements.</h3>
-            
-
-            
-            
-                <textarea id="a03-q08" data-answer-id="a03_q08" data-required="false" aria-labelledby="a03-q08-label" rows="4" placeholder="Écris ta réponse ici..."></textarea>
-
-                
-            
-            
-            
-        </div>
-        
-        
-        <nav class="course-mission-controls" aria-label="Continuer dans la séance">
-            <a class="course-mission-back" href="#a02">← Étape précédente</a>
             <a class="course-mission-next" href="#course-summary">Faire le point <span aria-hidden="true">→</span></a>
         </nav>
     </article>
     
 </section>
 
-    </fieldset>
+    </div>
     
     <section class="course-final-step" id="course-final" data-course-step aria-label="Fin de la séance">
     <div class="course-mission-heading course-final-heading"><span class="course-mission-number">Fin de la séance</span><span class="course-step-counter" data-course-step-counter></span></div>
@@ -1141,17 +469,13 @@
 
 </section>
 
-    <div class="course-submit-panel">
-        <button type="button" id="course-submit" data-enabled="true" hidden disabled>J’ai terminé — remettre ma copie</button>
-        <p id="course-submit-status" role="status" aria-live="polite"></p>
-        <p><a href="/tifsec-test-eleves/eleve/">Retour à mon espace et à la séance suivante</a></p>
-    </div>
+    <p class="course-lesson-only-end">Le cours est terminé. Fais maintenant les exercices de ta fiche papier, et reviens ici si tu bloques. <a href="/tifsec-test-eleves/eleve/">Retour à mon espace</a></p>
     
-    <nav class="course-mission-controls course-final-controls" aria-label="Revenir dans la séance"><a class="course-mission-back" href="#a03">← Étape précédente</a></nav>
+    <nav class="course-mission-controls course-final-controls" aria-label="Revenir dans la séance"><a class="course-mission-back" href="#a02">← Étape précédente</a></nav>
     </section>
 </div></div>
 </div>
-<noscript><p>Active JavaScript pour charger ta copie et enregistrer tes réponses.</p></noscript>
+
 
 <script id="classes-data" type="application/json">
 {"college":{"nom":"Collège","classes":[{"id":"5e","nom":"5e","matieres":["techno"]},{"id":"4e","nom":"4e","matieres":["techno"]},{"id":"3e","nom":"3e","matieres":["techno"]}]},"mfr":{"nom":"MFR","classes":[{"id":"4e","nom":"4e MFR","matieres":["tim"]},{"id":"3e","nom":"3e MFR","matieres":["tim"]},{"id":"cap1","nom":"CAPa 1","matieres":["tim"]},{"id":"cap2","nom":"CAPa 2","matieres":["tim"]},{"id":"2de","nom":"2de Pro","matieres":["tim","maths"]},{"id":"1re","nom":"Bac Pro 1","matieres":["tim","maths"]},{"id":"term","nom":"Bac Pro 2","matieres":["tim","maths"]},{"id":"bts1","nom":"BTSA ACS'AGRI 1","matieres":["tim"]},{"id":"bts2","nom":"BTSA ACS'AGRI 2","matieres":["tim"]}]}}
@@ -1159,11 +483,10 @@
 <script src="/tifsec-test-eleves/assets/vendor/supabase/supabase-2.118.0.js" integrity="sha384-UagCvVPT5XXA0Hx+nJYUAGBFseHT9zBgpJMSebsAxl9lciTwbT+39j5VfRjdP5Tp"></script>
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-shell.js"></script>
-<script type="module" src="/tifsec-test-eleves/assets/js/cours/nombre-seulement.js?v=20261125-calcul"></script>
-<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-work.js"></script>
+
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-steps.js?v=20261029-steps-1"></script>
-<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-progress.js"></script>
+
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-paper-version.js?v=20261022-paper-tab-1"></script>
 
 

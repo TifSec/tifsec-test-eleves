@@ -45,7 +45,7 @@
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/eleve/student-header.css?v=20261022-shop-effects-2">
     
     
-    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-activites.css?v=20261125-calcul">
+    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-activites.css?v=20261217-cours">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-layout.css?v=20261029-mission-1">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-paper-version.css?v=20261217-traces">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-sauvegarde.css">
@@ -97,13 +97,13 @@
 
 
 
-<div id="course-work" data-etablissement="mfr" data-matiere="maths" data-classe="1re" data-seance="S07" data-saving-enabled="true" data-acces-libre="true" data-collaboration-enabled="true">
+<div id="course-work" data-etablissement="mfr" data-matiere="maths" data-classe="1re" data-seance="S07" data-saving-enabled="false" data-acces-libre="true" data-collaboration-enabled="false">
     <div class="course-save-panel course-toolbar">
         <p id="course-identity" hidden></p>
-        <p id="course-save-status" role="status" aria-live="polite">Préparation de la séance…</p>
+        <p id="course-save-status" role="status" aria-live="polite">Le cours se lit ici. Les exercices sont sur ta fiche papier.</p>
         <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-paper-toggle">Version papier</button><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
     </div>
-    <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="true">
+    <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="false">
         <div class="course-group-heading"><h2 id="course-group-heading" tabindex="-1">Travailler ensemble</h2><button type="button" id="course-group-close">Revenir au cours</button></div>
         <p id="group-status" role="status">Les groupes sont propres à chaque séance. Connecte-toi avec ton compte élève pour choisir ta copie.</p>
         <div id="group-controls" hidden>
@@ -121,10 +121,8 @@
 
 <div class="course-columns">
     <aside class="course-navigation" aria-label="Étapes de la séance">
-        <h2>Ma progression</h2><p id="course-progress-label" role="status">Chargement de la copie…</p>
-        <progress id="course-progress" max="1" value="0" aria-labelledby="course-progress-label"></progress>
-        <p class="course-progress-help">Réponses remplies, pas forcément justes.</p>
-        <details class="course-step-list" id="course-step-list" open><summary>Étapes de la séance</summary><nav><ol><li><a href="#course-intro">Comprendre l’objectif</a></li><li><a href="#a01">Partie 1 — Calculs, fractions et pourcentages</a></li><li><a href="#a02">Partie 2 — Évolutions</a></li><li><a href="#a03">Partie 3 — La facture</a></li><li><a href="#a04">Partie 4 — Rendements, unités et doses</a></li><li><a href="#course-summary">À retenir</a></li></ol></nav></details>
+        <h2>Sommaire du cours</h2>
+        <details class="course-step-list" id="course-step-list" open><summary>Parties du cours</summary><nav><ol><li><a href="#course-intro">Comprendre l’objectif</a></li><li><a href="#a01">Partie 1 — Calcul mental : les bonnes astuces</a></li><li><a href="#a02">Partie 2 — Proportions et pourcentages (séances 2 et 5)</a></li><li><a href="#a03">Partie 3 — Évolutions (séance 3)</a></li><li><a href="#a04">Partie 4 — La facture (séance 4)</a></li><li><a href="#a05">Partie 5 — Rendements, unités et doses (séances 5 et 6)</a></li><li><a href="#course-summary">À retenir</a></li></ol></nav></details>
     </aside>
 
 <div class="course-reading">
@@ -135,7 +133,7 @@
     
     
     
-    <div class="course-title-strip"><span class="course-title-kicker">Ta mission du jour</span><span class="course-title-context">Mathématiques · Bac Pro 1 · S07</span></div>
+    <div class="course-title-strip"><span class="course-title-kicker">Le cours</span><span class="course-title-context">Mathématiques · Bac Pro 1 · S07</span></div>
     <h1>Séance 7 : Évaluation 1 — Calculs professionnels</h1>
     
 
@@ -149,8 +147,8 @@
 
     
     <section class="course-info-card cours-problematique">
-        <h2>Le problème à résoudre</h2>
-        <p>Sais-tu refaire seul les calculs professionnels vus depuis le début de l’année ?</p>
+        <h2>La question du cours</h2>
+        <p>Que faut-il savoir pour réussir l’évaluation sur les calculs professionnels ?</p>
     </section>
     
 
@@ -187,7 +185,7 @@
     </section>
     
 
-    <section class="course-info-card course-info-why"><h2>Pourquoi cette séance ?</h2><div class="course-info-why-text"><p>Évaluation : 20 exercices, 1 point chacun. Calculatrice autorisée, pas d’aide.</p><p>Écris tes calculs sur ta feuille.</p></div></section>
+    <section class="course-info-card course-info-why"><h2>Pourquoi cette séance ?</h2><div class="course-info-why-text"><p>Cette page est ta fiche de révision. L’évaluation se fait sur papier : une partie de calcul mental, puis des problèmes avec la calculatrice.</p><p>Relis chaque partie, refais l’exemple sans regarder, puis retourne voir la séance indiquée si tu bloques.</p></div></section>
     
     
     
@@ -197,7 +195,7 @@
     
     
     
-    <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">J’ai compris l’objectif : commencer la première mission <span aria-hidden="true">→</span></a></nav>
+    <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">Commencer le cours <span aria-hidden="true">→</span></a></nav>
 </header>
 
 <section id="course-paper-version" class="course-paper-version" hidden aria-labelledby="course-paper-title">
@@ -298,147 +296,35 @@
     </article>
 </section>
 
-    <fieldset id="course-answers" class="course-answer-fields" disabled>
-        <legend>Réponses aux activités</legend>
+    <div id="course-answers" class="course-lesson-only">
         <!-- ========== ACTIVITÉS ET QUESTIONS ========== -->
 
 <section class="cours-activites">
     
     <article class="cours-activite" id="a01" data-course-step>
-        <div class="course-mission-heading"><span class="course-mission-number">Mission 1</span><span class="course-step-counter" data-course-step-counter></span><span class="course-mission-status" data-course-mission-status data-state="todo" aria-live="polite">À commencer</span></div>
-        <h2>Partie 1 — Calculs, fractions et pourcentages</h2>
+        <div class="course-mission-heading"><span class="course-mission-number">Partie 1</span><span class="course-step-counter" data-course-step-counter></span></div>
+        <h2>Partie 1 — Calcul mental : les bonnes astuces</h2>
         
         
-        <div class="course-mission-goal"><strong>Ta mission</strong><p>Fais les exercices dans l’ordre. Écris tes calculs sur ta feuille.</p></div>
+        
         
         
 
         
-<h4>Exercices</h4>
+<aside class="cours-encadre cours-encadre-retenir"><h3>À savoir</h3><p>Cherche un nombre rond tout proche, puis corrige.</p></aside>
+    
+
+<aside class="cours-encadre cours-encadre-exemple"><h3>Exemple corrigé</h3><p>S’entraîner sans calculatrice.</p><ul><li>25 × 12 = 100 × 3 = 300 (25, c’est le quart de 100).</li><li>6 × 99 = 600 − 6 = 594.</li><li>15 % de 40 = 4 + 2 = 6 (10 %, puis la moitié).</li></ul></aside>
+    
+
+<aside class="cours-encadre cours-encadre-astuce"><h3>Astuces</h3><ul><li>10 % : divise par 10. 5 % : la moitié de 10 %. 20 % : le double. 25 % : divise par 4.</li><li>Respecte les priorités, même de tête : × et ÷ avant + et −.</li></ul></aside>
+    
+
+<aside class="cours-encadre cours-encadre-attention"><h3>L’erreur à éviter</h3><p>Chercher à poser l’opération dans sa tête. Décompose plutôt les nombres.</p></aside>
     
 
 
         
-        
-        <div class="cours-question" data-question="q01">
-            <p class="course-learning-label">À toi d’essayer avec les questions</p>
-            
-            <h3 id="a01-q01-label">Question 1 — Exercice 1 — Calcule 4 + 6 × 3.</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a01-q01-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a01-q01-calcul" data-answer-id="a01_q01_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a01-q01">🎯 Résultat <span>un nombre seulement</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a01-q01" data-answer-id="a01_q01" data-required="true" aria-labelledby="a01-q01-label"></span>
-                </div>
-
-                
-            
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q02">
-            
-            
-            <h3 id="a01-q02-label">Question 2 — Exercice 2 — Calcule 3/5 de 45 kg.</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a01-q02-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a01-q02-calcul" data-answer-id="a01_q02_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a01-q02">🎯 Résultat <span>un nombre seulement, en kg</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a01-q02" data-answer-id="a01_q02" data-required="true" aria-labelledby="a01-q02-label"><span class="cours-resultat-unite">kg</span></span>
-                </div>
-
-                
-            
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q03">
-            
-            
-            <h3 id="a01-q03-label">Question 3 — Exercice 3 — Écris 7/20 en pourcentage.</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a01-q03-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a01-q03-calcul" data-answer-id="a01_q03_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a01-q03">🎯 Résultat <span>un nombre seulement, en %</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a01-q03" data-answer-id="a01_q03" data-required="true" aria-labelledby="a01-q03-label"><span class="cours-resultat-unite">%</span></span>
-                </div>
-
-                
-            
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q04">
-            
-            
-            <h3 id="a01-q04-label">Question 4 — Exercice 4 — Calcule 15 % de 420 €.</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a01-q04-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a01-q04-calcul" data-answer-id="a01_q04_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a01-q04">🎯 Résultat <span>un nombre seulement, en €</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a01-q04" data-answer-id="a01_q04" data-required="true" aria-labelledby="a01-q04-label"><span class="cours-resultat-unite">€</span></span>
-                </div>
-
-                
-            
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q05">
-            
-            
-            <h3 id="a01-q05-label">Question 5 — Exercice 5 — 12 réussites sur 16 candidats : taux de réussite en % ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a01-q05-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a01-q05-calcul" data-answer-id="a01_q05_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a01-q05">🎯 Résultat <span>un nombre seulement, en %</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a01-q05" data-answer-id="a01_q05" data-required="true" aria-labelledby="a01-q05-label"><span class="cours-resultat-unite">%</span></span>
-                </div>
-
-                
-            
-            
-            
-        </div>
         
         
         <nav class="course-mission-controls" aria-label="Continuer dans la séance">
@@ -448,140 +334,29 @@
     </article>
     
     <article class="cours-activite" id="a02" data-course-step>
-        <div class="course-mission-heading"><span class="course-mission-number">Mission 2</span><span class="course-step-counter" data-course-step-counter></span><span class="course-mission-status" data-course-mission-status data-state="todo" aria-live="polite">À commencer</span></div>
-        <h2>Partie 2 — Évolutions</h2>
+        <div class="course-mission-heading"><span class="course-mission-number">Partie 2</span><span class="course-step-counter" data-course-step-counter></span></div>
+        <h2>Partie 2 — Proportions et pourcentages (séances 2 et 5)</h2>
         
         
-        <div class="course-mission-goal"><strong>Ta mission</strong><p>Fais les exercices dans l’ordre. Écris tes calculs sur ta feuille.</p></div>
+        
         
         
 
         
-<h4>Exercices</h4>
+<aside class="cours-encadre cours-encadre-retenir"><h3>À savoir</h3><p>Taux = partie ÷ total. Partie = total × taux.</p></aside>
+    
+
+<aside class="cours-encadre cours-encadre-exemple"><h3>Exemple corrigé</h3><p>Deux groupes : 9 reçus sur 10, puis 24 sur 40.</p><ul><li>On additionne les reçus et les candidats : 33 sur 50.</li><li>33 ÷ 50 = 0,66 : le taux global est de 66 %.</li></ul></aside>
+    
+
+<aside class="cours-encadre cours-encadre-astuce"><h3>Astuces</h3><ul><li>Pour une fraction d’une quantité : divise par le bas, multiplie par le haut.</li><li>Pour une part d’une part, multiplie les proportions.</li></ul></aside>
+    
+
+<aside class="cours-encadre cours-encadre-attention"><h3>L’erreur à éviter</h3><p>Faire la moyenne des deux taux : (90 + 60) ÷ 2 = 75 %, faux, car les groupes n’ont pas la même taille.</p></aside>
     
 
 
         
-        
-        <div class="cours-question" data-question="q01">
-            <p class="course-learning-label">À toi d’essayer avec les questions</p>
-            
-            <h3 id="a02-q01-label">Question 1 — Exercice 6 — Coefficient multiplicateur d’une hausse de 8 % ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a02-q01-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a02-q01-calcul" data-answer-id="a02_q01_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a02-q01">🎯 Résultat <span>un nombre seulement</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a02-q01" data-answer-id="a02_q01" data-required="true" aria-labelledby="a02-q01-label"></span>
-                </div>
-
-                
-            
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q02">
-            
-            
-            <h3 id="a02-q02-label">Question 2 — Exercice 7 — Un prix de 250 € baisse de 12 %. Nouveau prix ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a02-q02-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a02-q02-calcul" data-answer-id="a02_q02_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a02-q02">🎯 Résultat <span>un nombre seulement, en €</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a02-q02" data-answer-id="a02_q02" data-required="true" aria-labelledby="a02-q02-label"><span class="cours-resultat-unite">€</span></span>
-                </div>
-
-                
-            
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q03">
-            
-            
-            <h3 id="a02-q03-label">Question 3 — Exercice 8 — Un prix de 200 € augmente de 10 % puis de 5 %. Prix final ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a02-q03-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a02-q03-calcul" data-answer-id="a02_q03_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a02-q03">🎯 Résultat <span>un nombre seulement, en €</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a02-q03" data-answer-id="a02_q03" data-required="true" aria-labelledby="a02-q03-label"><span class="cours-resultat-unite">€</span></span>
-                </div>
-
-                
-            
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q04">
-            
-            
-            <h3 id="a02-q04-label">Question 4 — Exercice 9 — Taux d’évolution global de +10 % puis +5 %, en % ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a02-q04-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a02-q04-calcul" data-answer-id="a02_q04_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a02-q04">🎯 Résultat <span>un nombre seulement, en %</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a02-q04" data-answer-id="a02_q04" data-required="true" aria-labelledby="a02-q04-label"><span class="cours-resultat-unite">%</span></span>
-                </div>
-
-                
-            
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q05">
-            
-            
-            <h3 id="a02-q05-label">Question 5 — Exercice 10 — Un prix passe de 160 € à 136 €. Taux d’évolution en % ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a02-q05-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a02-q05-calcul" data-answer-id="a02_q05_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a02-q05">🎯 Résultat <span>un nombre seulement, en %</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a02-q05" data-answer-id="a02_q05" data-required="true" aria-labelledby="a02-q05-label"><span class="cours-resultat-unite">%</span></span>
-                </div>
-
-                
-            
-            
-            
-        </div>
         
         
         <nav class="course-mission-controls" aria-label="Continuer dans la séance">
@@ -591,140 +366,29 @@
     </article>
     
     <article class="cours-activite" id="a03" data-course-step>
-        <div class="course-mission-heading"><span class="course-mission-number">Mission 3</span><span class="course-step-counter" data-course-step-counter></span><span class="course-mission-status" data-course-mission-status data-state="todo" aria-live="polite">À commencer</span></div>
-        <h2>Partie 3 — La facture</h2>
+        <div class="course-mission-heading"><span class="course-mission-number">Partie 3</span><span class="course-step-counter" data-course-step-counter></span></div>
+        <h2>Partie 3 — Évolutions (séance 3)</h2>
         
         
-        <div class="course-mission-goal"><strong>Ta mission</strong><p>Fais les exercices dans l’ordre. Écris tes calculs sur ta feuille.</p></div>
+        
         
         
 
         
-<h4>Exercices</h4>
+<aside class="cours-encadre cours-encadre-retenir"><h3>À savoir</h3><p>+ t % : × (1 + t/100). − t % : × (1 − t/100). Évolutions successives : on multiplie les coefficients.</p></aside>
+    
+
+<aside class="cours-encadre cours-encadre-exemple"><h3>Exemple corrigé</h3><p>Un prix baisse de 30 %, puis augmente de 10 %.</p><ul><li>0,7 × 1,1 = 0,77 : le prix a baissé de 23 %.</li><li>Retrouver un ancien prix : 84 € après 30 % de remise, c’est 84 ÷ 0,7 = 120 €.</li></ul></aside>
+    
+
+<aside class="cours-encadre cours-encadre-astuce"><h3>Astuces</h3><ul><li>Écris le coefficient avant toute chose.</li><li>Prix après : on multiplie. Prix avant : on divise.</li></ul></aside>
+    
+
+<aside class="cours-encadre cours-encadre-attention"><h3>L’erreur à éviter</h3><p>Additionner ou soustraire des pourcentages successifs.</p></aside>
     
 
 
         
-        
-        <div class="cours-question" data-question="q01">
-            <p class="course-learning-label">À toi d’essayer avec les questions</p>
-            
-            <h3 id="a03-q01-label">Question 1 — Exercice 11 — 3 filets à 45 € HT : montant HT ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a03-q01-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a03-q01-calcul" data-answer-id="a03_q01_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a03-q01">🎯 Résultat <span>un nombre seulement, en €</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a03-q01" data-answer-id="a03_q01" data-required="true" aria-labelledby="a03-q01-label"><span class="cours-resultat-unite">€</span></span>
-                </div>
-
-                
-            
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q02">
-            
-            
-            <h3 id="a03-q02-label">Question 2 — Exercice 12 — Remise de 10 % sur 135 € HT : montant après remise ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a03-q02-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a03-q02-calcul" data-answer-id="a03_q02_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a03-q02">🎯 Résultat <span>un nombre seulement, en €</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a03-q02" data-answer-id="a03_q02" data-required="true" aria-labelledby="a03-q02-label"><span class="cours-resultat-unite">€</span></span>
-                </div>
-
-                
-            
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q03">
-            
-            
-            <h3 id="a03-q03-label">Question 3 — Exercice 13 — TVA 20 % sur 121,50 € HT : montant TTC ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a03-q03-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a03-q03-calcul" data-answer-id="a03_q03_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a03-q03">🎯 Résultat <span>un nombre seulement, en €</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a03-q03" data-answer-id="a03_q03" data-required="true" aria-labelledby="a03-q03-label"><span class="cours-resultat-unite">€</span></span>
-                </div>
-
-                
-            
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q04">
-            
-            
-            <h3 id="a03-q04-label">Question 4 — Exercice 14 — Une selle coûte 1 440 € TTC (TVA 20 %). Prix HT ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a03-q04-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a03-q04-calcul" data-answer-id="a03_q04_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a03-q04">🎯 Résultat <span>un nombre seulement, en €</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a03-q04" data-answer-id="a03_q04" data-required="true" aria-labelledby="a03-q04-label"><span class="cours-resultat-unite">€</span></span>
-                </div>
-
-                
-            
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q05">
-            
-            
-            <h3 id="a03-q05-label">Question 5 — Exercice 15 — Montant de la TVA de cette selle ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a03-q05-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a03-q05-calcul" data-answer-id="a03_q05_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a03-q05">🎯 Résultat <span>un nombre seulement, en €</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a03-q05" data-answer-id="a03_q05" data-required="true" aria-labelledby="a03-q05-label"><span class="cours-resultat-unite">€</span></span>
-                </div>
-
-                
-            
-            
-            
-        </div>
         
         
         <nav class="course-mission-controls" aria-label="Continuer dans la séance">
@@ -734,151 +398,72 @@
     </article>
     
     <article class="cours-activite" id="a04" data-course-step>
-        <div class="course-mission-heading"><span class="course-mission-number">Mission 4</span><span class="course-step-counter" data-course-step-counter></span><span class="course-mission-status" data-course-mission-status data-state="todo" aria-live="polite">À commencer</span></div>
-        <h2>Partie 4 — Rendements, unités et doses</h2>
+        <div class="course-mission-heading"><span class="course-mission-number">Partie 4</span><span class="course-step-counter" data-course-step-counter></span></div>
+        <h2>Partie 4 — La facture (séance 4)</h2>
         
         
-        <div class="course-mission-goal"><strong>Ta mission</strong><p>Fais les exercices dans l’ordre. Écris tes calculs sur ta feuille.</p></div>
+        
         
         
 
         
-<h4>Exercices</h4>
+<aside class="cours-encadre cours-encadre-retenir"><h3>À savoir</h3><p>TTC = HT × 1,2. HT = TTC ÷ 1,2. TVA = TTC − HT.</p></aside>
+    
+
+<aside class="cours-encadre cours-encadre-exemple"><h3>Exemple corrigé</h3><p>250 € HT, remise de 20 %, TVA à 20 %.</p><ul><li>250 × 0,8 = 200 € HT après remise.</li><li>200 × 1,2 = 240 € TTC, dont 40 € de TVA.</li></ul></aside>
+    
+
+<aside class="cours-encadre cours-encadre-astuce"><h3>Astuces</h3><ul><li>Ordre à retenir : total HT, remise, TVA.</li><li>Du TTC au HT : divise par 1,2.</li></ul></aside>
+    
+
+<aside class="cours-encadre cours-encadre-attention"><h3>L’erreur à éviter</h3><p>Croire que remise de 20 % et TVA de 20 % s’annulent.</p></aside>
     
 
 
         
         
-        <div class="cours-question" data-question="q01">
-            <p class="course-learning-label">À toi d’essayer avec les questions</p>
-            
-            <h3 id="a04-q01-label">Question 1 — Exercice 16 — 22 t de foin sur 4 ha : rendement en t/ha ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a04-q01-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a04-q01-calcul" data-answer-id="a04_q01_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a04-q01">🎯 Résultat <span>un nombre seulement, en t/ha</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a04-q01" data-answer-id="a04_q01" data-required="true" aria-labelledby="a04-q01-label"><span class="cours-resultat-unite">t/ha</span></span>
-                </div>
-
-                
-            
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q02">
-            
-            
-            <h3 id="a04-q02-label">Question 2 — Exercice 17 — Rendement 6 t/ha sur 3,5 ha : production en t ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a04-q02-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a04-q02-calcul" data-answer-id="a04_q02_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a04-q02">🎯 Résultat <span>un nombre seulement, en t</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a04-q02" data-answer-id="a04_q02" data-required="true" aria-labelledby="a04-q02-label"><span class="cours-resultat-unite">t</span></span>
-                </div>
-
-                
-            
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q03">
-            
-            
-            <h3 id="a04-q03-label">Question 3 — Exercice 18 — Convertis 1,8 g en mg.</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a04-q03-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a04-q03-calcul" data-answer-id="a04_q03_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a04-q03">🎯 Résultat <span>un nombre seulement, en mg</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a04-q03" data-answer-id="a04_q03" data-required="true" aria-labelledby="a04-q03-label"><span class="cours-resultat-unite">mg</span></span>
-                </div>
-
-                
-            
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q04">
-            
-            
-            <h3 id="a04-q04-label">Question 4 — Exercice 19 — Dose fictive 4 mg/kg pour un cheval de 525 kg : dose en mg ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a04-q04-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a04-q04-calcul" data-answer-id="a04_q04_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a04-q04">🎯 Résultat <span>un nombre seulement, en mg</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a04-q04" data-answer-id="a04_q04" data-required="true" aria-labelledby="a04-q04-label"><span class="cours-resultat-unite">mg</span></span>
-                </div>
-
-                
-            
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q05">
-            
-            
-            <h3 id="a04-q05-label">Question 5 — Exercice 20 — Écris 0,000 6 = 6 × 10ⁿ : que vaut n ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a04-q05-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a04-q05-calcul" data-answer-id="a04_q05_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a04-q05">🎯 Résultat <span>un nombre seulement</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a04-q05" data-answer-id="a04_q05" data-required="true" aria-labelledby="a04-q05-label"></span>
-                </div>
-
-                
-            
-            
-            
-        </div>
-        
         
         <nav class="course-mission-controls" aria-label="Continuer dans la séance">
             <a class="course-mission-back" href="#a03">← Étape précédente</a>
+            <a class="course-mission-next" href="#a05">Passer à l’étape suivante <span aria-hidden="true">→</span></a>
+        </nav>
+    </article>
+    
+    <article class="cours-activite" id="a05" data-course-step>
+        <div class="course-mission-heading"><span class="course-mission-number">Partie 5</span><span class="course-step-counter" data-course-step-counter></span></div>
+        <h2>Partie 5 — Rendements, unités et doses (séances 5 et 6)</h2>
+        
+        
+        
+        
+        
+
+        
+<aside class="cours-encadre cours-encadre-retenir"><h3>À savoir</h3><p>Dose = posologie × poids. Volume = dose ÷ concentration. Écriture scientifique : a × 10ⁿ avec 1 ≤ a &lt; 10.</p></aside>
+    
+
+<aside class="cours-encadre cours-encadre-exemple"><h3>Exemple corrigé</h3><p>Exemple fictif : 1,5 mg/kg pour une jument de 600 kg, produit à 45 mg/mL.</p><ul><li>Dose : 1,5 × 600 = 900 mg.</li><li>Volume : 900 ÷ 45 = 20 mL.</li></ul></aside>
+    
+
+<aside class="cours-encadre cours-encadre-astuce"><h3>Astuces</h3><ul><li>Rendement = production ÷ surface ; production = rendement × surface.</li><li>Convertis toutes les données dans la même unité avant de calculer.</li></ul></aside>
+    
+
+<aside class="cours-encadre cours-encadre-attention"><h3>L’erreur à éviter</h3><p>Oublier de convertir : 1 L = 1 000 mL, 1 g = 1 000 mg.</p></aside>
+    
+
+
+        
+        
+        
+        <nav class="course-mission-controls" aria-label="Continuer dans la séance">
+            <a class="course-mission-back" href="#a04">← Étape précédente</a>
             <a class="course-mission-next" href="#course-summary">Faire le point <span aria-hidden="true">→</span></a>
         </nav>
     </article>
     
 </section>
 
-    </fieldset>
+    </div>
     
     <section class="course-final-step" id="course-final" data-course-step aria-label="Fin de la séance">
     <div class="course-mission-heading course-final-heading"><span class="course-mission-number">Fin de la séance</span><span class="course-step-counter" data-course-step-counter></span></div>
@@ -894,17 +479,13 @@
 
 </section>
 
-    <div class="course-submit-panel">
-        <button type="button" id="course-submit" data-enabled="true" hidden disabled>J’ai terminé — remettre ma copie</button>
-        <p id="course-submit-status" role="status" aria-live="polite"></p>
-        <p><a href="/tifsec-test-eleves/eleve/">Retour à mon espace et à la séance suivante</a></p>
-    </div>
+    <p class="course-lesson-only-end">Le cours est terminé. Fais maintenant les exercices de ta fiche papier, et reviens ici si tu bloques. <a href="/tifsec-test-eleves/eleve/">Retour à mon espace</a></p>
     
-    <nav class="course-mission-controls course-final-controls" aria-label="Revenir dans la séance"><a class="course-mission-back" href="#a04">← Étape précédente</a></nav>
+    <nav class="course-mission-controls course-final-controls" aria-label="Revenir dans la séance"><a class="course-mission-back" href="#a05">← Étape précédente</a></nav>
     </section>
 </div></div>
 </div>
-<noscript><p>Active JavaScript pour charger ta copie et enregistrer tes réponses.</p></noscript>
+
 
 <script id="classes-data" type="application/json">
 {"college":{"nom":"Collège","classes":[{"id":"5e","nom":"5e","matieres":["techno"]},{"id":"4e","nom":"4e","matieres":["techno"]},{"id":"3e","nom":"3e","matieres":["techno"]}]},"mfr":{"nom":"MFR","classes":[{"id":"4e","nom":"4e MFR","matieres":["tim"]},{"id":"3e","nom":"3e MFR","matieres":["tim"]},{"id":"cap1","nom":"CAPa 1","matieres":["tim"]},{"id":"cap2","nom":"CAPa 2","matieres":["tim"]},{"id":"2de","nom":"2de Pro","matieres":["tim","maths"]},{"id":"1re","nom":"Bac Pro 1","matieres":["tim","maths"]},{"id":"term","nom":"Bac Pro 2","matieres":["tim","maths"]},{"id":"bts1","nom":"BTSA ACS'AGRI 1","matieres":["tim"]},{"id":"bts2","nom":"BTSA ACS'AGRI 2","matieres":["tim"]}]}}
@@ -912,11 +493,10 @@
 <script src="/tifsec-test-eleves/assets/vendor/supabase/supabase-2.118.0.js" integrity="sha384-UagCvVPT5XXA0Hx+nJYUAGBFseHT9zBgpJMSebsAxl9lciTwbT+39j5VfRjdP5Tp"></script>
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-shell.js"></script>
-<script type="module" src="/tifsec-test-eleves/assets/js/cours/nombre-seulement.js?v=20261125-calcul"></script>
-<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-work.js"></script>
+
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-steps.js?v=20261029-steps-1"></script>
-<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-progress.js"></script>
+
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-paper-version.js?v=20261022-paper-tab-1"></script>
 
 

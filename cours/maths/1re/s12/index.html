@@ -45,7 +45,7 @@
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/eleve/student-header.css?v=20261022-shop-effects-2">
     
     
-    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-activites.css?v=20261125-calcul">
+    <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-activites.css?v=20261217-cours">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-layout.css?v=20261029-mission-1">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/course-paper-version.css?v=20261217-traces">
     <link rel="stylesheet" href="/tifsec-test-eleves/assets/css/cours/cours-sauvegarde.css">
@@ -97,13 +97,13 @@
 
 
 
-<div id="course-work" data-etablissement="mfr" data-matiere="maths" data-classe="1re" data-seance="S12" data-saving-enabled="true" data-acces-libre="true" data-collaboration-enabled="true">
+<div id="course-work" data-etablissement="mfr" data-matiere="maths" data-classe="1re" data-seance="S12" data-saving-enabled="false" data-acces-libre="true" data-collaboration-enabled="false">
     <div class="course-save-panel course-toolbar">
         <p id="course-identity" hidden></p>
-        <p id="course-save-status" role="status" aria-live="polite">Préparation de la séance…</p>
+        <p id="course-save-status" role="status" aria-live="polite">Le cours se lit ici. Les exercices sont sur ta fiche papier.</p>
         <div class="course-toolbar-actions"><span id="course-copy-kind" hidden></span><button type="button" id="course-paper-toggle">Version papier</button><button type="button" id="course-group-toggle" aria-expanded="false" aria-controls="course-collaboration" hidden>Travailler ensemble</button><button type="button" id="course-retry" hidden>Réessayer</button><button type="button" id="course-reload" hidden>Recharger la copie enregistrée</button></div>
     </div>
-    <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="true">
+    <section id="course-collaboration" class="collaboration-panel" hidden aria-labelledby="course-group-heading" data-enabled="false">
         <div class="course-group-heading"><h2 id="course-group-heading" tabindex="-1">Travailler ensemble</h2><button type="button" id="course-group-close">Revenir au cours</button></div>
         <p id="group-status" role="status">Les groupes sont propres à chaque séance. Connecte-toi avec ton compte élève pour choisir ta copie.</p>
         <div id="group-controls" hidden>
@@ -121,10 +121,8 @@
 
 <div class="course-columns">
     <aside class="course-navigation" aria-label="Étapes de la séance">
-        <h2>Ma progression</h2><p id="course-progress-label" role="status">Chargement de la copie…</p>
-        <progress id="course-progress" max="1" value="0" aria-labelledby="course-progress-label"></progress>
-        <p class="course-progress-help">Réponses remplies, pas forcément justes.</p>
-        <details class="course-step-list" id="course-step-list" open><summary>Étapes de la séance</summary><nav><ol><li><a href="#course-intro">Comprendre l’objectif</a></li><li><a href="#a01">Partie 1 — Lire et compléter un tableau croisé</a></li><li><a href="#a02">Partie 2 — Fréquences sur l’effectif total</a></li><li><a href="#a03">Partie 3 — Fréquences conditionnelles</a></li><li><a href="#a05">Partie 4 — Géométrie : le volume d’un cylindre</a></li><li><a href="#a04">Encore des exercices (si tu as fini) — facultatif</a></li><li><a href="#course-summary">À retenir</a></li></ol></nav></details>
+        <h2>Sommaire du cours</h2>
+        <details class="course-step-list" id="course-step-list" open><summary>Parties du cours</summary><nav><ol><li><a href="#course-intro">Comprendre l’objectif</a></li><li><a href="#a01">Partie 1 — Lire et compléter un tableau croisé</a></li><li><a href="#a02">Partie 2 — Fréquences sur l’effectif total</a></li><li><a href="#a03">Partie 3 — Fréquences conditionnelles</a></li><li><a href="#a05">Partie 4 — Géométrie : le volume d’un cylindre</a></li><li><a href="#course-summary">À retenir</a></li></ol></nav></details>
     </aside>
 
 <div class="course-reading">
@@ -135,7 +133,7 @@
     
     
     
-    <div class="course-title-strip"><span class="course-title-kicker">Ta mission du jour</span><span class="course-title-context">Mathématiques · Bac Pro 1 · S12</span></div>
+    <div class="course-title-strip"><span class="course-title-kicker">Le cours</span><span class="course-title-context">Mathématiques · Bac Pro 1 · S12</span></div>
     <h1>Séance 12 : Tableau croisé et fréquences conditionnelles</h1>
     
 
@@ -149,7 +147,7 @@
 
     
     <section class="course-info-card cours-problematique">
-        <h2>Le problème à résoudre</h2>
+        <h2>La question du cours</h2>
         <p>Comment lire un tableau à deux caractères et calculer une fréquence « parmi » un groupe ?</p>
     </section>
     
@@ -189,7 +187,7 @@
     </section>
     
 
-    <section class="course-info-card course-info-why"><h2>Pourquoi cette séance ?</h2><div class="course-info-why-text"><p>Aujourd’hui, trois notions : lire et compléter un tableau croisé, les fréquences sur le total, les fréquences conditionnelles.</p><p>Pour chacune : la notion, la méthode, pourquoi ça marche, un exemple au tableau, puis beaucoup d’exercices.</p></div></section>
+    <section class="course-info-card course-info-why"><h2>Pourquoi cette séance ?</h2><div class="course-info-why-text"><p>Aujourd’hui, trois notions : lire et compléter un tableau croisé, les fréquences sur le total, les fréquences conditionnelles.</p><p>En plus : géométrie, le volume d’un cylindre.</p><p>Pour chaque partie : la notion, la règle, la méthode, un exemple corrigé, des astuces et l’erreur à éviter.</p><p>Les exercices sont sur ta fiche papier (bouton « Version papier » en haut de la page). Garde ce cours ouvert pour t’aider.</p></div></section>
     
     
     
@@ -199,7 +197,7 @@
     
     
     
-    <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">J’ai compris l’objectif : commencer la première mission <span aria-hidden="true">→</span></a></nav>
+    <nav class="course-mission-controls course-intro-controls" aria-label="Commencer la séance"><a class="course-mission-next" href="#a01">Commencer le cours <span aria-hidden="true">→</span></a></nav>
 </header>
 
 <section id="course-paper-version" class="course-paper-version" hidden aria-labelledby="course-paper-title">
@@ -419,18 +417,17 @@
     </article>
 </section>
 
-    <fieldset id="course-answers" class="course-answer-fields" disabled>
-        <legend>Réponses aux activités</legend>
+    <div id="course-answers" class="course-lesson-only">
         <!-- ========== ACTIVITÉS ET QUESTIONS ========== -->
 
 <section class="cours-activites">
     
     <article class="cours-activite" id="a01" data-course-step>
-        <div class="course-mission-heading"><span class="course-mission-number">Mission 1</span><span class="course-step-counter" data-course-step-counter></span><span class="course-mission-status" data-course-mission-status data-state="todo" aria-live="polite">À commencer</span></div>
+        <div class="course-mission-heading"><span class="course-mission-number">Partie 1</span><span class="course-step-counter" data-course-step-counter></span></div>
         <h2>Partie 1 — Lire et compléter un tableau croisé</h2>
         
         
-        <div class="course-mission-goal"><strong>Ta mission</strong><p>Lis la notion et la méthode. On fait l’exemple ensemble au tableau. Ensuite, fais les exercices dans l’ordre : ils sont de plus en plus difficiles.</p></div>
+        
         
         
 
@@ -438,13 +435,13 @@
 <h4>La notion</h4>
     
 
-<p>Un tableau croisé répartit une population selon deux caractères à la fois (ici la discipline et l’âge).</p>
+<p>Un tableau croisé répartit une population selon deux caractères à la fois (par exemple le sexe et la vaccination).</p>
     
 
 <p>La dernière colonne et la dernière ligne donnent les totaux.</p>
     
 
-<p>À retenir : Total d’une ligne = somme de ses cases ; total d’une colonne = somme de ses cases ; la case en bas à droite = effectif total.</p>
+<aside class="cours-encadre cours-encadre-retenir"><h3>À retenir</h3><p>Total d’une ligne = somme de ses cases ; total d’une colonne = somme de ses cases ; la case en bas à droite = effectif total.</p></aside>
     
 
 <h4>Comment ça fonctionne</h4>
@@ -459,203 +456,32 @@
 <p>1. Ce que veut dire une case</p>
     
 
-<ul><li>La case CSO / moins de 18 ans vaut 30 : 30 cavaliers sont à la fois en CSO et mineurs.</li></ul>
+<ul><li>Dans l’exemple ci-dessous, la case « hongres / vaccinés » vaut 22 : 22 chevaux sont à la fois hongres et vaccinés.</li></ul>
     
 
 <p>2. Pourquoi le double contrôle</p>
     
 
-<ul><li>On compte les mêmes cavaliers, rangés par discipline ou par âge.</li><li>Les deux façons d’additionner doivent donc donner le même total.</li></ul>
+<ul><li>On compte les mêmes chevaux, rangés par ligne ou par colonne.</li><li>Les deux façons d’additionner doivent donc donner le même total.</li></ul>
     
 
-<h4>Exemple fait ensemble en classe</h4>
+<h4>Observe</h4>
     
 
-<p>Ton professeur fait l’exemple au tableau avec toi. Recopie-le dans ton cahier ou sur ta fiche papier.</p>
+<div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Vaccinés</th><th scope="col">Non vaccinés</th><th scope="col">Total</th></tr></thead><tbody><tr><td>Juments</td><td>14</td><td>6</td><td>20</td></tr><tr><td>Hongres</td><td>22</td><td>8</td><td>30</td></tr><tr><td>Total</td><td>36</td><td>14</td><td>50</td></tr></tbody></table></div>
     
 
-<h4>Exercices</h4>
+<aside class="cours-encadre cours-encadre-exemple"><h3>Exemple corrigé</h3><p>Une écurie de 50 chevaux (données fictives).</p><ul><li>La case « juments / vaccinés » vaut 14 : 14 chevaux sont à la fois juments et vaccinés.</li><li>Total des juments : 14 + 6 = 20. Total des vaccinés : 14 + 22 = 36.</li><li>Contrôle : 20 + 30 = 50 et 36 + 14 = 50.</li></ul></aside>
     
 
-<p>Cavaliers du club :</p>
+<aside class="cours-encadre cours-encadre-astuce"><h3>Astuces</h3><ul><li>Pour une case manquante, soustrais : total de la ligne − cases connues.</li><li>Calcule le grand total de deux façons : par les lignes et par les colonnes.</li></ul></aside>
     
 
-<div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Discipline</th><th scope="col">Moins de 18 ans</th><th scope="col">18 ans et plus</th><th scope="col">Total</th></tr></thead><tbody><tr><td>CSO</td><td>30</td><td>20</td><td></td></tr><tr><td>Dressage</td><td>10</td><td>15</td><td></td></tr><tr><td>Randonnée</td><td>5</td><td>20</td><td></td></tr><tr><td>Total</td><td></td><td></td><td></td></tr></tbody></table></div>
-    
-
-<p>Tableau croisé des cavaliers licenciés du club (données fictives). Les cases vides sont à calculer.</p>
+<aside class="cours-encadre cours-encadre-attention"><h3>L’erreur à éviter</h3><p>Lire la mauvaise ligne. Pose ta règle sous la ligne que tu lis.</p></aside>
     
 
 
         
-        
-        <div class="cours-question" data-question="q01">
-            <p class="course-learning-label">À toi d’essayer avec les questions</p>
-            
-            <h3 id="a01-q01-label">Question 1 — Série A — Combien de cavaliers de dressage ont 18 ans et plus ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a01-q01-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a01-q01-calcul" data-answer-id="a01_q01_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a01-q01">🎯 Résultat <span>un nombre seulement</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a01-q01" data-answer-id="a01_q01" data-required="true" aria-labelledby="a01-q01-label"></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>Ligne Dressage, colonne 18 ans et plus.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q02">
-            
-            
-            <h3 id="a01-q02-label">Question 2 — Total de la ligne CSO ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a01-q02-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a01-q02-calcul" data-answer-id="a01_q02_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a01-q02">🎯 Résultat <span>un nombre seulement</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a01-q02" data-answer-id="a01_q02" data-required="true" aria-labelledby="a01-q02-label"></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>30 + 20.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q03">
-            
-            
-            <h3 id="a01-q03-label">Question 3 — Total de la ligne Dressage ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a01-q03-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a01-q03-calcul" data-answer-id="a01_q03_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a01-q03">🎯 Résultat <span>un nombre seulement</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a01-q03" data-answer-id="a01_q03" data-required="true" aria-labelledby="a01-q03-label"></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>10 + 15.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q04">
-            
-            
-            <h3 id="a01-q04-label">Question 4 — Total de la ligne Randonnée ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a01-q04-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a01-q04-calcul" data-answer-id="a01_q04_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a01-q04">🎯 Résultat <span>un nombre seulement</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a01-q04" data-answer-id="a01_q04" data-required="true" aria-labelledby="a01-q04-label"></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>5 + 20.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q05">
-            
-            
-            <h3 id="a01-q05-label">Question 5 — Total de la colonne « moins de 18 ans » ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a01-q05-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a01-q05-calcul" data-answer-id="a01_q05_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a01-q05">🎯 Résultat <span>un nombre seulement</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a01-q05" data-answer-id="a01_q05" data-required="true" aria-labelledby="a01-q05-label"></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>30 + 10 + 5.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q06">
-            
-            
-            <h3 id="a01-q06-label">Question 6 — Total de la colonne « 18 ans et plus » ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a01-q06-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a01-q06-calcul" data-answer-id="a01_q06_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a01-q06">🎯 Résultat <span>un nombre seulement</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a01-q06" data-answer-id="a01_q06" data-required="true" aria-labelledby="a01-q06-label"></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>20 + 15 + 20.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q07">
-            
-            
-            <h3 id="a01-q07-label">Question 7 — Série B — Effectif total ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a01-q07-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a01-q07-calcul" data-answer-id="a01_q07_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a01-q07">🎯 Résultat <span>un nombre seulement</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a01-q07" data-answer-id="a01_q07" data-required="true" aria-labelledby="a01-q07-label"></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>45 + 55 (ou 50 + 25 + 25).</p></details>
-            
-            
-        </div>
         
         
         <nav class="course-mission-controls" aria-label="Continuer dans la séance">
@@ -665,11 +491,11 @@
     </article>
     
     <article class="cours-activite" id="a02" data-course-step>
-        <div class="course-mission-heading"><span class="course-mission-number">Mission 2</span><span class="course-step-counter" data-course-step-counter></span><span class="course-mission-status" data-course-mission-status data-state="todo" aria-live="polite">À commencer</span></div>
+        <div class="course-mission-heading"><span class="course-mission-number">Partie 2</span><span class="course-step-counter" data-course-step-counter></span></div>
         <h2>Partie 2 — Fréquences sur l’effectif total</h2>
         
-        <p class="course-transition"><strong>Pourquoi on change d’exercice ?</strong> Le tableau est complet. Deuxième notion : calculer des parts de tout le club.</p>
-        <div class="course-mission-goal"><strong>Ta mission</strong><p>Lis la notion et la méthode. On fait l’exemple ensemble au tableau. Ensuite, fais les exercices dans l’ordre : ils sont de plus en plus difficiles.</p></div>
+        
+        
         
         
 
@@ -683,13 +509,13 @@
 <p>Elle répond à : « quelle part de tout le club ? ».</p>
     
 
-<p>À retenir : Fréquence = case ÷ effectif total (× 100 pour un %).</p>
+<aside class="cours-encadre cours-encadre-retenir"><h3>À retenir</h3><p>Fréquence = case ÷ effectif total (× 100 pour un %).</p></aside>
     
 
 <h4>Comment ça fonctionne</h4>
     
 
-<ol><li>Repère la case (ou le total) demandé.</li><li>Divise par l’effectif total, ici 100.</li><li>Multiplie par 100 pour un pourcentage.</li></ol>
+<ol><li>Repère la case (ou le total) demandé.</li><li>Divise par l’effectif total.</li><li>Multiplie par 100 pour un pourcentage.</li></ol>
     
 
 <h4>Pourquoi ça marche</h4>
@@ -701,173 +527,29 @@
 <ul><li>La question porte sur tout le club : on compare à tout le monde.</li></ul>
     
 
-<p>2. Avec 100 cavaliers</p>
+<p>2. Quand l’effectif total est 100</p>
     
 
-<ul><li>Sur 100, le nombre de la case est directement le pourcentage : 15 cavaliers = 15 %.</li></ul>
+<ul><li>Le nombre de la case est directement le pourcentage : 15 cavaliers sur 100, c’est 15 %.</li></ul>
     
 
-<h4>Exemple fait ensemble en classe</h4>
+<h4>Observe</h4>
     
 
-<p>Ton professeur fait l’exemple au tableau avec toi. Recopie-le dans ton cahier ou sur ta fiche papier.</p>
+<div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Vaccinés</th><th scope="col">Non vaccinés</th><th scope="col">Total</th></tr></thead><tbody><tr><td>Juments</td><td>14</td><td>6</td><td>20</td></tr><tr><td>Hongres</td><td>22</td><td>8</td><td>30</td></tr><tr><td>Total</td><td>36</td><td>14</td><td>50</td></tr></tbody></table></div>
     
 
-<h4>Exercices</h4>
+<aside class="cours-encadre cours-encadre-exemple"><h3>Exemple corrigé</h3><p>Dans la même écurie : part des juments vaccinées ?</p><ul><li>On compare à toute l’écurie : 14 ÷ 50 = 0,28.</li><li>Les juments vaccinées représentent 28 % de l’écurie.</li></ul></aside>
     
 
-<p>Tableau complet :</p>
+<aside class="cours-encadre cours-encadre-astuce"><h3>Astuces</h3><ul><li>« De toute l’écurie », « de l’ensemble » : on divise par le grand total, en bas à droite.</li><li>Les cases du tableau sans les totaux, en pourcentage de l’effectif total, font ensemble 100 %.</li></ul></aside>
     
 
-<div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Discipline</th><th scope="col">Moins de 18 ans</th><th scope="col">18 ans et plus</th><th scope="col">Total</th></tr></thead><tbody><tr><td>CSO</td><td>30</td><td>20</td><td>50</td></tr><tr><td>Dressage</td><td>10</td><td>15</td><td>25</td></tr><tr><td>Randonnée</td><td>5</td><td>20</td><td>25</td></tr><tr><td>Total</td><td>45</td><td>55</td><td>100</td></tr></tbody></table></div>
+<aside class="cours-encadre cours-encadre-attention"><h3>L’erreur à éviter</h3><p>Diviser par le total de la ligne alors que la question porte sur tout le groupe.</p></aside>
     
 
 
         
-        
-        <div class="cours-question" data-question="q01">
-            <p class="course-learning-label">À toi d’essayer avec les questions</p>
-            
-            <h3 id="a02-q01-label">Question 1 — Série A — Part du club qui fait du dressage, en % ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a02-q01-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a02-q01-calcul" data-answer-id="a02_q01_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a02-q01">🎯 Résultat <span>un nombre seulement, en %</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a02-q01" data-answer-id="a02_q01" data-required="true" aria-labelledby="a02-q01-label"><span class="cours-resultat-unite">%</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>25 ÷ 100.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q02">
-            
-            
-            <h3 id="a02-q02-label">Question 2 — Part du club qui a moins de 18 ans, en % ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a02-q02-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a02-q02-calcul" data-answer-id="a02_q02_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a02-q02">🎯 Résultat <span>un nombre seulement, en %</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a02-q02" data-answer-id="a02_q02" data-required="true" aria-labelledby="a02-q02-label"><span class="cours-resultat-unite">%</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>45 ÷ 100.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q03">
-            
-            
-            <h3 id="a02-q03-label">Question 3 — Part du club : randonneurs de 18 ans et plus, en % ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a02-q03-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a02-q03-calcul" data-answer-id="a02_q03_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a02-q03">🎯 Résultat <span>un nombre seulement, en %</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a02-q03" data-answer-id="a02_q03" data-required="true" aria-labelledby="a02-q03-label"><span class="cours-resultat-unite">%</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>20 ÷ 100.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q04">
-            
-            
-            <h3 id="a02-q04-label">Question 4 — Part du club : cavaliers de dressage mineurs, en % ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a02-q04-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a02-q04-calcul" data-answer-id="a02_q04_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a02-q04">🎯 Résultat <span>un nombre seulement, en %</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a02-q04" data-answer-id="a02_q04" data-required="true" aria-labelledby="a02-q04-label"><span class="cours-resultat-unite">%</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>10 ÷ 100.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q05">
-            
-            
-            <h3 id="a02-q05-label">Question 5 — Série B — Autre club : 12 cavaliers de CSO sur 60 licenciés. Part du CSO, en % ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a02-q05-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a02-q05-calcul" data-answer-id="a02_q05_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a02-q05">🎯 Résultat <span>un nombre seulement, en %</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a02-q05" data-answer-id="a02_q05" data-required="true" aria-labelledby="a02-q05-label"><span class="cours-resultat-unite">%</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>12 ÷ 60 × 100.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q06">
-            
-            
-            <h3 id="a02-q06-label">Question 6 — Autre club : 27 mineurs sur 60. Part, en % ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a02-q06-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a02-q06-calcul" data-answer-id="a02_q06_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a02-q06">🎯 Résultat <span>un nombre seulement, en %</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a02-q06" data-answer-id="a02_q06" data-required="true" aria-labelledby="a02-q06-label"><span class="cours-resultat-unite">%</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>27 ÷ 60 × 100.</p></details>
-            
-            
-        </div>
         
         
         <nav class="course-mission-controls" aria-label="Continuer dans la séance">
@@ -877,11 +559,11 @@
     </article>
     
     <article class="cours-activite" id="a03" data-course-step>
-        <div class="course-mission-heading"><span class="course-mission-number">Mission 3</span><span class="course-step-counter" data-course-step-counter></span><span class="course-mission-status" data-course-mission-status data-state="todo" aria-live="polite">À commencer</span></div>
+        <div class="course-mission-heading"><span class="course-mission-number">Partie 3</span><span class="course-step-counter" data-course-step-counter></span></div>
         <h2>Partie 3 — Fréquences conditionnelles</h2>
         
-        <p class="course-transition"><strong>Pourquoi on change d’exercice ?</strong> Dernière notion : calculer une part à l’intérieur d’un groupe seulement.</p>
-        <div class="course-mission-goal"><strong>Ta mission</strong><p>Lis la notion et la méthode. On fait l’exemple ensemble au tableau. Ensuite, fais les exercices dans l’ordre : ils sont de plus en plus difficiles.</p></div>
+        
+        
         
         
 
@@ -895,7 +577,7 @@
 <p>On ne divise plus par l’effectif total, mais par le total du groupe.</p>
     
 
-<p>À retenir : « Parmi les … » : case ÷ total de la ligne ou de la colonne de ce groupe.</p>
+<aside class="cours-encadre cours-encadre-retenir"><h3>À retenir</h3><p>« Parmi les … » : case ÷ total de la ligne ou de la colonne de ce groupe.</p></aside>
     
 
 <h4>Comment ça fonctionne</h4>
@@ -910,184 +592,32 @@
 <p>1. Pourquoi changer de total</p>
     
 
-<ul><li>Exemple dans un autre club : 12 mineurs, dont 9 en CSO. « Parmi les mineurs » : on ne regarde que ces 12 mineurs.</li><li>9 ÷ 12 = 0,75 : 75 % des mineurs de ce club font du CSO, quel que soit le nombre d’adultes.</li></ul>
+<ul><li>Exemple dans un club : 12 mineurs, dont 9 en CSO. « Parmi les mineurs » : on ne regarde que ces 12 mineurs.</li><li>9 ÷ 12 = 0,75 : 75 % des mineurs de ce club font du CSO, quel que soit le nombre d’adultes.</li></ul>
     
 
 <p>2. Pourquoi c’est utile</p>
     
 
-<ul><li>Pour comparer deux groupes de tailles différentes (45 mineurs, 55 majeurs).</li><li>On compare des parts à l’intérieur de chaque groupe.</li></ul>
+<ul><li>Pour comparer deux groupes de tailles différentes (par exemple 20 juments et 30 hongres).</li><li>On compare des parts à l’intérieur de chaque groupe.</li></ul>
     
 
-<h4>Exemple fait ensemble en classe</h4>
+<h4>Observe</h4>
     
 
-<p>Ton professeur fait l’exemple au tableau avec toi. Recopie-le dans ton cahier ou sur ta fiche papier.</p>
+<div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col"></th><th scope="col">Vaccinés</th><th scope="col">Non vaccinés</th><th scope="col">Total</th></tr></thead><tbody><tr><td>Juments</td><td>14</td><td>6</td><td>20</td></tr><tr><td>Hongres</td><td>22</td><td>8</td><td>30</td></tr><tr><td>Total</td><td>36</td><td>14</td><td>50</td></tr></tbody></table></div>
     
 
-<h4>Exercices</h4>
+<aside class="cours-encadre cours-encadre-exemple"><h3>Exemple corrigé</h3><p>Même case, deux questions différentes.</p><ul><li>« Parmi les juments, quelle part est vaccinée ? » : 14 ÷ 20 = 0,7, soit 70 %.</li><li>« Parmi les vaccinés, quelle part de juments ? » : 14 ÷ 36 ≈ 0,389, soit environ 38,9 %.</li></ul></aside>
     
 
-<p>Tableau complet. Arrondis au dixième.</p>
+<aside class="cours-encadre cours-encadre-astuce"><h3>Astuces</h3><ul><li>Entoure le groupe nommé après « parmi » : c’est son total qui va en bas de la division.</li><li>Surligne la ligne ou la colonne de ce groupe, et ne regarde plus le reste.</li></ul></aside>
     
 
-<div class="cours-table-wrapper"><table class="cours-table"><thead><tr><th scope="col">Discipline</th><th scope="col">Moins de 18 ans</th><th scope="col">18 ans et plus</th><th scope="col">Total</th></tr></thead><tbody><tr><td>CSO</td><td>30</td><td>20</td><td>50</td></tr><tr><td>Dressage</td><td>10</td><td>15</td><td>25</td></tr><tr><td>Randonnée</td><td>5</td><td>20</td><td>25</td></tr><tr><td>Total</td><td>45</td><td>55</td><td>100</td></tr></tbody></table></div>
+<aside class="cours-encadre cours-encadre-attention"><h3>L’erreur à éviter</h3><p>Croire que les deux questions ont la même réponse. Le nombre du haut est le même, pas celui du bas.</p></aside>
     
 
 
         
-        
-        <div class="cours-question" data-question="q01">
-            <p class="course-learning-label">À toi d’essayer avec les questions</p>
-            
-            <h3 id="a03-q01-label">Question 1 — Série A — Parmi les cavaliers de CSO, part des mineurs, en % ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a03-q01-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a03-q01-calcul" data-answer-id="a03_q01_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a03-q01">🎯 Résultat <span>un nombre seulement, en %</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a03-q01" data-answer-id="a03_q01" data-required="true" aria-labelledby="a03-q01-label"><span class="cours-resultat-unite">%</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>30 ÷ 50 × 100.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q02">
-            
-            
-            <h3 id="a03-q02-label">Question 2 — Parmi les randonneurs, part des majeurs, en % ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a03-q02-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a03-q02-calcul" data-answer-id="a03_q02_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a03-q02">🎯 Résultat <span>un nombre seulement, en %</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a03-q02" data-answer-id="a03_q02" data-required="true" aria-labelledby="a03-q02-label"><span class="cours-resultat-unite">%</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>20 ÷ 25 × 100.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q03">
-            
-            
-            <h3 id="a03-q03-label">Question 3 — Parmi les mineurs, part qui fait du CSO, en % ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a03-q03-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a03-q03-calcul" data-answer-id="a03_q03_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a03-q03">🎯 Résultat <span>un nombre seulement, en %</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a03-q03" data-answer-id="a03_q03" data-required="true" aria-labelledby="a03-q03-label"><span class="cours-resultat-unite">%</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>30 ÷ 45 × 100.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q04">
-            
-            
-            <h3 id="a03-q04-label">Question 4 — Parmi les majeurs, part qui fait du CSO, en % ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a03-q04-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a03-q04-calcul" data-answer-id="a03_q04_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a03-q04">🎯 Résultat <span>un nombre seulement, en %</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a03-q04" data-answer-id="a03_q04" data-required="true" aria-labelledby="a03-q04-label"><span class="cours-resultat-unite">%</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>20 ÷ 55 × 100.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q05">
-            
-            
-            <h3 id="a03-q05-label">Question 5 — Série B — Le CSO attire-t-il plus les mineurs ou les majeurs ?</h3>
-            
-
-            
-            
-                <select id="a03-q05" data-answer-id="a03_q05" data-required="true" aria-labelledby="a03-q05-label"><option value="">Choisis une réponse</option><option value="a">Les mineurs</option><option value="b">Les majeurs</option></select>
-
-                
-            <details><summary>Un coup de pouce</summary><p>Compare 66,7 % et 36,4 %.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q06">
-            
-            
-            <h3 id="a03-q06-label">Question 6 — « Parmi les cavaliers de dressage, part des mineurs » : par quoi divise-t-on ?</h3>
-            
-
-            
-            
-                <select id="a03-q06" data-answer-id="a03_q06" data-required="true" aria-labelledby="a03-q06-label"><option value="">Choisis une réponse</option><option value="a">45</option><option value="b">25</option><option value="c">100</option></select>
-
-                
-            <details><summary>Un coup de pouce</summary><p>Le groupe est la ligne Dressage.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q07">
-            
-            
-            <h3 id="a03-q07-label">Question 7 — Parmi les mineurs, part qui fait de la randonnée, en % ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a03-q07-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a03-q07-calcul" data-answer-id="a03_q07_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a03-q07">🎯 Résultat <span>un nombre seulement, en %</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a03-q07" data-answer-id="a03_q07" data-required="true" aria-labelledby="a03-q07-label"><span class="cours-resultat-unite">%</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>5 ÷ 45 × 100.</p></details>
-            
-            
-        </div>
         
         
         <nav class="course-mission-controls" aria-label="Continuer dans la séance">
@@ -1097,204 +627,58 @@
     </article>
     
     <article class="cours-activite" id="a05" data-course-step>
-        <div class="course-mission-heading"><span class="course-mission-number">Mission 4</span><span class="course-step-counter" data-course-step-counter></span><span class="course-mission-status" data-course-mission-status data-state="todo" aria-live="polite">À commencer</span></div>
+        <div class="course-mission-heading"><span class="course-mission-number">Partie 4</span><span class="course-step-counter" data-course-step-counter></span></div>
         <h2>Partie 4 — Géométrie : le volume d’un cylindre</h2>
         
-        <p class="course-transition"><strong>Pourquoi on change d’exercice ?</strong> Pour finir, un peu de géométrie : ces formules servent souvent à l’écurie, on les entretient à chaque séance.</p>
-        <div class="course-mission-goal"><strong>Ta mission</strong><p>Choisis la bonne formule, écris ton calcul, puis le résultat.</p></div>
+        
+        
         
         
 
         
-<p>Volume d’un cylindre = π × rayon² × hauteur. 1 m³ = 1 000 L. Utiliser la touche π de la calculatrice.</p>
+<h4>La notion</h4>
     
 
-<p>Une cuve à eau cylindrique (dimensions intérieures) :</p>
+<p>Un cylindre a deux disques identiques comme bases : une cuve, un fût, un silo.</p>
     
 
-<figure class="cours-document"><img src="/tifsec-test-eleves/assets/images/graphiques/maths-1re-s12-cuve.svg" alt="Cylindre de 1,2 m de diamètre et de 1,5 m de hauteur." loading="lazy" decoding="async"></figure>
+<aside class="cours-encadre cours-encadre-retenir"><h3>À retenir</h3><p>Volume d’un cylindre = π × rayon² × hauteur. 1 m³ = 1 000 L.</p></aside>
+    
+
+<h4>Comment ça fonctionne</h4>
+    
+
+<ol><li>Cherche le rayon (diamètre ÷ 2).</li><li>Calcule π × rayon × rayon × hauteur, en mètres.</li><li>Arrondis, puis convertis en litres si on te le demande.</li></ol>
+    
+
+<h4>Observe</h4>
+    
+
+<figure class="cours-document"><img src="/tifsec-test-eleves/assets/images/graphiques/maths-1re-cours-cylindre.svg" alt="Cylindre de diamètre 2 × r et de hauteur h." loading="lazy" decoding="async"></figure>
+    
+
+<aside class="cours-encadre cours-encadre-exemple"><h3>Exemple corrigé</h3><p>Un fût de 0,5 m de rayon et de 1,8 m de haut.</p><ul><li>Aire du fond : π × 0,5² = π × 0,25.</li><li>Volume : π × 0,25 × 1,8 ≈ 1,41 m³.</li><li>Contenance : environ 1 410 L.</li></ul></aside>
+    
+
+<aside class="cours-encadre cours-encadre-astuce"><h3>Astuces</h3><ul><li>Pense « aire du fond × hauteur » : c’est la même idée que pour le pavé droit.</li><li>Contrôle avec π ≈ 3 : 3 × 0,25 × 1,8 = 1,35, proche de 1,41.</li></ul></aside>
+    
+
+<aside class="cours-encadre cours-encadre-attention"><h3>L’erreur à éviter</h3><p>Mettre le diamètre au carré : le volume trouvé est 4 fois trop grand.</p></aside>
     
 
 
         
-        
-        <div class="cours-question" data-question="q01">
-            <p class="course-learning-label">À toi d’essayer avec les questions</p>
-            
-            <h3 id="a05-q01-label">Question 1 — Quel est le rayon de la cuve ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a05-q01-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a05-q01-calcul" data-answer-id="a05_q01_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a05-q01">🎯 Résultat <span>un nombre seulement, en m</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a05-q01" data-answer-id="a05_q01" data-required="true" aria-labelledby="a05-q01-label"><span class="cours-resultat-unite">m</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>Moitié du diamètre.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q02">
-            
-            
-            <h3 id="a05-q02-label">Question 2 — Quel est le volume de la cuve ? Arrondir au centième.</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a05-q02-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a05-q02-calcul" data-answer-id="a05_q02_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a05-q02">🎯 Résultat <span>un nombre seulement, en m³</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a05-q02" data-answer-id="a05_q02" data-required="true" aria-labelledby="a05-q02-label"><span class="cours-resultat-unite">m³</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>π × rayon × rayon × hauteur.</p></details>
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q03">
-            
-            
-            <h3 id="a05-q03-label">Question 3 — En partant de 1,70 m³, combien de litres contient la cuve ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a05-q03-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a05-q03-calcul" data-answer-id="a05_q03_calcul" data-answer-role="calcul" data-required="true" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a05-q03">🎯 Résultat <span>un nombre seulement, en L</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a05-q03" data-answer-id="a05_q03" data-required="true" aria-labelledby="a05-q03-label"><span class="cours-resultat-unite">L</span></span>
-                </div>
-
-                
-            <details><summary>Un coup de pouce</summary><p>× 1 000.</p></details>
-            
-            
-        </div>
         
         
         <nav class="course-mission-controls" aria-label="Continuer dans la séance">
             <a class="course-mission-back" href="#a03">← Étape précédente</a>
-            <a class="course-mission-next" href="#a04">Passer à l’étape suivante <span aria-hidden="true">→</span></a>
-        </nav>
-    </article>
-    
-    <article class="cours-activite" id="a04" data-course-step>
-        <div class="course-mission-heading"><span class="course-mission-number">Défi</span><span class="course-step-counter" data-course-step-counter></span><span class="course-mission-status" data-course-mission-status data-state="todo" aria-live="polite">À commencer</span></div>
-        <h2>Encore des exercices (si tu as fini)</h2>
-        <p class="course-optional course-challenge">Petit défi pour les plus avancés — facultatif : fais-le seulement si tu as terminé le reste. <strong class="course-challenge-xp">Défi réussi = +5 XP</strong>, plus qu’une question normale : de quoi débloquer plus vite les thèmes du shop.</p>
-        
-        
-        
-        
-
-        
-<p>Tu as fini ? Entraîne-toi encore. Ces exercices ne comptent pas dans la note.</p>
-    
-
-
-        
-        
-        <div class="cours-question" data-question="q01">
-            <p class="course-learning-label">À toi d’essayer avec les questions</p>
-            
-            <h3 id="a04-q01-label">Question 1 — Parmi les cavaliers de dressage, part des mineurs, en % ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a04-q01-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a04-q01-calcul" data-answer-id="a04_q01_calcul" data-answer-role="calcul" data-required="false" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a04-q01">🎯 Résultat <span>un nombre seulement, en %</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a04-q01" data-answer-id="a04_q01" data-required="false" aria-labelledby="a04-q01-label"><span class="cours-resultat-unite">%</span></span>
-                </div>
-
-                
-            
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q02">
-            
-            
-            <h3 id="a04-q02-label">Question 2 — Parmi les majeurs, part qui fait de la randonnée, en % (au dixième) ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a04-q02-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a04-q02-calcul" data-answer-id="a04_q02_calcul" data-answer-role="calcul" data-required="false" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a04-q02">🎯 Résultat <span>un nombre seulement, en %</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a04-q02" data-answer-id="a04_q02" data-required="false" aria-labelledby="a04-q02-label"><span class="cours-resultat-unite">%</span></span>
-                </div>
-
-                
-            
-            
-            
-        </div>
-        
-        <div class="cours-question" data-question="q03">
-            
-            
-            <h3 id="a04-q03-label">Question 3 — Part du club : mineurs en CSO, en % ?</h3>
-            
-
-            
-            
-                
-                <div class="cours-calcul-box">
-                <label class="cours-calcul-label" for="a04-q03-calcul">✏️ Écris ici le calcul qui t’a permis d’arriver au résultat</label>
-                <textarea class="cours-calcul" id="a04-q03-calcul" data-answer-id="a04_q03_calcul" data-answer-role="calcul" data-required="false" rows="2"></textarea>
-                </div>
-                <div class="cours-resultat-box">
-                <label class="cours-resultat-label" for="a04-q03">🎯 Résultat <span>un nombre seulement, en %</span></label>
-                <span class="cours-resultat-ligne"><input class="cours-resultat" type="text" inputmode="decimal" autocomplete="off" pattern="[−\-]?[0-9 ]*([,.][0-9]*)?" data-nombre-seulement id="a04-q03" data-answer-id="a04_q03" data-required="false" aria-labelledby="a04-q03-label"><span class="cours-resultat-unite">%</span></span>
-                </div>
-
-                
-            
-            
-            
-        </div>
-        
-        
-        <nav class="course-mission-controls" aria-label="Continuer dans la séance">
-            <a class="course-mission-back" href="#a05">← Étape précédente</a>
             <a class="course-mission-next" href="#course-summary">Faire le point <span aria-hidden="true">→</span></a>
         </nav>
     </article>
     
 </section>
 
-    </fieldset>
+    </div>
     
     <section class="course-final-step" id="course-final" data-course-step aria-label="Fin de la séance">
     <div class="course-mission-heading course-final-heading"><span class="course-mission-number">Fin de la séance</span><span class="course-step-counter" data-course-step-counter></span></div>
@@ -1310,17 +694,13 @@
 
 </section>
 
-    <div class="course-submit-panel">
-        <button type="button" id="course-submit" data-enabled="true" hidden disabled>J’ai terminé — remettre ma copie</button>
-        <p id="course-submit-status" role="status" aria-live="polite"></p>
-        <p><a href="/tifsec-test-eleves/eleve/">Retour à mon espace et à la séance suivante</a></p>
-    </div>
+    <p class="course-lesson-only-end">Le cours est terminé. Fais maintenant les exercices de ta fiche papier, et reviens ici si tu bloques. <a href="/tifsec-test-eleves/eleve/">Retour à mon espace</a></p>
     
-    <nav class="course-mission-controls course-final-controls" aria-label="Revenir dans la séance"><a class="course-mission-back" href="#a04">← Étape précédente</a></nav>
+    <nav class="course-mission-controls course-final-controls" aria-label="Revenir dans la séance"><a class="course-mission-back" href="#a05">← Étape précédente</a></nav>
     </section>
 </div></div>
 </div>
-<noscript><p>Active JavaScript pour charger ta copie et enregistrer tes réponses.</p></noscript>
+
 
 <script id="classes-data" type="application/json">
 {"college":{"nom":"Collège","classes":[{"id":"5e","nom":"5e","matieres":["techno"]},{"id":"4e","nom":"4e","matieres":["techno"]},{"id":"3e","nom":"3e","matieres":["techno"]}]},"mfr":{"nom":"MFR","classes":[{"id":"4e","nom":"4e MFR","matieres":["tim"]},{"id":"3e","nom":"3e MFR","matieres":["tim"]},{"id":"cap1","nom":"CAPa 1","matieres":["tim"]},{"id":"cap2","nom":"CAPa 2","matieres":["tim"]},{"id":"2de","nom":"2de Pro","matieres":["tim","maths"]},{"id":"1re","nom":"Bac Pro 1","matieres":["tim","maths"]},{"id":"term","nom":"Bac Pro 2","matieres":["tim","maths"]},{"id":"bts1","nom":"BTSA ACS'AGRI 1","matieres":["tim"]},{"id":"bts2","nom":"BTSA ACS'AGRI 2","matieres":["tim"]}]}}
@@ -1328,11 +708,10 @@
 <script src="/tifsec-test-eleves/assets/vendor/supabase/supabase-2.118.0.js" integrity="sha384-UagCvVPT5XXA0Hx+nJYUAGBFseHT9zBgpJMSebsAxl9lciTwbT+39j5VfRjdP5Tp"></script>
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-shell.js"></script>
-<script type="module" src="/tifsec-test-eleves/assets/js/cours/nombre-seulement.js?v=20261125-calcul"></script>
-<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-work.js"></script>
+
 
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-steps.js?v=20261029-steps-1"></script>
-<script type="module" src="/tifsec-test-eleves/assets/js/cours/course-progress.js"></script>
+
 <script type="module" src="/tifsec-test-eleves/assets/js/cours/course-paper-version.js?v=20261022-paper-tab-1"></script>
 
 
